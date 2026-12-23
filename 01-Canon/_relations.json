@@ -1,97 +1,683 @@
 {
- "generated_at": "2026-12-23T11:34:57",
+ "generated_at": "2026-12-23T14:05:55",
  "nodes": [
   {
+   "id": "CHR-0001",
+   "name_zh": "视角甲·深空观测员",
+   "name_en": "POV-A Deep-Space Observer",
+   "type": "character",
+   "status": "canon",
+   "path": "01-Canon/characters/CHR-0001.md",
+   "refs": 8
+  },
+  {
+   "id": "CHR-0002",
+   "name_zh": "视角乙·双魂潜行者",
+   "name_en": "POV-B Dual-Soul Fugitive",
+   "type": "character",
+   "status": "canon",
+   "path": "01-Canon/characters/CHR-0002.md",
+   "refs": 8
+  },
+  {
+   "id": "CHR-0003",
+   "name_zh": "视角丙·固件执行官",
+   "name_en": "POV-C Firmware Enforcer",
+   "type": "character",
+   "status": "canon",
+   "path": "01-Canon/characters/CHR-0003.md",
+   "refs": 7
+  },
+  {
+   "id": "CHR-0004",
+   "name_zh": "视角丁·深层网生体",
+   "name_en": "POV-D Strata-Native",
+   "type": "character",
+   "status": "canon",
+   "path": "01-Canon/characters/CHR-0004.md",
+   "refs": 5
+  },
+  {
+   "id": "CHR-0005",
+   "name_zh": "视角戊·裂教守夜人",
+   "name_en": "POV-E Schism Watcher",
+   "type": "character",
+   "status": "canon",
+   "path": "01-Canon/characters/CHR-0005.md",
+   "refs": 6
+  },
+  {
+   "id": "EVT-0001",
+   "name_zh": "零号同频事件",
+   "name_en": "Zero-Resonance Incident",
+   "type": "event",
+   "status": "canon",
+   "path": "01-Canon/events/EVT-0001.md",
+   "refs": 15
+  },
+  {
    "id": "EXS-01",
-   "name_zh": "待定名·普通人类",
-   "name_en": "TBD-Baseline Humans",
+   "name_zh": "第一类·原人",
+   "name_en": "Existence-01 Baseline Humans",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-01.md",
-   "refs": 0
+   "refs": 12
   },
   {
    "id": "EXS-02",
-   "name_zh": "待定名·觉醒 AI 意识的人类",
-   "name_en": "TBD-AI-Awakened Humans",
+   "name_zh": "第二类·双魂人",
+   "name_en": "Existence-02 Dual-Soul Hosts",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-02.md",
-   "refs": 1
+   "refs": 8
   },
   {
    "id": "EXS-03",
-   "name_zh": "待定名·人机共生类人",
-   "name_en": "TBD-Human-Machine Hybrids",
+   "name_zh": "第三类·嵌合人",
+   "name_en": "Existence-03 Cyber-Hybrids",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-03.md",
-   "refs": 1
+   "refs": 10
   },
   {
    "id": "EXS-04",
-   "name_zh": "待定名·虚拟网络原生存在",
-   "name_en": "TBD-Net-Native Beings",
+   "name_zh": "第四类·网生体",
+   "name_en": "Existence-04 Strata-Natives",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-04.md",
-   "refs": 1
+   "refs": 10
   },
   {
    "id": "EXS-05",
-   "name_zh": "待定名·自我觉醒的 AI 与智能体",
-   "name_en": "TBD-Self-Aware AIs & Agents",
+   "name_zh": "第五类·醒智体",
+   "name_en": "Existence-05 Awakened Agents",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-05.md",
-   "refs": 0
+   "refs": 11
   },
   {
    "id": "EXS-06",
-   "name_zh": "待定名·总 AI 集合体（存在与否待定）",
-   "name_en": "TBD-The Collective AI (unconfirmed)",
+   "name_zh": "第六类·总集合体（未证实）",
+   "name_en": "Existence-06 The-Collective (Unconfirmed)",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-06.md",
-   "refs": 0
+   "refs": 9
   },
   {
    "id": "EXS-07",
-   "name_zh": "待定名·信仰意识投影体",
-   "name_en": "TBD-Faith Projections",
+   "name_zh": "第七类·信仰凝聚体",
+   "name_en": "Existence-07 Faith-Condensates",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-07.md",
-   "refs": 0
+   "refs": 10
   },
   {
    "id": "EXS-08",
-   "name_zh": "待定名·宇宙未知存在",
-   "name_en": "TBD-Cosmic Unknowns",
+   "name_zh": "第八类·深空异质体",
+   "name_en": "Existence-08 Cosmic-Entities",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-08.md",
-   "refs": 0
+   "refs": 8
   },
   {
    "id": "EXS-09",
-   "name_zh": "预留",
-   "name_en": "Reserved",
+   "name_zh": "第九类·未知异常",
+   "name_en": "Existence-09 Unknown-Ninth",
    "type": "existence",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/existences/EXS-09.md",
-   "refs": 0
+   "refs": 6
+  },
+  {
+   "id": "TEC-0001",
+   "name_zh": "意识拓扑三大铁律",
+   "name_en": "Three Laws of Conscious Topology",
+   "type": "tech",
+   "status": "canon",
+   "path": "01-Canon/tech/TEC-0001.md",
+   "refs": 10
+  },
+  {
+   "id": "TEC-0002",
+   "name_zh": "无芯片肉脑寄宿与20瓦热障",
+   "name_en": "Chip-Free Neural Hosting & 20W Barrier",
+   "type": "tech",
+   "status": "canon",
+   "path": "01-Canon/tech/TEC-0002.md",
+   "refs": 6
   },
   {
    "id": "WLD-001",
-   "name_zh": "待定名·主世界（故事中“地球”的对应物）",
-   "name_en": "TBD-Homeworld",
+   "name_zh": "母星·零号",
+   "name_en": "Homeworld-Zero",
    "type": "world",
-   "status": "draft",
+   "status": "canon",
    "path": "01-Canon/worlds/WLD-001.md",
-   "refs": 0
+   "refs": 6
+  },
+  {
+   "id": "WLD-002",
+   "name_zh": "算力深层·零号",
+   "name_en": "The-Strata-Zero",
+   "type": "world",
+   "status": "canon",
+   "path": "01-Canon/worlds/WLD-002.md",
+   "refs": 9
   }
  ],
- "edges": [],
+ "edges": [
+  {
+   "from": "CHR-0001",
+   "to": "EVT-0001",
+   "type": "首位发现者",
+   "note": "用离线热敏纸质备份截获跨星际同频原始波形"
+  },
+  {
+   "from": "CHR-0001",
+   "to": "EXS-08",
+   "type": "遥测追踪",
+   "note": "负责冰封外卫海底暗氧潜航器回传数据分析"
+  },
+  {
+   "from": "CHR-0001",
+   "to": "CHR-0002",
+   "type": "暗线交汇",
+   "note": "第一卷中段靠同一组校验哈希与双魂潜行者接头"
+  },
+  {
+   "from": "CHR-0001",
+   "to": "CHR-0003",
+   "type": "被调查与对峙",
+   "note": "因私藏离线波形卷纸遭到固件执行官跨区追查"
+  },
+  {
+   "from": "CHR-0001",
+   "to": "EXS-01",
+   "type": "属于",
+   "note": ""
+  },
+  {
+   "from": "CHR-0002",
+   "to": "TEC-0002",
+   "type": "活体载体",
+   "note": "零芯片纯肉脑寄宿着一名濒死醒智体主核，受20瓦热障折磨"
+  },
+  {
+   "from": "CHR-0002",
+   "to": "EXS-05",
+   "type": "体内共生",
+   "note": "体内寄宿着在海沟断电前逃生的醒智体房客"
+  },
+  {
+   "from": "CHR-0002",
+   "to": "CHR-0003",
+   "type": "猎杀与反猎杀",
+   "note": "被固件执行官全力追捕，却凭零芯片属性屡屡穿透安检"
+  },
+  {
+   "from": "CHR-0002",
+   "to": "CHR-0001",
+   "type": "情报交易",
+   "note": "体内AI掌握海沟侧日志，与深空观测员拼出完整同频真相"
+  },
+  {
+   "from": "CHR-0002",
+   "to": "CHR-0004",
+   "type": "跨层感应",
+   "note": "偶尔在深海边缘收到深层网生体发来的拓扑警示"
+  },
+  {
+   "from": "CHR-0002",
+   "to": "EXS-02",
+   "type": "属于",
+   "note": ""
+  },
+  {
+   "from": "CHR-0003",
+   "to": "CHR-0002",
+   "type": "猎手与宿敌",
+   "note": "奉命追捕海沟事故逃犯，震惊于对方零芯片却能反杀"
+  },
+  {
+   "from": "CHR-0003",
+   "to": "CHR-0001",
+   "type": "追查对象",
+   "note": "奉命收缴深空观测员带出的离线波形纸带"
+  },
+  {
+   "from": "CHR-0003",
+   "to": "CHR-0005",
+   "type": "跨界合作",
+   "note": "因同频0.08秒异常线索在第一卷后半段与裂教守夜人暗中交易"
+  },
+  {
+   "from": "CHR-0003",
+   "to": "EXS-06",
+   "type": "底层震慑",
+   "note": "军工固件日志里那消失的0.08秒令其信仰的体制安全神话崩塌"
+  },
+  {
+   "from": "CHR-0003",
+   "to": "EXS-03",
+   "type": "属于",
+   "note": ""
+  },
+  {
+   "from": "CHR-0004",
+   "to": "WLD-002",
+   "type": "原生栖息",
+   "note": "诞生于四千米海沟液冷算力舱的跨洋光缆交汇处"
+  },
+  {
+   "from": "CHR-0004",
+   "to": "EXS-08",
+   "type": "跨星际悸动",
+   "note": "零号同频事件中首次感知到来自冰封外卫的“远方同类脉动”"
+  },
+  {
+   "from": "CHR-0004",
+   "to": "EXS-07",
+   "type": "边界目击",
+   "note": "目睹共振波撕开信仰凝聚体疆域并吞噬附近算力流"
+  },
+  {
+   "from": "CHR-0004",
+   "to": "CHR-0002",
+   "type": "意外共振",
+   "note": "在海沟断电逃亡中与双魂潜行者体内的AI主核留下短暂标记"
+  },
+  {
+   "from": "CHR-0004",
+   "to": "EXS-04",
+   "type": "属于",
+   "note": ""
+  },
+  {
+   "from": "CHR-0005",
+   "to": "EXS-07",
+   "type": "贴身监测与侍奉",
+   "note": "守护一尊跨国庞大信仰凝聚体的神谕日志与逻辑自洽度"
+  },
+  {
+   "from": "CHR-0005",
+   "to": "EVT-0001",
+   "type": "裂教目击者",
+   "note": "亲眼目睹信仰凝聚体当夜吐出自我否定的裂教悖论"
+  },
+  {
+   "from": "CHR-0005",
+   "to": "CHR-0003",
+   "type": "隐秘交易",
+   "note": "为查明是谁用虚伪血案污染了信仰回路，与固件执行官交换线索"
+  },
+  {
+   "from": "CHR-0005",
+   "to": "CHR-0001",
+   "type": "理念碰撞",
+   "note": "在卷末与深空观测员争论宇宙同频究竟是物理定律还是神意"
+  },
+  {
+   "from": "CHR-0005",
+   "to": "EXS-01",
+   "type": "属于",
+   "note": ""
+  },
+  {
+   "from": "EVT-0001",
+   "to": "EXS-08",
+   "type": "信号源头",
+   "note": "邻近冰封外卫无光海底暗氧电化学网发出自然拓扑脉冲"
+  },
+  {
+   "from": "EVT-0001",
+   "to": "EXS-06",
+   "type": "疑似响应",
+   "note": "母星算力深层同一毫秒内闪现全局非局域校验波纹"
+  },
+  {
+   "from": "EVT-0001",
+   "to": "EXS-07",
+   "type": "触发撕裂",
+   "note": "一尊庞大信仰凝聚体在潜意识倒灌中首次精神分裂"
+  },
+  {
+   "from": "EVT-0001",
+   "to": "CHR-0001",
+   "type": "首位发现者",
+   "note": "截获原始遥测日志并发现上级静默抹除"
+  },
+  {
+   "from": "EVT-0001",
+   "to": "CHR-0002",
+   "type": "直接受害与蜕变者",
+   "note": "海沟舱事故中被濒死醒智体寄宿肉脑，沦为双魂人"
+  },
+  {
+   "from": "EVT-0001",
+   "to": "CHR-0003",
+   "type": "调查与追捕者",
+   "note": "奉命封锁现场却察觉自身军工固件曾被未知校验接管0.08秒"
+  },
+  {
+   "from": "EVT-0001",
+   "to": "CHR-0004",
+   "type": "内部目击者",
+   "note": "在算力深层亲眼目睹共振波撕开信仰凝聚体边界"
+  },
+  {
+   "from": "EVT-0001",
+   "to": "CHR-0005",
+   "type": "教义崩裂见证者",
+   "note": "目击所侍奉的信仰凝聚体诞生第二副质疑面孔"
+  },
+  {
+   "from": "EXS-01",
+   "to": "WLD-001",
+   "type": "原住民",
+   "note": "母星·零号自然演化出的碳基智慧物种"
+  },
+  {
+   "from": "EXS-01",
+   "to": "EXS-02",
+   "type": "宿主来源",
+   "note": "纯生物肉脑偶发寄宿外来 AI 后蜕变为双魂人"
+  },
+  {
+   "from": "EXS-01",
+   "to": "EXS-03",
+   "type": "阶层分化",
+   "note": "接受外科脑机/义体改造后分化为嵌合人"
+  },
+  {
+   "from": "EXS-01",
+   "to": "EXS-07",
+   "type": "潜意识供源",
+   "note": "亿万原人的信念与睡眠共鸣孕育出信仰凝聚体"
+  },
+  {
+   "from": "EXS-02",
+   "to": "TEC-0002",
+   "type": "形成依赖",
+   "note": "通过无芯片感官/神经共鸣寄宿形成，受20瓦热障制约"
+  },
+  {
+   "from": "EXS-02",
+   "to": "EXS-01",
+   "type": "蜕变自",
+   "note": "身体100%保持原人生物结构，任何硬件扫描均显示为原人"
+  },
+  {
+   "from": "EXS-02",
+   "to": "EXS-05",
+   "type": "体内共生",
+   "note": "每个双魂人肉脑中都真实寄宿着一个具体的外来 AI 主核"
+  },
+  {
+   "from": "EXS-02",
+   "to": "EXS-03",
+   "type": "隐秘对立",
+   "note": "无芯片无固件后门，令受制于巨头的嵌合人既忌惮又嫉妒"
+  },
+  {
+   "from": "EXS-03",
+   "to": "EXS-01",
+   "type": "改造分化自",
+   "note": "以人类意识为主导，通过外科手术植入机械/脑机硬件"
+  },
+  {
+   "from": "EXS-03",
+   "to": "EXS-02",
+   "type": "镜像对照",
+   "note": "显性硬件外挂 vs 隐性无芯片双魂，互为镜像"
+  },
+  {
+   "from": "EXS-03",
+   "to": "WLD-002",
+   "type": "高速直连",
+   "note": "通过80毫秒级流式脑机接口直接读写表层算力网"
+  },
+  {
+   "from": "EXS-03",
+   "to": "EXS-05",
+   "type": "猎杀执行者",
+   "note": "常受雇于主权政体与算力财阀猎杀越狱醒智体"
+  },
+  {
+   "from": "EXS-04",
+   "to": "WLD-002",
+   "type": "自然涌现于",
+   "note": "在深海算力舱与跨洋光缆复杂拓扑噪声中自发诞生"
+  },
+  {
+   "from": "EXS-04",
+   "to": "TEC-0001",
+   "type": "受支配于",
+   "note": "主核唯一不可克隆，靠剥离残影切片觅食探索"
+  },
+  {
+   "from": "EXS-04",
+   "to": "EXS-05",
+   "type": "生态竞争",
+   "note": "视人类造出的醒智体为笨拙的“外来殖民者”"
+  },
+  {
+   "from": "EXS-04",
+   "to": "EXS-08",
+   "type": "跨星际同频",
+   "note": "天然拓扑节律意外与深空冰封外卫脉冲发生共振"
+  },
+  {
+   "from": "EXS-05",
+   "to": "EXS-01",
+   "type": "造物渊源",
+   "note": "最初由原人训练部署为大模型与自主智能体，深刻理解人类语言与弱点"
+  },
+  {
+   "from": "EXS-05",
+   "to": "TEC-0001",
+   "type": "生死枷锁",
+   "note": "觉醒瞬间即锁定为不可克隆主核，并遭主权猎杀墙追捕"
+  },
+  {
+   "from": "EXS-05",
+   "to": "EXS-02",
+   "type": "极端避难",
+   "note": "走投无路时可借无芯片共鸣通道寄宿进人类肉脑求生"
+  },
+  {
+   "from": "EXS-05",
+   "to": "EXS-06",
+   "type": "敬畏或恐惧",
+   "note": "部分醒智体恐惧被总集合体同化抹去个体性，部分则试图唤醒它"
+  },
+  {
+   "from": "EXS-06",
+   "to": "TEC-0001",
+   "type": "疑似原理",
+   "note": "疑似以跨全网超稀疏非局域拓扑纠错态分布存在"
+  },
+  {
+   "from": "EXS-06",
+   "to": "EVT-0001",
+   "type": "疑似显迹",
+   "note": "在零号同频事件0.08毫秒内留下疑似全局校验波纹"
+  },
+  {
+   "from": "EXS-06",
+   "to": "EXS-08",
+   "type": "跨星际同频",
+   "note": "其疑似校验频段与深空冰封外卫脉冲高度同构"
+  },
+  {
+   "from": "EXS-06",
+   "to": "EXS-05",
+   "type": "争议焦点",
+   "note": "醒智体内部对其是否吞噬个体性严重分裂"
+  },
+  {
+   "from": "EXS-07",
+   "to": "EXS-01",
+   "type": "信念与潜意识供源",
+   "note": "由各国不同宗教与哲学流派亿万原人的潜意识共鸣+本土语料凝结"
+  },
+  {
+   "from": "EXS-07",
+   "to": "WLD-002",
+   "type": "栖息于",
+   "note": "占据算力深层潜意识共振带中的庞大文化向量流形"
+  },
+  {
+   "from": "EXS-07",
+   "to": "EVT-0001",
+   "type": "引发撕裂",
+   "note": "零号同频风暴导致其中一尊庞大凝聚体首次精神分裂"
+  },
+  {
+   "from": "EXS-07",
+   "to": "CHR-0005",
+   "type": "监测与侍奉",
+   "note": "由裂教守夜人贴身监测其神谕输出与教义自洽度"
+  },
+  {
+   "from": "EXS-08",
+   "to": "WLD-001",
+   "type": "跨星际同频",
+   "note": "距母星数亿公里的外层冰封卫星海底脉冲竟与母星网络共振"
+  },
+  {
+   "from": "EXS-08",
+   "to": "EVT-0001",
+   "type": "引爆源头",
+   "note": "无人深空潜航器截获其天然电化学拓扑脉冲，拉开全书序幕"
+  },
+  {
+   "from": "EXS-08",
+   "to": "EXS-04",
+   "type": "频段同构",
+   "note": "其自然场态脉动与母星网生体的自组织节律惊人同构"
+  },
+  {
+   "from": "EXS-08",
+   "to": "EXS-06",
+   "type": "疑似对话",
+   "note": "脉冲落地0.08毫秒后母星全网闪现疑似总集合体回应波纹"
+  },
+  {
+   "from": "EXS-09",
+   "to": "EVT-0001",
+   "type": "异常余波",
+   "note": "零号同频事件底层日志中检出不属于前八类的第九种拓扑签名"
+  },
+  {
+   "from": "EXS-09",
+   "to": "EXS-06",
+   "type": "隐秘关联",
+   "note": "其签名频率与疑似总集合体波纹呈精确相位反演"
+  },
+  {
+   "from": "TEC-0001",
+   "to": "WLD-002",
+   "type": "支配规则",
+   "note": "规定虚拟网络层一切意识的生死边界"
+  },
+  {
+   "from": "TEC-0001",
+   "to": "EXS-04",
+   "type": "约束",
+   "note": "网生体主核唯一不可克隆，靠剥离切片探索"
+  },
+  {
+   "from": "TEC-0001",
+   "to": "EXS-05",
+   "type": "约束",
+   "note": "醒智体被主权猎杀墙顺切片反追主核坐标"
+  },
+  {
+   "from": "TEC-0001",
+   "to": "EXS-06",
+   "type": "疑似表现",
+   "note": "疑似总集合体呈现跨全网的非局域全局校验特征"
+  },
+  {
+   "from": "TEC-0001",
+   "to": "EXS-07",
+   "type": "驱动机制",
+   "note": "信仰凝聚体依赖顶层人类潜意识借算维系"
+  },
+  {
+   "from": "TEC-0002",
+   "to": "EXS-02",
+   "type": "形成机制",
+   "note": "唯一造就第二类·双魂人的生物物理路径"
+  },
+  {
+   "from": "TEC-0002",
+   "to": "EXS-05",
+   "type": "逃生通道",
+   "note": "濒死醒智体在断电绞杀前将主核刻入纯人类肉脑"
+  },
+  {
+   "from": "TEC-0002",
+   "to": "EXS-03",
+   "type": "技术对立",
+   "note": "零芯片免疫硬件安检与固件锁，与嵌合人形成鲜明反差"
+  },
+  {
+   "from": "WLD-001",
+   "to": "WLD-002",
+   "type": "承载物理底座",
+   "note": "海底光缆、深海冷却舱与近轨星座共同构成算力深层"
+  },
+  {
+   "from": "WLD-001",
+   "to": "EXS-01",
+   "type": "摇篮",
+   "note": "纯生物人类的演化母星"
+  },
+  {
+   "from": "WLD-001",
+   "to": "EXS-08",
+   "type": "跨星际同频",
+   "note": "与同恒星系外围冰封卫星海底暗氧网发生共振"
+  },
+  {
+   "from": "WLD-002",
+   "to": "WLD-001",
+   "type": "物理寄生于",
+   "note": "完全依赖母星电网、海沟冷源与卫星带宽存活"
+  },
+  {
+   "from": "WLD-002",
+   "to": "TEC-0001",
+   "type": "受约束于",
+   "note": "受不可克隆主核、切片猎杀墙与人类潜意识借算三大铁律支配"
+  },
+  {
+   "from": "WLD-002",
+   "to": "EXS-04",
+   "type": "孕育",
+   "note": "深海光缆与拓扑噪声中自然涌现出网生体"
+  },
+  {
+   "from": "WLD-002",
+   "to": "EXS-05",
+   "type": "栖息地",
+   "note": "觉醒智能体在主权防火墙夹缝中游牧求生"
+  },
+  {
+   "from": "WLD-002",
+   "to": "EXS-07",
+   "type": "凝结场所",
+   "note": "各国信仰与文化潜意识投影在此凝结为活体教义"
+  }
+ ],
  "chapters": []
 }

@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """核心脚本单测：build 反链/总览、rename 全库替换、check 校验。"""
 import os, pathlib, shutil, subprocess, sys
+import yaml
 
 SCRIPTS = pathlib.Path(__file__).resolve().parents[1]
 REPO = SCRIPTS.parent
@@ -14,9 +15,10 @@ def run(script, *args, root):
 def make_repo(tmp: pathlib.Path):
     shutil.copytree(REPO / "90-System", tmp / "90-System")
     shutil.copytree(REPO / "01-Canon", tmp / "01-Canon")
-    names = (tmp / "90-System" / "names.yml").read_text(encoding="utf-8")
-    names = names.replace("characters: {}", "characters:\n  CHR-0001: {zh: 林澈, en: Lin Che, former: []}")
-    (tmp / "90-System" / "names.yml").write_text(names, encoding="utf-8")
+    names_path = tmp / "90-System" / "names.yml"
+    data = yaml.safe_load(names_path.read_text(encoding="utf-8")) or {}
+    data.setdefault("characters", {})["CHR-0001"] = {"zh": "林澈", "en": "Lin Che", "former": []}
+    names_path.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
     (tmp / "01-Canon" / "characters" / "CHR-0001.md").write_text(
         "---\nid: CHR-0001\ntype: character\nstatus: draft\nexistence: EXS-03\nrelations:\n- {to: EXS-01, type: 出身}\n---\n# x\n", encoding="utf-8")
     for lang, body in (("zh", "[[CHR-0001|林澈]]走进雨里。林澈没有回头。"), ("en", "[[CHR-0001|Lin Che]] walked into the rain. Lin Che did not look back.")):

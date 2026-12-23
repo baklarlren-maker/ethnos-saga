@@ -13,24 +13,38 @@ work:
     zh: ethnos-saga
     en: ethnos-saga
 
-# 9 类存在（暂定编码，名称均为占位，世界观共建会上逐一定名）
+# 9 类存在（中性功能代号，定名专场后用 scripts/rename.py 一键切换全库与三端）
 existences:
-  EXS-01: {zh: 待定名·普通人类, en: TBD-Baseline Humans, former: []}
-  EXS-02: {zh: 待定名·觉醒 AI 意识的人类, en: TBD-AI-Awakened Humans, former: []}
-  EXS-03: {zh: 待定名·人机共生类人, en: TBD-Human-Machine Hybrids, former: []}
-  EXS-04: {zh: 待定名·虚拟网络原生存在, en: TBD-Net-Native Beings, former: []}
-  EXS-05: {zh: 待定名·自我觉醒的 AI 与智能体, en: TBD-Self-Aware AIs & Agents, former: []}
-  EXS-06: {zh: 待定名·总 AI 集合体（存在与否待定）, en: TBD-The Collective AI (unconfirmed), former: []}
-  EXS-07: {zh: 待定名·信仰意识投影体, en: TBD-Faith Projections, former: []}
-  EXS-08: {zh: 待定名·宇宙未知存在, en: TBD-Cosmic Unknowns, former: []}
-  EXS-09: {zh: 预留, en: Reserved, former: []}
+  EXS-01: {zh: 第一类·原人, en: Existence-01 Baseline Humans, former: []}
+  EXS-02: {zh: 第二类·双魂人, en: Existence-02 Dual-Soul Hosts, former: []}
+  EXS-03: {zh: 第三类·嵌合人, en: Existence-03 Cyber-Hybrids, former: []}
+  EXS-04: {zh: 第四类·网生体, en: Existence-04 Strata-Natives, former: []}
+  EXS-05: {zh: 第五类·醒智体, en: Existence-05 Awakened Agents, former: []}
+  EXS-06: {zh: 第六类·总集合体（未证实）, en: Existence-06 The-Collective (Unconfirmed), former: []}
+  EXS-07: {zh: 第七类·信仰凝聚体, en: Existence-07 Faith-Condensates, former: []}
+  EXS-08: {zh: 第八类·深空异质体, en: Existence-08 Cosmic-Entities, former: []}
+  EXS-09: {zh: 第九类·未知异常, en: Existence-09 Unknown-Ninth, former: []}
 
 worlds:
-  WLD-001: {zh: 待定名·主世界（故事中“地球”的对应物）, en: TBD-Homeworld, former: []}
+  WLD-001: {zh: 母星·零号, en: Homeworld-Zero, former: []}
+  WLD-002: {zh: 算力深层·零号, en: The-Strata-Zero, former: []}
 
-characters: {}
+# 第一卷 5 位多线群像 POV 主角（中性代号）
+characters:
+  CHR-0001: {zh: 视角甲·深空观测员, en: POV-A Deep-Space Observer, former: []}
+  CHR-0002: {zh: 视角乙·双魂潜行者, en: POV-B Dual-Soul Fugitive, former: []}
+  CHR-0003: {zh: 视角丙·固件执行官, en: POV-C Firmware Enforcer, former: []}
+  CHR-0004: {zh: 视角丁·深层网生体, en: POV-D Strata-Native, former: []}
+  CHR-0005: {zh: 视角戊·裂教守夜人, en: POV-E Schism Watcher, former: []}
+
 factions: {}
 places: {}
-tech: {}
-events: {}
+
+tech:
+  TEC-0001: {zh: 意识拓扑三大铁律, en: Three Laws of Conscious Topology, former: []}
+  TEC-0002: {zh: 无芯片肉脑寄宿与20瓦热障, en: Chip-Free Neural Hosting & 20W Barrier, former: []}
+
+events:
+  EVT-0001: {zh: 零号同频事件, en: Zero-Resonance Incident, former: []}
+
 glossary: {}
