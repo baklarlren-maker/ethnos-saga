@@ -23,6 +23,7 @@ SPACE_NAME = "《族群》共创知识库 · 新版（自动同步）"
 SECTIONS = [  # (key, 标题, 本地路径前缀列表)
     ("home", "🏠 首页门户", ["README.md", "README.en.md"]),
     ("bible", "🧬 设定总览（自动生成）", ["01-Canon/_dashboard.md"]),
+    ("inbox", "💡 灵感卡收件箱", ["00-Inbox/"]),
     ("existence", "🌐 存在类别", ["01-Canon/existences/"]),
     ("world", "🪐 世界与地点", ["01-Canon/worlds/", "01-Canon/places/"]),
     ("character", "👤 人物", ["01-Canon/characters/"]),

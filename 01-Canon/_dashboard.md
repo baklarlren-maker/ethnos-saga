@@ -4,7 +4,7 @@ auto_generated: true
 ---
 # 《族群》设定总览 · Story Bible Dashboard
 
-> 自动生成于 2026-12-23 11:12（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
+> 自动生成于 2026-12-23 11:34（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
 > 作品名：**族群** / *Ethnos*（暂定名（待商标检索后定名））
 
 ## 统计
@@ -20,9 +20,9 @@ auto_generated: true
 | ID | 中文名 | English | 状态 | 被引用 |
 |---|---|---|---|---|
 | [[EXS-01]] | 待定名·普通人类 | TBD-Baseline Humans | draft | 0 |
-| [[EXS-02]] | 待定名·觉醒 AI 意识的人类 | TBD-AI-Awakened Humans | draft | 0 |
-| [[EXS-03]] | 待定名·人机共生类人 | TBD-Human-Machine Hybrids | draft | 0 |
-| [[EXS-04]] | 待定名·虚拟网络原生存在 | TBD-Net-Native Beings | draft | 0 |
+| [[EXS-02]] | 待定名·觉醒 AI 意识的人类 | TBD-AI-Awakened Humans | draft | 1 |
+| [[EXS-03]] | 待定名·人机共生类人 | TBD-Human-Machine Hybrids | draft | 1 |
+| [[EXS-04]] | 待定名·虚拟网络原生存在 | TBD-Net-Native Beings | draft | 1 |
 | [[EXS-05]] | 待定名·自我觉醒的 AI 与智能体 | TBD-Self-Aware AIs & Agents | draft | 0 |
 | [[EXS-06]] | 待定名·总 AI 集合体（存在与否待定） | TBD-The Collective AI (unconfirmed) | draft | 0 |
 | [[EXS-07]] | 待定名·信仰意识投影体 | TBD-Faith Projections | draft | 0 |

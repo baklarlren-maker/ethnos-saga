@@ -8,14 +8,13 @@
 
 所有 Python 脚本统一通过 `uv` 运行（不裸调 `python`），工作目录为 `D:\Antigravity的项目工作存放文件夹\写作`：
 
-### 1. 随时投喂灵感（链接 / 论文 / 视频 / 截图）
-- **对话方式（最省事）**：直接把链接、文章、B 站/YouTube 视频或截图发给 Antigravity，说“转灵感卡”，技能 `ethnos-writer` 会自动核验来源并写入 `00-Inbox/`。
-- **命令行方式**：
+### 1. 随时投喂灵感（三通道全自动闭环）
+- **通道 ① 对话随手投喂（最省事）**：直接把链接、文章、B 站/YouTube 视频或截图发给 Antigravity，说“转灵感卡”，技能 `ethnos-writer` 会自动核验来源、拆解原理并写入 `00-Inbox/`。
+- **通道 ② 每日 08:30 自动巡航采卡（定时自动化 `ethnos-frontier-radar`）**：每天自动扫描 12 大硬核科技领域过去 24–48 小时真实突破，自动核验链接并生成 1–2 张带「3 个小说钩子 + 关联存在实体 + 防撞梗提醒」的灵感卡入库，同时推送 GitHub 与飞书新知识库。
+- **通道 ③ 每周一自动汇总候选钩子**：`ethnos-frontier-radar` 每周一自动加跑 `--weekly-digest`，汇总过去一周所有自动采集+手动投喂的灵感卡到 `03-Outline/weekly/YYYY-Www.md`。
+- **命令行方式（可选）**：
   ```powershell
   uv run --python 3.12 --with pyyaml python scripts/ingest.py --title "主题" --url "https://..." --domains "AI,脑机接口" --summary "一句话" --hooks "钩子1|钩子2|钩子3" --affects "EXS-02,EXS-03"
-  ```
-- **每周一汇总候选钩子**：
-  ```powershell
   uv run --python 3.12 --with pyyaml python scripts/ingest.py --weekly-digest
   ```
 
