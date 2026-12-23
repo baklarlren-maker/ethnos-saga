@@ -18,11 +18,11 @@ site/.quartz-cache/
 .venv/
 node_modules/
 
-# —— Obsidian 本机状态（插件配置保留，工作区布局不提交）——
+# —— Obsidian 本机状态（插件配置清单保留，插件二进制与工作区布局不提交）——
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache
-.obsidian/plugins/*/data.json
+.obsidian/plugins/*/
 .trash/
 
 # —— 系统 ——

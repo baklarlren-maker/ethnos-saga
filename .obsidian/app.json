@@ -1,1 +1,23 @@
-{"attachmentFolderPath":"07-Assets","newFileLocation":"folder","newFileFolderPath":"00-Inbox","newLinkFormat":"shortest","useMarkdownLinks":false,"alwaysUpdateLinks":true,"showFrontmatter":true,"userIgnoreFilters":["06-Publish/","node_modules/","site/"]}
+{
+  "attachmentFolderPath": "07-Assets",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00-Inbox",
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "alwaysUpdateLinks": true,
+  "showFrontmatter": true,
+  "propertiesInDocument": "visible",
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "showLineNumber": true,
+  "spellcheck": false,
+  "promptDelete": true,
+  "trashOption": "local",
+  "userIgnoreFilters": [
+    "_private/",
+    "06-Publish/",
+    "node_modules/",
+    "site/",
+    "91-Toolbox/radar/data/"
+  ]
+}

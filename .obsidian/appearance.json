@@ -1,0 +1,8 @@
+{
+  "baseFontSize": 16,
+  "textFontFamily": "Microsoft YaHei, PingFang SC, sans-serif",
+  "monospaceFontFamily": "Cascadia Mono, Consolas, monospace",
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "showRibbon": true
+}

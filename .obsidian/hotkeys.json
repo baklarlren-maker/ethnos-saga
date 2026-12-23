@@ -1,0 +1,8 @@
+{
+  "graph:open": [
+    { "modifiers": ["Mod"], "key": "G" }
+  ],
+  "templates:insert-template": [
+    { "modifiers": ["Alt"], "key": "T" }
+  ]
+}
