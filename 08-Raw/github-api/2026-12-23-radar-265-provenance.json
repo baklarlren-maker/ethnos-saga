@@ -1,0 +1,27 @@
+{
+  "raw_id": "RAW-GITHUB-RADAR-265-2026-12-23",
+  "captured_at": "2026-12-23T03:03:41Z",
+  "source_type": "github_graphql_harvest",
+  "artifact_path": "91-Toolbox/GitHub宝库_写作共创全链路.xlsx",
+  "refresh_script": "91-Toolbox/refresh_github_radar.py",
+  "admission_criteria": {
+    "min_pushed_at": "2026-06-23",
+    "archived": false,
+    "verification": "100% GitHub GraphQL API live query + 15/15 spot-check match"
+  },
+  "summary_metrics": {
+    "candidates_scanned": 4908,
+    "active_curated_repos": 265,
+    "directions": 27,
+    "worksheets": 8,
+    "search_formulas": 18,
+    "keyword_matrix_entries": 308,
+    "rejected_stale_or_archived": 60,
+    "excel_formula_errors": 0,
+    "excel_empty_cells": 0
+  },
+  "linked_digests": [
+    "91-Toolbox/README.md",
+    "90-System/READING-ROADMAP.md"
+  ]
+}

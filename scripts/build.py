@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""构建：名称同步 → 反向链接 → 关系网 → 设定总览页 → 正文目录。
+"""构建：名称同步 → 反向链接 → 关系网 → 设定总览页 → 正文目录 → 首页 Top 10 最新更新索引。
 用法：uv run --python 3.12 --with pyyaml python scripts/build.py
 """
 from __future__ import annotations
@@ -11,6 +11,7 @@ from common import ROOT, iter_md, split_fm, dump_fm, read, write_if_changed, loa
 TYPE_ZH = {"existence": "存在类别", "world": "世界", "character": "人物", "faction": "势力", "place": "地点",
            "tech": "科技", "event": "事件", "glossary": "术语"}
 BL_START, BL_END = "<!-- AUTO:BACKLINKS START -->", "<!-- AUTO:BACKLINKS END -->"
+LU_START, LU_END = "<!-- AUTO:LATEST_UPDATES START -->", "<!-- AUTO:LATEST_UPDATES END -->"
 
 
 def collect():
@@ -95,6 +96,7 @@ def backlinks(entities, docs):
 def relations_json(entities, chapters):
     nodes = [{"id": k, "name_zh": v["fm"].get("name_zh", ""), "name_en": v["fm"].get("name_en", ""),
               "type": v["fm"].get("type", ""), "status": v["fm"].get("status", ""),
+              "stars": v["fm"].get("stars", 4),
               "path": v["path"].relative_to(ROOT).as_posix(), "refs": len(v.get("refs", []))} for k, v in sorted(entities.items())]
     edges = []
     for k, v in sorted(entities.items()):
@@ -145,9 +147,10 @@ def dashboard(data, work, chapters):
         out.append(f"| {TYPE_ZH.get(t, t)} | {len(items)} |")
     out += [f"| 章节（中文） | {sum(1 for c in chapters if '/zh/' in c['path'].as_posix())} |", ""]
     for t, items in sorted(by_type.items()):
-        out += [f"## {TYPE_ZH.get(t, t)}", "", "| ID | 中文名 | English | 状态 | 被引用 |", "|---|---|---|---|---|"]
+        out += [f"## {TYPE_ZH.get(t, t)}", "", "| ID | 星级 | 中文名 | English | 状态 | 被引用 |", "|---|:---:|---|---|---|---|"]
         for n in items:
-            out.append(f"| [[{n['id']}]] | {n['name_zh']} | {n['name_en']} | {n['status']} | {n['refs']} |")
+            st = "⭐" * int(n.get("stars") or 4)
+            out.append(f"| [[{n['id']}]] | {st} | {n['name_zh']} | {n['name_en']} | {n['status']} | {n['refs']} |")
         out.append("")
     out += ["## 关系网", "", mermaid(data), "", "## 章节", "", "| 章节 | 标题 | 状态 | 出场实体 |", "|---|---|---|---|"]
     for c in sorted(data["chapters"], key=lambda x: x["path"]):
@@ -172,6 +175,98 @@ def toc(chapters):
         write_if_changed(ROOT / "02-Manuscript" / lang / "_toc.md", "\n".join(lines) + "\n")
 
 
+def _extract_title(fm: dict, body: str, fallback: str) -> str:
+    if fm.get("title"):
+        return str(fm["title"]).strip()
+    for line in body.splitlines():
+        if line.startswith("# "):
+            return line[2:].strip()
+    return fallback
+
+
+def _latest_items() -> list[dict]:
+    """收集用于首页最新更新速览的精选条目（倒序 Top 10）。"""
+    sources = [
+        ("02-Manuscript/zh", "📖 连载正文", "Chapter", 10),
+        ("04-Insight/daily-wonder", "✨ 每日震撼", "Daily Wonder", 9),
+        ("04-Insight/frontier-weekly", "🔭 每周认知边界", "Weekly Frontier", 8),
+        ("00-Inbox", "💡 前沿灵感卡", "Inspiration", 7),
+        ("03-Outline", "🗺️ 主线与卷纲", "Outline", 6),
+        ("90-System", "🧭 路线图与治理", "Governance", 5),
+    ]
+    skip_names = {"README.md", "PROMPTS.md", "_toc.md", "_learning-log.md"}
+    allowed_system = {"READING-ROADMAP.md", "CONTENT-GOVERNANCE-SOP.md"}
+    items = []
+    for folder, cat_zh, cat_en, priority in sources:
+        d = ROOT / folder
+        if not d.exists():
+            continue
+        for p in sorted(d.rglob("*.md")):
+            if p.name in skip_names or p.name.startswith("_"):
+                continue
+            rel = p.relative_to(ROOT).as_posix()
+            if folder == "90-System" and p.name not in allowed_system:
+                continue
+            fm, body, _ = split_fm(read(p))
+            if not fm:
+                continue
+            dt = str(fm.get("date") or fm.get("week") or "")
+            if not dt:
+                m = re.match(r"(\d{4}-\d{2}-\d{2}|\d{4}-W\d{2})", p.stem)
+                dt = m.group(1) if m else "2026-12-23"
+            stars = int(fm.get("stars") or 4)
+            title = _extract_title(fm, body, p.stem).replace("|", "｜")
+            summary = str(fm.get("summary") or "").strip().replace("|", "｜").replace("\n", " ")
+            if not summary:
+                summary = "点击查看详情与原始信源溯源"
+            items.append({
+                "date": dt, "stars": stars, "priority": priority,
+                "cat_zh": cat_zh, "cat_en": cat_en,
+                "title": title, "summary": summary[:96], "rel": rel,
+            })
+    tb = ROOT / "91-Toolbox" / "README.md"
+    if tb.exists():
+        fm, body, _ = split_fm(read(tb))
+        if fm.get("stars"):
+            items.append({
+                "date": str(fm.get("date") or "2026-12-23"),
+                "stars": int(fm.get("stars") or 5),
+                "priority": 4,
+                "cat_zh": "🧰 开源工具宝库",
+                "cat_en": "Toolbox",
+                "title": _extract_title(fm, body, "GitHub 宝库").replace("|", "｜"),
+                "summary": str(fm.get("summary") or "").replace("|", "｜")[:96],
+                "rel": "91-Toolbox/README.md",
+            })
+    items.sort(key=lambda x: (x["date"], x["stars"], x["priority"], x["rel"]), reverse=True)
+    return items[:10]
+
+
+def update_readme_latest() -> int:
+    items = _latest_items()
+    updated = 0
+    for fname, is_english in (("README.md", False), ("README.en.md", True)):
+        p = ROOT / fname
+        if not p.exists():
+            continue
+        text = read(p)
+        if LU_START not in text or LU_END not in text:
+            continue
+        if is_english:
+            lines = [LU_START, "| Date | Category | Rating | Title | 30-Second Highlight |", "|---|---|:---:|---|---|"]
+            for it in items:
+                lines.append(f"| `{it['date']}` | {it['cat_en']} | {'⭐' * it['stars']} | [{it['title']}]({it['rel']}) | {it['summary']} |")
+        else:
+            lines = [LU_START, "| 日期 | 栏目 | 必读星级 | 标题（点击直读） | 30 秒一句话亮点 |", "|---|---|:---:|---|---|"]
+            for it in items:
+                lines.append(f"| `{it['date']}` | {it['cat_zh']} | {'⭐' * it['stars']} | [{it['title']}]({it['rel']}) | {it['summary']} |")
+        lines.append(LU_END)
+        new = re.sub(re.escape(LU_START) + r".*?" + re.escape(LU_END), "\n".join(lines), text, flags=re.S)
+        if write_if_changed(p, new):
+            updated += 1
+    return updated
+
+
 def main():
     data_names, _ = load_names()
     names = flat_names(data_names)
@@ -182,7 +277,8 @@ def main():
     data = relations_json(entities, chapters)
     dashboard(data, data_names.get("work", {}), chapters)
     toc(chapters)
-    print(f"build ok · entities={len(entities)} chapters={len(chapters)} names_synced={n1} backlinks_updated={n2} edges={len(data['edges'])}")
+    n3 = update_readme_latest()
+    print(f"build ok · entities={len(entities)} chapters={len(chapters)} names_synced={n1} backlinks_updated={n2} edges={len(data['edges'])} readmes_updated={n3}")
 
 
 if __name__ == "__main__":

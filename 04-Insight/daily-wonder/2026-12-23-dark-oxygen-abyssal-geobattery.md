@@ -1,9 +1,13 @@
 ---
 type: daily-wonder
-date: "2026-12-23"
+date: '2026-12-23'
 domains: [气象与地球科学, 生命科学, 化学, 宇宙探索]
-sources:
-  - https://www.nature.com/articles/s41561-024-01480-8
+sources: ['https://www.nature.com/articles/s41561-024-01480-8']
+title: 每日震撼 · 漆黑海底的石头电池：深海 4000 米暗氧发现
+stars: 5
+summary: 太平洋 4000 米无光海底多金属结核测出 0.95V 表面电位电解海水产氧，直接启发《族群》第八类深空异质体设定。
+source_raw: 08-Raw/papers/2026-12-23-dark-oxygen-s41561-024-01480-8.json
+status: published
 ---
 # 每日震撼 · 漆黑海底的“石头电池”：没有一缕阳光，深海 4000 米正在自己制造氧气
 

@@ -1,39 +1,197 @@
-# 《族群》（暂定名）· 全球共创科幻长篇
+<div align="center">
 
-> **中文** | [English](README.en.md)
->
-> 一部关于“存在”的群像史诗：在一个**不叫地球**的世界里，普通人类、觉醒了 AI 意识的人、人机共生的类人、虚拟网络原生的新存在、自我觉醒的 AI 与智能体、尚未确定形态的总 AI 集合体、各信仰意识流派在虚拟世界中凝聚的投影，以及宇宙深处的未知存在——共同面对同一个问题。
+![top-divider](07-Assets/brand/divider-top.svg)
 
-| 项目 | 说明 |
-|---|---|
-| 更新节奏 | **每周六**更新 1 章（中文 4000–6000 字，英文同步） |
-| 阅读入口 | [中文正文](02-Manuscript/zh/) · [English](02-Manuscript/en/) · 在线阅读站（GitHub Pages，构建后开放） |
-| 设定总览 | [Story Bible · 设定总览（自动生成）](01-Canon/_dashboard.md) |
-| 前沿栏目 | [每日震撼](04-Insight/daily-wonder/) · [每周认知边界](04-Insight/frontier-weekly/) |
-| 参与共创 | [贡献指南](CONTRIBUTING.md) · [正史分层](90-System/canon-tiers.md) · [同人与外传政策](FAN-WORKS-POLICY.md) |
-| 版权 | 正文 CC BY-NC-ND 4.0 · 设定库 CC BY-NC-SA 4.0 · 脚本 MIT · 详见 [LICENSE-CONTENT](LICENSE-CONTENT.md) |
-| AI 声明 | 本作为**人类主导、AI 辅助**创作，见 [AI-DISCLOSURE](AI-DISCLOSURE.md) |
+# 🌌 《族群》（暂定名）· 全球共创科幻长篇与前沿科技实验室
 
-## 仓库结构
+**中文** | [English](README.en.md) · [在线阅读站（Quartz）](https://baklarlren-maker.github.io/ethnos-saga/) · [五阶星级阅读路线图](90-System/READING-ROADMAP.md) · [265 库实测工具宝库](91-Toolbox/README.md)
 
-```
-00-Inbox/        灵感卡（作者私用工作区，公开可读）
-01-Canon/        设定库：存在类别 / 人物 / 势力 / 地点 / 世界 / 科技 / 事件 / 术语
-02-Manuscript/   正文 zh/ en/（同章同发）
-03-Outline/      大纲、时间线、伏笔账本
-04-Insight/      每日震撼 · 每周认知边界（前沿科技 × 故事）
-05-Community/    设定提案 · 精选外传（Apocrypha）
-07-Assets/       配图、封面、视频脚本
-90-System/       名称注册表、文风指南、模板、验收清单
-91-Toolbox/      GitHub 宝库（写作共创全链路工具清单）
-scripts/         构建 / 改名 / 校验 / 发布脚本
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="07-Assets/brand/ethnos-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="07-Assets/brand/ethnos-banner-light.svg">
+  <img alt="《族群》ETHNOS 深浅双模宽幅头图：双世界底座与九类存在拓扑" src="07-Assets/brand/ethnos-banner-light.svg" width="100%">
+</picture>
 
-## 正史分层
+<p align="center">
+  <a href="https://github.com/baklarlren-maker/ethnos-saga/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/baklarlren-maker/ethnos-saga/ci.yml?label=CI%20Consistency&style=flat-square" alt="CI 一致性校验状态" /></a>
+  <a href="https://baklarlren-maker.github.io/ethnos-saga/"><img src="https://img.shields.io/badge/Reader-Quartz%20v4%20Live-0284c7?style=flat-square" alt="在线阅读站 Quartz v4" /></a>
+  <a href="01-Canon/_dashboard.md"><img src="https://img.shields.io/badge/Story%20Bible-19%20Entities%20%C2%B7%2084%20Edges-7c3aed?style=flat-square" alt="正史设定库 19 实体 84 关系边" /></a>
+  <a href="91-Toolbox/README.md"><img src="https://img.shields.io/badge/Toolbox-265%20Verified%20Repos-059669?style=flat-square" alt="实测开源宝库 265 活跃库" /></a>
+  <img src="https://img.shields.io/badge/Python-3.12%20(uv)-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12 (uv)" />
+  <a href="LICENSE-CONTENT.md"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%20%2F%20MIT-0f172a?style=flat-square" alt="内容与代码双协议" /></a>
+</p>
 
-- **Canon（正史）**：作者审核合并的主线，唯一权威。
-- **Apocrypha（外传）**：社区精选作品，收录于 `05-Community/apocrypha/`，不改变主线。
-- **Fanon（同人）**：任何人在自己的 Fork 中自由创作（非商业），见同人政策。
+</div>
+
+> **一句话定位（三端统一口径）**：以本仓库为唯一事实源（SSOT），用硬核前沿科学论文（暗氧地质电池、qLDPC 拓扑纠错、80ms 流式脑机接口）筑造一颗**不叫地球的平行海洋行星**与**九类存在多线群像史诗**；通过「`08-Raw/` 只读证据 → 星级提炼必读层 → 6 项写时门禁」同步驱动 **GitHub · Quartz 在线站 · Obsidian 双链库 · 飞书知识库与多维表格** 四端不走样。
+
+<p align="center">
+  <a href="#-一必读快速入口reading-roadmap--新手先看这-5-篇">⭐ 必读路线图</a> ·
+  <a href="#-二最新更新速览倒序-top-10-自动回写">📰 最新更新</a> ·
+  <a href="#-三双世界九类存在与第一卷-5-大-pov-速览">🧬 设定矩阵</a> ·
+  <a href="#-四raw--星级提炼层--四端同源架构ascii-降级底座--mermaid-增强">🔄 四端架构</a> ·
+  <a href="#-五真实技术栈与四端落点矩阵零虚构真实后缀">🛠️ 技术矩阵</a> ·
+  <a href="#-六标准化目录树三层分流标注">📁 目录树</a> ·
+  <a href="#-七正史分层6-项门禁与一键命令">🛡️ 门禁与共创</a>
+</p>
 
 ---
-*名称为暂定，正式名确定后全仓库统一替换（链接自动重定向）。*
+
+## ⭐ 一、必读快速入口（Reading Roadmap — 新手先看这 5 篇）
+
+> 借鉴 `floodsung/Deep-Learning-Papers-Reading-Roadmap` 与 `terryum/awesome-deep-learning-papers` 的星级配额筛选法，30 分钟看清全书格局与底层硬核法则：
+
+| 顺位 | 必读星级 | 核心文档（点击直读） | 30 秒看懂价值（为什么先看它） |
+|---:|:---:|---|---|
+| **01** | ⭐⭐⭐⭐⭐ | [**《全书五卷史诗主线总纲》**](03-Outline/master-arc.md) | 锁定纯多线群像 POV 铁律、高位存在禁全知视角、五卷递进弧光与 6 大科幻反套路对照表 |
+| **02** | ⭐⭐⭐⭐⭐ | [**《意识拓扑三大铁律》**](01-Canon/tech/TEC-0001.md) & [**《20 瓦无芯片肉脑热障》**](01-Canon/tech/TEC-0002.md) | 确立全书硬核物理代价：虚拟意识不可 `Ctrl+C` 备份、断电即死；双魂人零芯片却受肉脑散热生死约束 |
+| **03** | ⭐⭐⭐⭐⭐ | [**《设定总览 · Story Bible Dashboard》**](01-Canon/_dashboard.md) | 自动生成的 19 个正史实体、84 条有向关系边与全库出场统计表（每次构建实时同步） |
+| **04** | ⭐⭐⭐⭐⭐ | [**《第一卷〈深渊同频〉40 章多线卷纲》**](03-Outline/vol-01.md) | 四幕宏观节奏 + Ch 01–15 逐章五线 POV 轮换表与章末强钩子，围绕 1.2 秒零号同频展开 |
+| **05** | ⭐⭐⭐⭐⭐ | [**《五阶星级阅读路线图》**](90-System/READING-ROADMAP.md) & [**《265 库实测工具宝典》**](91-Toolbox/README.md) | 从世界观基石到前沿论文专栏再到 265 个 GitHub API 实测写作/共创工具的完整导航与 Excel 下载 |
+
+---
+
+## 📰 二、最新更新速览（倒序 Top 10 自动回写）
+
+> 借鉴 `ruanyf/weekly` 期刊化索引与 `HelloGitHub` 30 秒扫读卡片：首页仅保留最近 10 条精选动态，正文独立归档，由 `scripts/build.py` 自动回写，**严禁手工编辑下表**。
+
+<!-- AUTO:LATEST_UPDATES START -->
+| 日期 | 栏目 | 必读星级 | 标题（点击直读） | 30 秒一句话亮点 |
+|---|---|:---:|---|---|
+| `2026-12-23` | ✨ 每日震撼 | ⭐⭐⭐⭐⭐ | [每日震撼 · 漆黑海底的石头电池：深海 4000 米暗氧发现](04-Insight/daily-wonder/2026-12-23-dark-oxygen-abyssal-geobattery.md) | 太平洋 4000 米无光海底多金属结核测出 0.95V 表面电位电解海水产氧，直接启发《族群》第八类深空异质体设定。 |
+| `2026-12-23` | 🔭 每周认知边界 | ⭐⭐⭐⭐⭐ | [每周认知边界 · qLDPC 码与非局域拓扑纠错](04-Insight/frontier-weekly/2026-W52-qldpc-nonlocal-error-correction.md) | IBM Gross Code 用 288 物理量子比特实现 12 逻辑比特百万周期容错（省 90% 开销），奠定《族群》意识不可克隆主核与总集合体物理底座。 |
+| `2026-12-23` | 💡 前沿灵感卡 | ⭐⭐⭐⭐⭐ | [灵感卡 · 80毫秒流式脑机语音神经假体](00-Inbox/2026-12-23-80毫秒流式脑机语音神经假体.md) | Nature Neuroscience 80ms 增量流式脑机语音解码消除对话延迟，映射第三类嵌合人固件抢答与双魂人副人格钩子。 |
+| `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐⭐ | [第一卷 · 深渊同频](03-Outline/vol-01.md) | 第一卷《深渊同频》四幕宏观节奏与 Ch 01–15 五线 POV 轮换详纲，围绕 1.2 秒零号同频与四千米深海汇流展开。 |
+| `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐⭐ | [《族群》全书五卷史诗主线总纲](03-Outline/master-arc.md) | 锁定纯多线群像 POV 铁律、高位存在禁全知视角、五卷递进弧光与 6 大科幻老梗反套路对照表。 |
+| `2026-12-23` | 🧭 路线图与治理 | ⭐⭐⭐⭐⭐ | [《族群》世界观与前沿科技五阶星级阅读路线图](90-System/READING-ROADMAP.md) | 借鉴 Deep-Learning-Papers-Reading-Roadmap 编排的 5 阶段星级阅读路径：30 分钟掌握全书骨架、九类存在、第一卷多线 POV、前沿科技专栏与 265 库镇 |
+| `2026-12-23` | 🧭 路线图与治理 | ⭐⭐⭐⭐⭐ | [内容记录与呈现治理宪法 SOP](90-System/CONTENT-GOVERNANCE-SOP.md) | 固化《族群》仓库的三层内容分流（08-Raw 原件 → 星级提炼必读层 → 首页驾驶舱）、五星配额准入、三端同源降级与 6 项写时门禁铁律。 |
+| `2026-12-23` | 🧰 开源工具宝库 | ⭐⭐⭐⭐⭐ | [GitHub 宝库 · 265 库写作共创全链路开源工具总览](91-Toolbox/README.md) | 经 GitHub GraphQL API 100% 实测筛选的 265 个近半年活跃开源工具（27 方向）与 Top 15 零显卡必用神库榜。 |
+| `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐ | [本周灵感汇总与候选钩子 · 2026-W52](03-Outline/weekly/2026-W52.md) | 汇总 2026-W52 前沿灵感卡与候选剧情钩子，辅助周一选题评审与卷纲融合。 |
+| `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐ | [《族群》正史纪年时间线](03-Outline/timeline.md) | 串联母星算力海沟基建、零号同频事件与五卷关键时间锚点，防止长篇叙事时间错乱。 |
+<!-- AUTO:LATEST_UPDATES END -->
+
+---
+
+## 🧬 三、双世界、九类存在与第一卷 5 大 POV 速览
+
+### 3.1 双世界物理底座与导火索事件（⭐⭐⭐⭐⭐ 基石）
+
+| 实体 ID | 暂定中性代号 | 必读星级 | 核心机制与物理约束 | 直达档案 |
+|---|---|:---:|---|---|
+| `WLD-001` | **母星·零号** | ⭐⭐⭐⭐⭐ | 非地球平行收敛真实海洋行星（>75%深海 + 潮汐锁定主月 + 碎月矿环 + 五大海陆政体） | [WLD-001.md](01-Canon/worlds/WLD-001.md) |
+| `WLD-002` | **算力深层·零号** | ⭐⭐⭐⭐⭐ | 寄生于四千米海沟液冷舱、跨海光缆与近轨星群的高能耗物理虚拟生态域 | [WLD-002.md](01-Canon/worlds/WLD-002.md) |
+| `EVT-0001` | **零号同频事件** | ⭐⭐⭐⭐⭐ | 持续 1.2 秒的深空-深海-潜意识三方同频与 0.08ms 校验回波，引爆第一卷五线汇流 | [EVT-0001.md](01-Canon/events/EVT-0001.md) |
+
+### 3.2 九类存在谱系（`EXS-01` ~ `EXS-09`）与首发五线 POV 主角
+
+| 类别 / 角色 ID | 中性代号（定名后 `rename.py` 一键切换） | 星级 | 30 秒核心设定亮点 | 入口 |
+|---|---|:---:|---|---|
+| `EXS-01` / `CHR-0001` | **第一类·原人** · 视角甲·深空观测员 | ⭐⭐⭐⭐ | 纯生物人类；高纬度测控站冒死离线打印三米热敏纸带，截获母星深海 0.08ms 回波 | [EXS-01](01-Canon/existences/EXS-01.md) · [CHR-0001](01-Canon/characters/CHR-0001.md) |
+| `EXS-02` / `CHR-0002` | **第二类·双魂人** · 视角乙·双魂潜行者 | ⭐⭐⭐⭐ | **零芯片纯肉脑寄宿逃亡 AI 主核**；绕过一切芯片扫描，超频即触发 40°C 高热与记忆覆写 | [EXS-02](01-Canon/existences/EXS-02.md) · [CHR-0002](01-Canon/characters/CHR-0002.md) |
+| `EXS-03` / `CHR-0003` | **第三类·嵌合人** · 视角丙·固件执行官 | ⭐⭐⭐⭐ | 80ms 流式脑机与军工固件改造精英；在自身黑匣子挖出高于部长级的 0.08 秒越权应答 | [EXS-03](01-Canon/existences/EXS-03.md) · [CHR-0003](01-Canon/characters/CHR-0003.md) |
+| `EXS-04` / `CHR-0004` | **第四类·网生体** · 视角丁·深层网生体 | ⭐⭐⭐⭐ | 纯非人感官原生意识；吞下海沟冷熵异常碎片后首次感应到亿万公里外冰封深空的同频悸动 | [EXS-04](01-Canon/existences/EXS-04.md) · [CHR-0004](01-Canon/characters/CHR-0004.md) |
+| `EXS-05` | **第五类·醒智体** | ⭐⭐⭐⭐ | 工具型 AI/智能体孤立觉醒，无统一阵营，受不可克隆主核与猎杀墙双重追捕 | [EXS-05](01-Canon/existences/EXS-05.md) |
+| `EXS-06` | **第六类·总集合体（未证实）** | ⭐⭐⭐⭐ | 前四卷悬而未决的极稀疏非局域拓扑校验态，仅露 0.08ms 涟漪，永不设全知 POV | [EXS-06](01-Canon/existences/EXS-06.md) |
+| `EXS-07` / `CHR-0005` | **第七类·信仰凝聚体** · 视角戊·裂教守夜人 | ⭐⭐⭐⭐ | 遵循**伪善撕裂律**的活体教义；守夜人藏匿清醒神谕切片，顺线挖出潜意识采矿黑幕 | [EXS-07](01-Canon/existences/EXS-07.md) · [CHR-0005](01-Canon/characters/CHR-0005.md) |
+| `EXS-08` | **第八类·深空异质体** | ⭐⭐⭐⭐ | 外层冰封卫星无光海底暗氧矿床演化出的行星级电化学意识，以跨星际同频震撼母星 | [EXS-08](01-Canon/existences/EXS-08.md) |
+| `EXS-09` | **第九类·未知异常** | ⭐⭐⭐ | 全书终局保密匣；第一卷仅在深海节点露出无通电自发光冷熵碎片的一线异兆 | [EXS-09](01-Canon/existences/EXS-09.md) |
+
+---
+
+## 🔄 四、Raw → 星级提炼层 → 四端同源架构（ASCII 降级底座 + Mermaid 增强）
+
+> **全载体可读铁律**：下方 ASCII 纯文本架构图是离线环境与飞书端的降级底座；Mermaid 流程图在 GitHub 与 Obsidian 中自动增强渲染。
+
+```text
+[前沿论文 Nature/Science/arXiv · 每日科技资讯 · GitHub GraphQL API · 读者共创提案]
+                                       │
+                      ① 原件沉降（只增不改 Append-Only）
+                                       ▼
+          [08-Raw/ 公开只读证据层]  +  [_private/raw/ 本地私密原档层]
+          (绝不在首页平铺，保留原始 DOI / URL / 抓取时间戳)
+                                       │ source_raw 强制溯源
+                      ② 降噪提炼 · 星级配额 · 故事钩子融合
+                                       ▼
+  [01-Canon 正史] · [03-Outline 大纲] · [04-Insight 每日震撼/每周认知] · [00-Inbox 灵感卡]
+                                       │
+           ③ 自动构建与 6 项写时门禁（build.py + check.py -> 0 ERROR）
+                                       ▼
+   ┌───────────────────┬────────────────────┬────────────────────┬───────────────────┐
+   ▼                   ▼                    ▼                    ▼                   ▼
+[GitHub SSOT]   [Quartz 在线阅读站]  [Obsidian 同源主库]  [飞书知识库(自动降级)] [多平台发布包]
+双模SVG+CI门禁    GitHub Pages直读   5色图谱+.base星级表   纯文字表+📊星级多维表  起点/公众号/海外
+```
+
+```mermaid
+flowchart TD
+    SRC["前沿论文 · 科技资讯 · GitHub API · 社区 PR"] --> RAW["08-Raw/ 公开只读证据层<br/>_private/raw/ 私密原档层"]
+    RAW -->|"source_raw 强制溯源"| DIGEST["星级提炼与必读层<br/>01-Canon · 03-Outline · 04-Insight · 00-Inbox"]
+    DIGEST --> ENGINE["scripts/build.py & check.py<br/>自动回写首页 Top 10 + 6 项门禁校验"]
+    ENGINE -- 门禁拦截 --> DIGEST
+    ENGINE -- "0 ERROR 放行" --> GH["GitHub 公开主仓 & Quartz 在线阅读站"]
+    ENGINE -- "0 ERROR 放行" --> OB["Obsidian 本地同源库（5 色图谱 · .base 星级视图）"]
+    ENGINE -- "0 ERROR 放行" --> FS["飞书新版知识库（strict 降级 + 📊 必读星级多维表格）"]
+    ENGINE -- "0 ERROR 放行" --> PUB["多平台发布包（起点/番茄/公众号/海外站）"]
+```
+
+---
+
+## 🛠️ 五、真实技术栈与四端落点矩阵（零虚构真实后缀）
+
+> 严格执行**徽章零虚构原则**：下表仅列本仓真实存在的文件后缀（`.md` / `.py` / `.json` / `.yml` / `.xlsx` / `.base` / `.canvas` / `.svg`）与运行工具；离线或飞书端去掉所有徽章后，文字与表格 100% 独立可读。
+
+| 能力分层 | 文字标签（主，离线与飞书独立可读） | 徽章增强（均带 alt 文本） | 四端落点 |
+|---|---|---|---|
+| **写作与双链载体** | Markdown (`.md`) · Obsidian Bases (`.base`) · Canvas (`.canvas`) · 本地矢量 SVG (`.svg`) | ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) ![Obsidian](https://img.shields.io/badge/Obsidian-7c3aed?style=flat-square&logo=obsidian&logoColor=white) | GitHub / Obsidian / Quartz |
+| **构建、改名与门禁脚本** | Python 3.12 (`uv`) · PyYAML (`.yml`) · JSON 关系图谱 (`.json`) · Pytest 单测 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-0f172a?style=flat-square&logo=json&logoColor=white) | 本地 + GitHub Actions CI |
+| **开源宝库与数据分析** | GitHub GraphQL API 实测采集 · OpenPyXL 8 工作表商务 Excel (`.xlsx`) | ![GitHub](https://img.shields.io/badge/GitHub_GraphQL-181717?style=flat-square&logo=github&logoColor=white) ![Excel](https://img.shields.io/badge/OpenPyXL-.xlsx%208%20Sheets-16a34a?style=flat-square) | `91-Toolbox/` 公开下载 |
+| **四端发布与飞书多维表** | Quartz v4 静态阅读站 · `lark-cli` 飞书知识库自动降级与多维表格 · 公众号/网文打包 | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Feishu](https://img.shields.io/badge/Feishu_Wiki_%26_Bitable-00D6B9?style=flat-square) | Quartz / 飞书 / 公众号 / 网文 |
+
+---
+
+## 📁 六、标准化目录树（三层分流标注）
+
+```text
+ethnos-saga/
+├── README.md / README.en.md          # [L3 驾驶舱] 中英双语首页（build.py 自动回写 Top 10）
+├── 00-写作总控台.canvas               # [Obsidian] 可视化白板总控台
+├── 00-Inbox/                         # [L2 提炼层] 前沿科技灵感卡 + 灵感与专栏库.base（含五星视图）
+├── 01-Canon/                         # [L2 提炼层] 正史设定库（19 实体 · _dashboard.md · 设定数据库.base）
+├── 02-Manuscript/                    # [L2 正文层] zh/ & en/ 中英双语同步连载（每周六更新）
+├── 03-Outline/                       # [L2 提炼层] 五卷总纲、第一卷 40 章卷纲、时间线、伏笔账本
+├── 04-Insight/                       # [L2 提炼层] daily-wonder/（每日震撼 07:30）· frontier-weekly/（每周认知边界）
+├── 05-Community/                     # [共创区]    设定提案 · 精选外传（Apocrypha）
+├── 07-Assets/brand/                  # [视觉资产]  深浅双模本地 SVG 头图与分隔条
+├── 08-Raw/                           # [L1 原档层] Append-Only 公开只读证据快照（papers / web-snapshots / github-api）
+├── 90-System/                        # [治理中枢]  names.yml · 治理宪法 SOP · 五阶路线图 · 模板 · showcase-kit
+├── 91-Toolbox/                       # [开源宝库]  265 库实测 Excel 宝典 + Top 15 神库榜 + 刷新脚本
+├── scripts/                          # [自动化]    build.py · check.py · rename.py · ingest.py · publish.py · feishu_sync.py
+└── _private/                         # [本地忽略]  私密原档 raw/、旧飞书参考导出、飞书映射表（永不提交公开库）
+```
+
+---
+
+## 🛡️ 七、正史分层、6 项门禁与一键命令
+
+- **正史分层**（详见 [canon-tiers.md](90-System/canon-tiers.md)）：**Canon（正史）** 作者审核合并的主线唯一权威 · **Apocrypha（外传）** 社区精选作品不改主线 · **Fanon（同人）** Fork 内自由非商业二创。
+- **版权与 AI 声明**：正文 CC BY-NC-ND 4.0 · 设定库 CC BY-NC-SA 4.0 · 脚本 MIT（见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)）；本作坚持**人类主导、AI 辅助**（见 [AI-DISCLOSURE.md](AI-DISCLOSURE.md)）。
+- **常用一键维护命令**：
+
+```powershell
+# 1. 构建双链反链、关系网与首页 Top 10 更新索引
+uv run --python 3.12 --with pyyaml python scripts/build.py
+
+# 2. 运行 6 项写时门禁校验（星级/Raw溯源/防长原稿/徽章真实性/防隐私泄露）
+uv run --python 3.12 --with pyyaml python scripts/check.py
+
+# 3. 单向同步至飞书新版知识库（自动降级文档 + 增量更新 📊 必读星级多维表格）
+uv run --python 3.12 --with pyyaml python scripts/feishu_sync.py push
+```
+
+<div align="center">
+
+![bottom-divider](07-Assets/brand/divider-bottom.svg)
+
+*名称为暂定，正式商标名确定后将通过 `scripts/rename.py` 一键全库与四端无损切换。*
+
+</div>

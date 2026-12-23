@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:05:55",
+ "generated_at": "2026-12-23T16:30:36",
  "nodes": [
   {
    "id": "CHR-0001",
@@ -7,8 +7,9 @@
    "name_en": "POV-A Deep-Space Observer",
    "type": "character",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/characters/CHR-0001.md",
-   "refs": 8
+   "refs": 9
   },
   {
    "id": "CHR-0002",
@@ -16,8 +17,9 @@
    "name_en": "POV-B Dual-Soul Fugitive",
    "type": "character",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/characters/CHR-0002.md",
-   "refs": 8
+   "refs": 12
   },
   {
    "id": "CHR-0003",
@@ -25,8 +27,9 @@
    "name_en": "POV-C Firmware Enforcer",
    "type": "character",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/characters/CHR-0003.md",
-   "refs": 7
+   "refs": 8
   },
   {
    "id": "CHR-0004",
@@ -34,8 +37,9 @@
    "name_en": "POV-D Strata-Native",
    "type": "character",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/characters/CHR-0004.md",
-   "refs": 5
+   "refs": 10
   },
   {
    "id": "CHR-0005",
@@ -43,8 +47,9 @@
    "name_en": "POV-E Schism Watcher",
    "type": "character",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/characters/CHR-0005.md",
-   "refs": 6
+   "refs": 7
   },
   {
    "id": "EVT-0001",
@@ -52,8 +57,9 @@
    "name_en": "Zero-Resonance Incident",
    "type": "event",
    "status": "canon",
+   "stars": 5,
    "path": "01-Canon/events/EVT-0001.md",
-   "refs": 15
+   "refs": 18
   },
   {
    "id": "EXS-01",
@@ -61,6 +67,7 @@
    "name_en": "Existence-01 Baseline Humans",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-01.md",
    "refs": 12
   },
@@ -70,8 +77,9 @@
    "name_en": "Existence-02 Dual-Soul Hosts",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-02.md",
-   "refs": 8
+   "refs": 9
   },
   {
    "id": "EXS-03",
@@ -79,8 +87,9 @@
    "name_en": "Existence-03 Cyber-Hybrids",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-03.md",
-   "refs": 10
+   "refs": 12
   },
   {
    "id": "EXS-04",
@@ -88,6 +97,7 @@
    "name_en": "Existence-04 Strata-Natives",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-04.md",
    "refs": 10
   },
@@ -97,8 +107,9 @@
    "name_en": "Existence-05 Awakened Agents",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-05.md",
-   "refs": 11
+   "refs": 12
   },
   {
    "id": "EXS-06",
@@ -106,8 +117,9 @@
    "name_en": "Existence-06 The-Collective (Unconfirmed)",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-06.md",
-   "refs": 9
+   "refs": 11
   },
   {
    "id": "EXS-07",
@@ -115,6 +127,7 @@
    "name_en": "Existence-07 Faith-Condensates",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-07.md",
    "refs": 10
   },
@@ -124,6 +137,7 @@
    "name_en": "Existence-08 Cosmic-Entities",
    "type": "existence",
    "status": "canon",
+   "stars": 4,
    "path": "01-Canon/existences/EXS-08.md",
    "refs": 8
   },
@@ -133,8 +147,9 @@
    "name_en": "Existence-09 Unknown-Ninth",
    "type": "existence",
    "status": "canon",
+   "stars": 3,
    "path": "01-Canon/existences/EXS-09.md",
-   "refs": 6
+   "refs": 7
   },
   {
    "id": "TEC-0001",
@@ -142,8 +157,9 @@
    "name_en": "Three Laws of Conscious Topology",
    "type": "tech",
    "status": "canon",
+   "stars": 5,
    "path": "01-Canon/tech/TEC-0001.md",
-   "refs": 10
+   "refs": 11
   },
   {
    "id": "TEC-0002",
@@ -151,8 +167,9 @@
    "name_en": "Chip-Free Neural Hosting & 20W Barrier",
    "type": "tech",
    "status": "canon",
+   "stars": 5,
    "path": "01-Canon/tech/TEC-0002.md",
-   "refs": 6
+   "refs": 9
   },
   {
    "id": "WLD-001",
@@ -160,6 +177,7 @@
    "name_en": "Homeworld-Zero",
    "type": "world",
    "status": "canon",
+   "stars": 5,
    "path": "01-Canon/worlds/WLD-001.md",
    "refs": 6
   },
@@ -169,8 +187,9 @@
    "name_en": "The-Strata-Zero",
    "type": "world",
    "status": "canon",
+   "stars": 5,
    "path": "01-Canon/worlds/WLD-002.md",
-   "refs": 9
+   "refs": 11
   }
  ],
  "edges": [

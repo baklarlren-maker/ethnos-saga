@@ -1,6 +1,5 @@
 ---
-type: timeline
-status: canon
+{type: timeline, status: canon, title: 《族群》正史纪年时间线, date: '2026-12-23', stars: 4, summary: 串联母星算力海沟基建、零号同频事件与五卷关键时间锚点，防止长篇叙事时间错乱。}
 ---
 # 《族群》正史纪年时间线
 

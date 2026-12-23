@@ -11,12 +11,18 @@ filters:
 properties:
   note.type:
     displayName: "栏目类型"
+  note.stars:
+    displayName: "必读星级"
   note.date:
     displayName: "日期"
   note.week:
     displayName: "周次"
+  note.summary:
+    displayName: "30秒一句话亮点"
   note.domains:
     displayName: "前沿领域"
+  note.source_raw:
+    displayName: "Raw原件溯源"
   note.source_verified:
     displayName: "来源核验"
   note.affects:
@@ -26,18 +32,37 @@ properties:
 
 views:
   - type: table
+    name: "⭐⭐⭐⭐⭐ 五星必读精选"
+    filters:
+      and:
+        - 'stars == 5'
+    sort:
+      - property: date
+        direction: DESC
+    order:
+      - file.name
+      - stars
+      - type
+      - date
+      - summary
+      - source_raw
+      - affects
+
+  - type: table
     name: "灵感卡与前沿专栏"
     sort:
+      - property: stars
+        direction: DESC
       - property: file.mtime
         direction: DESC
     order:
       - file.name
+      - stars
       - type
       - date
-      - week
+      - summary
       - domains
-      - source_verified
-      - affects
+      - source_raw
       - status
 
   - type: table
@@ -47,11 +72,15 @@ views:
         - 'type == "inspiration"'
         - 'status == "inbox"'
     sort:
+      - property: stars
+        direction: DESC
       - property: date
         direction: DESC
     order:
       - file.name
+      - stars
       - date
+      - summary
       - domains
       - affects
       - source_verified

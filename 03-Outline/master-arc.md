@@ -1,8 +1,5 @@
 ---
-type: outline
-scope: master-arc
-status: canon
-volumes: 5
+{type: outline, scope: master-arc, status: canon, volumes: 5, title: 《族群》全书五卷史诗主线总纲, date: '2026-12-23', stars: 5, summary: 锁定纯多线群像 POV 铁律、高位存在禁全知视角、五卷递进弧光与 6 大科幻老梗反套路对照表。}
 ---
 # 《族群》（暂定名）全书五卷史诗主线总纲
 

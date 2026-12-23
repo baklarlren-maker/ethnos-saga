@@ -10,6 +10,9 @@ relations:
 - {to: EVT-0001, type: 异常余波, note: 零号同频事件底层日志中检出不属于前八类的第九种拓扑签名}
 - {to: EXS-06, type: 隐秘关联, note: 其签名频率与疑似总集合体波纹呈精确相位反演}
 reality_projection: 待中后期揭晓（全书终极战略暗格）
+date: '2026-12-23'
+stars: 3
+summary: 全书终局保密匣，第一卷仅在海沟深处露出无通电自发光冷熵碎片的一线异兆。
 ---
 # 第九类·未知异常
 
@@ -27,5 +30,5 @@ reality_projection: 待中后期揭晓（全书终极战略暗格）
 
 **出场章节（0）**：暂无
 
-**被引用（6）**：[[CHR-0004]]、[[EVT-0001]]、[[foreshadow-ledger]]、[[master-arc]]、[[timeline]]、[[vol-01]]
+**被引用（7）**：[[CHR-0004]]、[[EVT-0001]]、[[EXS-06]]、[[foreshadow-ledger]]、[[master-arc]]、[[timeline]]、[[vol-01]]
 <!-- AUTO:BACKLINKS END -->

@@ -1,0 +1,21 @@
+{
+  "raw_id": "RAW-PAPER-2025-STREAMING-BCI",
+  "captured_at": "2026-12-23T08:30:00+08:00",
+  "source_type": "peer_reviewed_paper",
+  "title": "A streaming brain-to-voice neuroprosthesis to restore naturalistic communication",
+  "institution": "UCSF & UC Berkeley",
+  "journal": "Nature Neuroscience",
+  "year": 2025,
+  "doi": "10.1038/s41593-025-01905-6",
+  "source_url": "https://www.nature.com/articles/s41593-025-01905-6",
+  "source_verified": true,
+  "verified_facts": [
+    "Decodes motor-cortex neural activity in ~80 ms streaming increments to synthesize naturalistic voice in near real time.",
+    "Eliminates multi-second offline sentence-end decoding delays of earlier speech BCIs and synthesizes personalized voice."
+  ],
+  "linked_digests": [
+    "00-Inbox/2026-12-23-80毫秒流式脑机语音神经假体.md",
+    "01-Canon/existences/EXS-03.md",
+    "01-Canon/characters/CHR-0003.md"
+  ]
+}

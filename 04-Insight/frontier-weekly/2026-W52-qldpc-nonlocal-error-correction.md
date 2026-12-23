@@ -1,12 +1,15 @@
 ---
 type: frontier-weekly
-week: "2026-W52"
+week: 2026-W52
 domains: [密码学, 物理, AI×数学, 量子计算]
 difficulty: 3
-sources:
-  - https://www.nature.com/articles/s41586-024-07107-7
-  - https://arxiv.org/abs/2308.07915
-  - https://www.ibm.com/quantum/blog/nature-qldpc-error-correction
+sources: ['https://www.nature.com/articles/s41586-024-07107-7', 'https://arxiv.org/abs/2308.07915', 'https://www.ibm.com/quantum/blog/nature-qldpc-error-correction']
+title: 每周认知边界 · qLDPC 码与非局域拓扑纠错
+date: '2026-12-23'
+stars: 5
+summary: IBM Gross Code 用 288 物理量子比特实现 12 逻辑比特百万周期容错（省 90% 开销），奠定《族群》意识不可克隆主核与总集合体物理底座。
+source_raw: 08-Raw/papers/2026-12-23-qldpc-gross-code-s41586-024-07107-7.json
+status: published
 ---
 # 每周认知边界 · 为什么量子计算正在放弃“邻里互查”？——读懂 qLDPC 码与非局域拓扑纠错
 

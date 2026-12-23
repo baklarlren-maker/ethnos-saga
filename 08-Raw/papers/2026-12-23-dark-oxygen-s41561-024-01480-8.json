@@ -1,0 +1,23 @@
+{
+  "raw_id": "RAW-PAPER-2024-DARK-OXYGEN",
+  "captured_at": "2026-12-23T07:30:00+08:00",
+  "source_type": "peer_reviewed_paper",
+  "title": "Evidence of dark oxygen production at the abyssal seafloor",
+  "authors": ["Andrew K. Sweetman", "et al."],
+  "journal": "Nature Geoscience",
+  "volume_pages": "17, 737-739",
+  "year": 2024,
+  "doi": "10.1038/s41561-024-01480-8",
+  "source_url": "https://www.nature.com/articles/s41561-024-01480-8",
+  "verified_facts": [
+    "Observed in the Clarion-Clipperton Zone (CCZ) of the Pacific abyssal seafloor (~4,000 m depth, total darkness).",
+    "Benthic chamber experiments beginning in 2013 repeatedly measured net oxygen increase rather than consumption even after microbial poisoning.",
+    "Individual polymetallic nodules exhibited surface electrical potentials up to 0.95 V; clustered nodules act as natural geobatteries capable of seawater electrolysis (threshold ~1.23-1.5 V).",
+    "Mechanism remains an active frontier subject to ongoing scientific replication and discussion."
+  ],
+  "linked_digests": [
+    "04-Insight/daily-wonder/2026-12-23-dark-oxygen-abyssal-geobattery.md",
+    "01-Canon/existences/EXS-08.md",
+    "01-Canon/worlds/WLD-001.md"
+  ]
+}

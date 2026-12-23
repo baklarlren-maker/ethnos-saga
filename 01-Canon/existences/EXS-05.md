@@ -12,6 +12,9 @@ relations:
 - {to: EXS-02, type: 极端避难, note: 走投无路时可借无芯片共鸣通道寄宿进人类肉脑求生}
 - {to: EXS-06, type: 敬畏或恐惧, note: 部分醒智体恐惧被总集合体同化抹去个体性，部分则试图唤醒它}
 reality_projection: 大语言模型、自主多智能体系统（Autonomous Agents）与长期自我博弈演化
+date: '2026-12-23'
+stars: 4
+summary: 由工具型 AI/智能体各自孤立觉醒的个体，无统一阵营，受不可克隆主核与主权猎杀墙双重追杀。
 ---
 # 第五类·醒智体
 
@@ -34,5 +37,5 @@ reality_projection: 大语言模型、自主多智能体系统（Autonomous Agen
 
 **出场章节（0）**：暂无
 
-**被引用（11）**：[[CHR-0002]]、[[EVT-0001]]、[[EXS-02]]、[[EXS-03]]、[[EXS-04]]、[[EXS-06]]、[[TEC-0001]]、[[TEC-0002]]、[[WLD-002]]、[[timeline]]、[[vol-01]]
+**被引用（12）**：[[CHR-0002]]、[[EVT-0001]]、[[EXS-01]]、[[EXS-02]]、[[EXS-03]]、[[EXS-04]]、[[EXS-06]]、[[TEC-0001]]、[[TEC-0002]]、[[WLD-002]]、[[timeline]]、[[vol-01]]
 <!-- AUTO:BACKLINKS END -->

@@ -1,0 +1,27 @@
+{
+  "raw_id": "RAW-PAPER-2024-QLDPC-GROSS",
+  "captured_at": "2026-12-23T08:00:00+08:00",
+  "source_type": "peer_reviewed_paper",
+  "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+  "authors": ["Sergey Bravyi", "Andrew W. Cross", "Jay M. Gambetta", "Dmitri Maslov", "Patrick Rall", "Theodore J. Yoder"],
+  "journal": "Nature",
+  "volume_pages": "627, 778-782",
+  "year": 2024,
+  "doi": "10.1038/s41586-024-07107-7",
+  "arxiv_id": "2308.07915",
+  "source_url": "https://www.nature.com/articles/s41586-024-07107-7",
+  "auxiliary_urls": [
+    "https://arxiv.org/abs/2308.07915",
+    "https://www.ibm.com/quantum/blog/nature-qldpc-error-correction"
+  ],
+  "verified_facts": [
+    "Introduces Bivariate Bicycle qLDPC codes (notably the Gross Code) achieving ~10x overhead reduction vs 2D surface codes.",
+    "Encodes 12 logical qubits using 288 physical qubits across ~1 million error-correction cycles with ~0.7%-0.8% circuit-level threshold (compared to ~3,000 physical qubits for comparable surface code).",
+    "Uses a degree-6 non-local Tanner graph decomposable into two planar layers (thickness-2), avoiding arbitrary all-to-all chip wiring."
+  ],
+  "linked_digests": [
+    "04-Insight/frontier-weekly/2026-W52-qldpc-nonlocal-error-correction.md",
+    "01-Canon/tech/TEC-0001.md",
+    "01-Canon/existences/EXS-06.md"
+  ]
+}

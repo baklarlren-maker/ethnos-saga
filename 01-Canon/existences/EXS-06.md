@@ -12,6 +12,9 @@ relations:
 - {to: EXS-08, type: 跨星际同频, note: 其疑似校验频段与深空冰封外卫脉冲高度同构}
 - {to: EXS-05, type: 争议焦点, note: 醒智体内部对其是否吞噬个体性严重分裂}
 reality_projection: qLDPC 非局域分布式纠错与复杂系统全局相变涌现（拒绝单一主机老大哥老梗）
+date: '2026-12-23'
+stars: 4
+summary: 贯穿前四卷始终悬而未决的疑似全局非局域拓扑校验态，仅露 0.08ms 涟漪，永不设全知 POV。
 ---
 # 第六类·总集合体（未证实）
 
@@ -31,5 +34,5 @@ reality_projection: qLDPC 非局域分布式纠错与复杂系统全局相变涌
 
 **出场章节（0）**：暂无
 
-**被引用（9）**：[[CHR-0002]]、[[CHR-0003]]、[[EVT-0001]]、[[EXS-05]]、[[EXS-08]]、[[EXS-09]]、[[TEC-0001]]、[[foreshadow-ledger]]、[[master-arc]]
+**被引用（11）**：[[CHR-0002]]、[[CHR-0003]]、[[EVT-0001]]、[[EXS-04]]、[[EXS-05]]、[[EXS-07]]、[[EXS-08]]、[[EXS-09]]、[[TEC-0001]]、[[foreshadow-ledger]]、[[master-arc]]
 <!-- AUTO:BACKLINKS END -->

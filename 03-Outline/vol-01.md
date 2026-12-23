@@ -1,9 +1,5 @@
 ---
-type: outline
-scope: volume-01
-title: 第一卷 · 深渊同频
-status: canon
-chapters: 40
+{type: outline, scope: volume-01, title: 第一卷 · 深渊同频, status: canon, chapters: 40, date: '2026-12-23', stars: 5, summary: 第一卷《深渊同频》四幕宏观节奏与 Ch 01–15 五线 POV 轮换详纲，围绕 1.2 秒零号同频与四千米深海汇流展开。}
 ---
 # 第一卷《深渊同频》· 40 章纯多线群像卷纲
 

@@ -10,10 +10,14 @@ properties:
     displayName: "实体 ID"
   note.type:
     displayName: "类型"
+  note.stars:
+    displayName: "必读星级"
   note.name_zh:
     displayName: "中文名"
   note.name_en:
     displayName: "English"
+  note.summary:
+    displayName: "30秒一句话亮点"
   note.status:
     displayName: "正史状态"
   note.existence:
@@ -23,30 +27,49 @@ properties:
 
 views:
   - type: table
+    name: "⭐⭐⭐⭐⭐ 核心必读基石"
+    filters:
+      and:
+        - 'stars == 5'
+    sort:
+      - property: id
+        direction: ASC
+    order:
+      - id
+      - stars
+      - name_zh
+      - summary
+      - status
+
+  - type: table
     name: "设定总表"
     sort:
+      - property: stars
+        direction: DESC
       - property: type
         direction: ASC
       - property: id
         direction: ASC
     order:
       - id
-      - file.name
-      - type
+      - stars
       - name_zh
-      - name_en
+      - type
+      - summary
       - status
       - existence
-      - reality_projection
 
   - type: cards
     name: "存在与角色卡片"
     sort:
+      - property: stars
+        direction: DESC
       - property: id
         direction: ASC
     order:
       - id
+      - stars
       - name_zh
       - name_en
-      - type
+      - summary
       - status

@@ -1,14 +1,49 @@
+---
+type: toolbox
+title: "GitHub 宝库 · 265 库写作共创全链路开源工具总览"
+date: "2026-12-23"
+stars: 5
+summary: "经 GitHub GraphQL API 100% 实测筛选的 265 个近半年活跃开源工具（27 方向）与 Top 15 零显卡必用神库榜。"
+source_raw: "08-Raw/github-api/2026-12-23-radar-265-provenance.json"
+status: canon
+---
 # 🧰 GitHub 宝库 · 《族群》写作共创全链路开源工具总览
 
-> **完整 8 工作表商务版 Excel 下载**：`91-Toolbox/GitHub宝库_写作共创全链路.xlsx`
-> **数据采集时间**：2026-12-23 03:03:41 UTC（100% GitHub GraphQL API 实测，严守近 6 个月有推送 ≥ `2026-06-23` 且未归档红线）
-> **收录规模**：精选 **265** 个活跃王牌库（覆盖 **27** 个方向）+ **308** 组检索关键词矩阵 + **60** 个实测淘汰避坑名库
+> **完整 8 工作表商务版 Excel 下载**：[`91-Toolbox/GitHub宝库_写作共创全链路.xlsx`](GitHub宝库_写作共创全链路.xlsx)
+> **数据采集时间**：`2026-12-23 03:03:41 UTC`（100% GitHub GraphQL API 实测，原始溯源见 [`08-Raw/github-api/2026-12-23-radar-265-provenance.json`](../08-Raw/github-api/2026-12-23-radar-265-provenance.json)）
+> **严格准入红线（仿 `terryum/awesome-deep-learning-papers` 配额制）**：4,908 个候选库实测筛选 → 仅保留近 6 个月有推送（`pushed >= 2026-06-23`）且未归档的 **265 个活跃王牌库（27 方向）**，另附 **308 组检索词矩阵** 与 **60 个实测淘汰避坑名库**。
 
 ## 一键刷新最新星标数据
 
 ```powershell
 uv run --python 3.12 --with openpyxl python 91-Toolbox/refresh_github_radar.py
 ```
+
+---
+
+## ⭐ Top 15 镇馆必用神库卡片榜（⭐⭐⭐⭐⭐ S 级精选，30 秒扫读）
+
+> 借鉴 `HelloGitHub` 卡片式筛选，从 265 库中严选 15 个对本机 **Windows + 32G 内存 + Intel Arc 2G 核显** 最友好、即装即用的全链路核心武器：
+
+| 顺位 | 星级 | 仓库名称（实测 Stars） | 闭环环节 | 30 秒核心亮点与本机适配 |
+|---:|:---:|---|---|---|
+| **01** | ⭐⭐⭐⭐⭐ | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (`223,157★`) | ① 灵感采集 | 把复杂 JS 网页一键转成干净 LLM Markdown，零显卡 API 直出 |
+| **02** | ⭐⭐⭐⭐⭐ | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (`217,601★`) | ① 灵感采集 | 全网视频/字幕/音频无损下载神器，本机 CPU 秒级运行 |
+| **03** | ⭐⭐⭐⭐⭐ | [n8n-io/n8n](https://github.com/n8n-io/n8n) (`215,007★`) | ⑦ 自动化编排 | 可视化定时工作流引擎，串联 RSS、飞书与 GitHub 自动触发 |
+| **04** | ⭐⭐⭐⭐⭐ | [anthropics/skills](https://github.com/anthropics/skills) (`210,976★`) | ⑦ Agent 技能 | 标准化 Agent Skills 规范与精选技能参考库 |
+| **05** | ⭐⭐⭐⭐⭐ | [microsoft/markitdown](https://github.com/microsoft/markitdown) (`203,757★`) | ① 灵感采集 | PDF/Office/音频转干净 Markdown，零显卡本地轻量直跑 |
+| **06** | ⭐⭐⭐⭐⭐ | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (`164,057★`) | ② 设定与图谱 | 文本/代码库一键构建可查询知识图谱与社区聚类 |
+| **07** | ⭐⭐⭐⭐⭐ | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) (`91,623★`) | ② 设定与图谱 | 纯文本绘制角色关系网、时间线与架构图，GitHub/Obsidian 原生渲染 |
+| **08** | ⭐⭐⭐⭐⭐ | [blader/humanizer](https://github.com/blader/humanizer) (`83,619★`) | ③ 写作润色 | 专门消除 AI 模板腔与套话，提升中文与英文长篇文学质感 |
+| **09** | ⭐⭐⭐⭐⭐ | [typst/typst](https://github.com/typst/typst) (`58,040★`) | ⑥ 电子书出版 | 现代毫秒级排版引擎，把长篇 Markdown 一键排成出版级 PDF |
+| **10** | ⭐⭐⭐⭐⭐ | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) (`47,762★`) | ① 灵感采集 | 万物皆可 RSS，为 12 领域前沿科技雷达提供稳定信源订阅 |
+| **11** | ⭐⭐⭐⭐⭐ | [jgm/pandoc](https://github.com/jgm/pandoc) (`47,348★`) | ⑥ 电子书出版 | Markdown 转 EPUB/DOCX/PDF 的行业事实标准，零显卡秒转 |
+| **12** | ⭐⭐⭐⭐⭐ | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) (`41,283★`) | ④ 防吃书记忆 | 轻量图谱增强 RAG，百万字长篇设定一致性检索利器 |
+| **13** | ⭐⭐⭐⭐⭐ | [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) (`39,184★`) | ⑤ 多语种翻译 | 保留公式与版式的双语论文精翻工具，速读 Nature/arXiv 前沿论文 |
+| **14** | ⭐⭐⭐⭐⭐ | [larksuite/cli](https://github.com/larksuite/cli) (`18,470★`) | ⑥ 飞书同步 | 飞书官方 Go 原生 CLI，驱动本库知识库与多维表格自动同步 |
+| **15** | ⭐⭐⭐⭐⭐ | [sparanoid/chinese-copywriting-guidelines](https://github.com/sparanoid/chinese-copywriting-guidelines) (`15,897★`) | ④ 文风校对 | 中文文案排版指北，规范中英文混排空格、标点与数字格式 |
+
+---
 
 ## 27 大方向精选代表库速查
 
@@ -48,7 +83,7 @@ uv run --python 3.12 --with openpyxl python 91-Toolbox/refresh_github_radar.py
 |---|---|---|---|
 | 链路 01 | **单一真源双链写作底座** | Obsidian + Vinzent03/obsidian-git + SilentVoid13/Templater + platers/obsidian-linter + scripts/build.py & rename.py | ✅ 本机零显卡全速直跑 |
 | 链路 02 | **全球共创门户与公开知识图谱站** | GitHub + jackyzha0/quartz + .github/workflows/pages.yml + cla-assistant/cla-assistant + lycheeverse/lychee | ✅ 全云端 GitHub Actions 零本机消耗 |
-| 链路 03 | **飞书新知识库自动发布与评论回流** | larksuite/cli + scripts/feishu_sync.py + GitHub Issues | ✅ 本机零显卡直跑 (Go 原生二进制) |
+| 链路 03 | **飞书新知识库自动发布与评论回流** | larksuite/cli + scripts/feishu_sync.py + 飞书多维表格 + GitHub Issues | ✅ 本机零显卡直跑 (Go 原生二进制) |
 | 链路 04 | **微信公众号精美排版 + 网文多平台分发** | doocs/md + scripts/publish.py + wechat-article/wechat-article-exporter + wechatsync/Wechatsync | ✅ 本机零显卡直跑 (Python + 浏览器) |
 | 链路 05 | **前沿科技灵感采集与视频论文转卡片** | DIYgod/RSSHub + RSSNext/Folo + firecrawl/firecrawl + microsoft/markitdown + yt-dlp/yt-dlp + scripts/ingest.py | ✅ 本机 CPU 轻量直跑（视频转写用 faster-whisper/whisper.cpp CPU 版） |
 | 链路 06 | **百万字长篇设定一致性与防吃书记忆** | HKUDS/LightRAG + getzep/graphiti + mem0ai/mem0 + huacnlee/autocorrect + vale-cli/vale + scripts/check.py & lint_style.py | ✅ 本机直跑 (LLM 推理走云端 API，向量/图谱索引轻量存本地) |

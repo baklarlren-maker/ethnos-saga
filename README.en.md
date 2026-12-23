@@ -1,24 +1,100 @@
-# *Ethnos* (working title) · A Globally Co-created Sci-Fi Saga
+<div align="center">
 
-> [中文](README.md) | **English**
->
-> An ensemble epic about *existence*. On a world that is **not called Earth**, ordinary humans, humans awakened with AI consciousness, human–machine hybrids, natives of the virtual network, self-aware AIs and agents, a still-undefined collective AI, the condensed projections of the world's faiths and schools of thought inside the virtual realm, and unknown beings from deep space all face the same question.
+![top-divider](07-Assets/brand/divider-top.svg)
 
-| Item | Details |
-|---|---|
-| Release schedule | **One chapter every Saturday** (Chinese original + English edition released together) |
-| Read | [Chinese](02-Manuscript/zh/) · [English](02-Manuscript/en/) · Web reader (GitHub Pages, coming soon) |
-| Story Bible | [Auto-generated dashboard](01-Canon/_dashboard.md) |
-| Frontier columns | [Daily Wonder](04-Insight/daily-wonder/) · [Weekly Frontier](04-Insight/frontier-weekly/) |
-| Contribute | [Contributing](CONTRIBUTING.en.md) · [Canon tiers](90-System/canon-tiers.md) · [Fan Works Policy](FAN-WORKS-POLICY.md) |
-| License | Manuscript CC BY-NC-ND 4.0 · Lore CC BY-NC-SA 4.0 · Scripts MIT · see [LICENSE-CONTENT](LICENSE-CONTENT.md) |
-| AI disclosure | **Human-led, AI-assisted** writing — see [AI-DISCLOSURE](AI-DISCLOSURE.md) |
+# 🌌 *Ethnos* (Working Title) · Globally Co-Created Sci-Fi Saga & Frontier Science Lab
 
-## Canon tiers
+[中文](README.md) | **English** · [Online Reader (Quartz)](https://baklarlren-maker.github.io/ethnos-saga/) · [5-Stage Reading Roadmap](90-System/READING-ROADMAP.md) · [265 Verified Tools](91-Toolbox/README.md)
 
-- **Canon** — the main storyline merged by the author; the single source of truth.
-- **Apocrypha** — curated community works in `05-Community/apocrypha/`; they never alter Canon.
-- **Fanon** — free non-commercial creation in your own fork (see the Fan Works Policy).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="07-Assets/brand/ethnos-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="07-Assets/brand/ethnos-banner-light.svg">
+  <img alt="Ethnos Sci-Fi Saga Dual-Theme Banner" src="07-Assets/brand/ethnos-banner-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/baklarlren-maker/ethnos-saga/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/baklarlren-maker/ethnos-saga/ci.yml?label=CI%20Consistency&style=flat-square" alt="CI Consistency Status" /></a>
+  <a href="https://baklarlren-maker.github.io/ethnos-saga/"><img src="https://img.shields.io/badge/Reader-Quartz%20v4%20Live-0284c7?style=flat-square" alt="Quartz v4 Live Reader" /></a>
+  <a href="01-Canon/_dashboard.md"><img src="https://img.shields.io/badge/Story%20Bible-19%20Entities%20%C2%B7%2084%20Edges-7c3aed?style=flat-square" alt="Story Bible 19 Entities 84 Edges" /></a>
+  <a href="91-Toolbox/README.md"><img src="https://img.shields.io/badge/Toolbox-265%20Verified%20Repos-059669?style=flat-square" alt="265 Verified Open-Source Repos" /></a>
+  <img src="https://img.shields.io/badge/Python-3.12%20(uv)-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12 (uv)" />
+  <a href="LICENSE-CONTENT.md"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%20%2F%20MIT-0f172a?style=flat-square" alt="Dual Content and Code License" /></a>
+</p>
+
+</div>
+
+> **Core Positioning (Single Source of Truth)**: A bilingual (Chinese / English) hard sci-fi ensemble saga set on **a parallel ocean world not called Earth**, grounded in real peer-reviewed breakthroughs (abyssal dark oxygen geobatteries, qLDPC topological quantum error correction, 80ms streaming brain-to-voice decoding). Governed by a strict **`08-Raw/` -> Star-Rated Digest/Canon -> 6-Rule Lint Gate** pipeline syncing GitHub, Quartz, Obsidian, and Feishu Wiki + Bitable.
 
 ---
-*All names are provisional. Once the final title is chosen it will be replaced repository-wide (links redirect automatically).*
+
+## ⭐ 1. Must-Read Quickstart (Reading Roadmap — Start with These 5)
+
+| Order | Priority | Core Document | 30-Second Value |
+|---:|:---:|---|---|
+| **01** | ⭐⭐⭐⭐⭐ | [**5-Volume Epic Master Arc**](03-Outline/master-arc.md) | Multi-POV *GoT*-style ensemble rules, no omniscient POV for cosmic entities, and 6 anti-cliché sci-fi solutions |
+| **02** | ⭐⭐⭐⭐⭐ | [**Three Laws of Conscious Topology**](01-Canon/tech/TEC-0001.md) & [**20W Chip-Free Neural Hosting**](01-Canon/tech/TEC-0002.md) | Hard physical costs: unclonable eigen-cores (power loss = permanent death) and silicon-free dual-soul hosts under a 20W brain heat barrier |
+| **03** | ⭐⭐⭐⭐⭐ | [**Story Bible Dashboard (Auto-Generated)**](01-Canon/_dashboard.md) | Live index of all 19 Canon entities, 84 directed relation edges, and backlink statistics |
+| **04** | ⭐⭐⭐⭐⭐ | [**Volume 1 *Abyssal Resonance* (40-Chapter Outline)**](03-Outline/vol-01.md) | 4-act structure and Ch 01–15 chapter-by-chapter 5-POV rotation sparked by the 1.2s Zero-Resonance Incident |
+| **05** | ⭐⭐⭐⭐⭐ | [**5-Stage Reading Roadmap**](90-System/READING-ROADMAP.md) & [**265-Repo Open-Source Toolbox**](91-Toolbox/README.md) | Complete progressive guide from Story Bible pillars to 265 GraphQL-verified writing/co-creation tools |
+
+---
+
+## 📰 2. Latest Updates (Auto-Populated Top 10)
+
+<!-- AUTO:LATEST_UPDATES START -->
+| Date | Category | Rating | Title | 30-Second Highlight |
+|---|---|:---:|---|---|
+| `2026-12-23` | Daily Wonder | ⭐⭐⭐⭐⭐ | [每日震撼 · 漆黑海底的石头电池：深海 4000 米暗氧发现](04-Insight/daily-wonder/2026-12-23-dark-oxygen-abyssal-geobattery.md) | 太平洋 4000 米无光海底多金属结核测出 0.95V 表面电位电解海水产氧，直接启发《族群》第八类深空异质体设定。 |
+| `2026-12-23` | Weekly Frontier | ⭐⭐⭐⭐⭐ | [每周认知边界 · qLDPC 码与非局域拓扑纠错](04-Insight/frontier-weekly/2026-W52-qldpc-nonlocal-error-correction.md) | IBM Gross Code 用 288 物理量子比特实现 12 逻辑比特百万周期容错（省 90% 开销），奠定《族群》意识不可克隆主核与总集合体物理底座。 |
+| `2026-12-23` | Inspiration | ⭐⭐⭐⭐⭐ | [灵感卡 · 80毫秒流式脑机语音神经假体](00-Inbox/2026-12-23-80毫秒流式脑机语音神经假体.md) | Nature Neuroscience 80ms 增量流式脑机语音解码消除对话延迟，映射第三类嵌合人固件抢答与双魂人副人格钩子。 |
+| `2026-12-23` | Outline | ⭐⭐⭐⭐⭐ | [第一卷 · 深渊同频](03-Outline/vol-01.md) | 第一卷《深渊同频》四幕宏观节奏与 Ch 01–15 五线 POV 轮换详纲，围绕 1.2 秒零号同频与四千米深海汇流展开。 |
+| `2026-12-23` | Outline | ⭐⭐⭐⭐⭐ | [《族群》全书五卷史诗主线总纲](03-Outline/master-arc.md) | 锁定纯多线群像 POV 铁律、高位存在禁全知视角、五卷递进弧光与 6 大科幻老梗反套路对照表。 |
+| `2026-12-23` | Governance | ⭐⭐⭐⭐⭐ | [《族群》世界观与前沿科技五阶星级阅读路线图](90-System/READING-ROADMAP.md) | 借鉴 Deep-Learning-Papers-Reading-Roadmap 编排的 5 阶段星级阅读路径：30 分钟掌握全书骨架、九类存在、第一卷多线 POV、前沿科技专栏与 265 库镇 |
+| `2026-12-23` | Governance | ⭐⭐⭐⭐⭐ | [内容记录与呈现治理宪法 SOP](90-System/CONTENT-GOVERNANCE-SOP.md) | 固化《族群》仓库的三层内容分流（08-Raw 原件 → 星级提炼必读层 → 首页驾驶舱）、五星配额准入、三端同源降级与 6 项写时门禁铁律。 |
+| `2026-12-23` | Toolbox | ⭐⭐⭐⭐⭐ | [GitHub 宝库 · 265 库写作共创全链路开源工具总览](91-Toolbox/README.md) | 经 GitHub GraphQL API 100% 实测筛选的 265 个近半年活跃开源工具（27 方向）与 Top 15 零显卡必用神库榜。 |
+| `2026-12-23` | Outline | ⭐⭐⭐⭐ | [本周灵感汇总与候选钩子 · 2026-W52](03-Outline/weekly/2026-W52.md) | 汇总 2026-W52 前沿灵感卡与候选剧情钩子，辅助周一选题评审与卷纲融合。 |
+| `2026-12-23` | Outline | ⭐⭐⭐⭐ | [《族群》正史纪年时间线](03-Outline/timeline.md) | 串联母星算力海沟基建、零号同频事件与五卷关键时间锚点，防止长篇叙事时间错乱。 |
+<!-- AUTO:LATEST_UPDATES END -->
+
+---
+
+## 🔄 3. Architecture: `08-Raw/` → Star-Rated Canon/Digest → 4-End Sync
+
+```text
+[Peer-Reviewed Papers · Frontier Feeds · GitHub GraphQL API · Community PRs]
+                                     │ Append-Only
+                                     ▼
+        [08-Raw/ Public Read-Only Evidence] + [_private/raw/ Private Archive]
+                                     │ source_raw Traceability
+                                     ▼
+   [01-Canon] · [03-Outline] · [04-Insight Daily/Weekly] · [00-Inbox Inspiration]
+                                     │ build.py + check.py (6-Rule Lint Gate)
+                                     ▼
+  GitHub SSOT  ·  Quartz Web Reader  ·  Obsidian Vault  ·  Feishu Wiki & Bitable
+```
+
+```mermaid
+flowchart LR
+  RAW["08-Raw/ Read-Only Evidence"] --> DIGEST["Star-Rated Canon & Digests"]
+  DIGEST --> GATE["build.py + check.py (6-Rule Lint)"]
+  GATE --> GH["GitHub SSOT & Quartz Reader"]
+  GATE --> OB["Obsidian Vault (Graph & Bases)"]
+  GATE --> FS["Feishu Degraded Docs & Bitable"]
+```
+
+---
+
+## 🛡️ 4. Canon Tiers, License & Contributing
+
+- **Canon** — author-merged main storyline (single source of truth).
+- **Apocrypha** — curated community works in `05-Community/apocrypha/`; never alter Canon.
+- **Fanon** — free non-commercial creation in your own fork (see [FAN-WORKS-POLICY.md](FAN-WORKS-POLICY.md)).
+- **License & AI Disclosure**: Manuscript CC BY-NC-ND 4.0 · Lore CC BY-NC-SA 4.0 · Scripts MIT ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)) · Human-led, AI-assisted ([AI-DISCLOSURE.md](AI-DISCLOSURE.md)) · [Contributing Guide](CONTRIBUTING.en.md).
+
+<div align="center">
+
+![bottom-divider](07-Assets/brand/divider-bottom.svg)
+
+*All names are provisional; once finalized, `scripts/rename.py` propagates changes across every file and platform.*
+
+</div>
