@@ -2,3 +2,5 @@
 
 | 日期 | 栏目 | 主题 | 领域 | 难度(1-5) | 关键来源 | 文件 |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | 每日震撼 | 漆黑海底的“石头电池”：深海暗氧（Dark Oxygen）与地质电池 | 地球科学/化学/生命科学 | 2 | https://www.nature.com/articles/s41561-024-01480-8 | [[2026-12-23-dark-oxygen-abyssal-geobattery]] |
+| 2026-12-23 | 每周认知边界 | qLDPC 量子低密度奇偶校验码（Gross Code）与非局域拓扑纠错 | 密码学/物理/量子计算 | 3 | https://www.nature.com/articles/s41586-024-07107-7 | [[2026-W52-qldpc-nonlocal-error-correction]] |

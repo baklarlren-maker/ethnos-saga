@@ -12,6 +12,7 @@ site/public/
 site/.quartz-cache/
 91-Toolbox/radar/data_harvest.log
 91-Toolbox/radar/_probe.py
+91-Toolbox/radar/data/candidates.json
 **/__pycache__/
 .pytest_cache/
 .venv/

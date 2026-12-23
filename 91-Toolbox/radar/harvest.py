@@ -27,9 +27,17 @@ def gql(query: str, retries: int = 4):
     try:
         for i in range(retries):
             p = subprocess.run([GH, "api", "graphql", "-F", f"query=@{path}"], capture_output=True, text=True, encoding="utf-8")
-            if p.returncode == 0:
-                return json.loads(p.stdout)
-            err = (p.stderr or p.stdout)[:300]
+            stdout = (p.stdout or "").strip()
+            if stdout.startswith("{"):
+                try:
+                    parsed = json.loads(stdout)
+                    if isinstance(parsed, dict) and parsed.get("data"):
+                        return parsed
+                except json.JSONDecodeError:
+                    pass
+            if p.returncode == 0 and stdout:
+                return json.loads(stdout)
+            err = (p.stderr or stdout)[:300]
             print(f"  ! retry {i+1}: {err}", flush=True)
             time.sleep(20 * (i + 1))
         return None
@@ -102,7 +110,10 @@ def main():
                 node = data.get(f"r{j}")
                 if not node:
                     print(f"[SEED MISSING] {full}", flush=True)
-                    db.setdefault("missing_seeds", []).append(full); continue
+                    ms = db.setdefault("missing_seeds", [])
+                    if full not in ms:
+                        ms.append(full)
+                    continue
                 r = norm(node)
                 e = db["repos"].setdefault(r["full_name"], {**r, "directions": [], "hits": []})
                 e.update(r)

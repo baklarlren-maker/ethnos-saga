@@ -24,4 +24,4 @@ jobs:
       - name: Style lint (non-blocking)
         run: uv run --python 3.12 --with pyyaml python scripts/lint_style.py
       - name: Unit tests
-        run: uv run --python 3.12 --with pyyaml --with pytest python -m pytest -q scripts/tests
+        run: uv run --python 3.12 --with pyyaml --with markdown --with pytest python -m pytest -q scripts/tests

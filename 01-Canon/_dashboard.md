@@ -4,7 +4,7 @@ auto_generated: true
 ---
 # 《族群》设定总览 · Story Bible Dashboard
 
-> 自动生成于 2026-12-23 10:35（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
+> 自动生成于 2026-12-23 11:12（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
 > 作品名：**族群** / *Ethnos*（暂定名（待商标检索后定名））
 
 ## 统计

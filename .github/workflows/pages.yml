@@ -1,0 +1,61 @@
+name: Pages · 在线阅读站 (Quartz)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0, path: repo}
+      - name: Fetch Quartz v4
+        run: git clone --depth 1 --branch v4 https://github.com/jackyzha0/quartz.git quartz
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Configure Quartz
+        working-directory: quartz
+        run: |
+          node -e '
+            const fs = require("fs");
+            let s = fs.readFileSync("quartz.config.ts", "utf8");
+            s = s.replace(/pageTitle:\s*"[^"]*"/, "pageTitle: \"族群 · Ethnos（暂定名）\"");
+            s = s.replace(/baseUrl:\s*"[^"]*"/, "baseUrl: \"baklarlren-maker.github.io/ethnos-saga\"");
+            s = s.replace(/locale:\s*"[^"]*"/, "locale: \"zh-CN\"");
+            s = s.replace(/analytics:\s*\{[\s\S]*?\},/, "analytics: null,");
+            s = s.replace(/ignorePatterns:\s*\[[^\]]*\]/, "ignorePatterns: [\"private\", \"_private\", \"templates\", \".obsidian\", \"06-Publish\", \"91-Toolbox/radar\"]");
+            s = s.replace(/Plugin\.CustomOgImages\(\),?/, "// Plugin.CustomOgImages(),");
+            fs.writeFileSync("quartz.config.ts", s, "utf8");
+          '
+      - name: Copy public content
+        run: |
+          mkdir -p quartz/content
+          for d in 01-Canon 02-Manuscript 03-Outline 04-Insight 05-Community 07-Assets 90-System 91-Toolbox; do
+            [ -d "repo/$d" ] && cp -r "repo/$d" quartz/content/
+          done
+          cp repo/README.md repo/README.en.md repo/CONTRIBUTING.md repo/CONTRIBUTING.en.md repo/LICENSE-CONTENT.md repo/FAN-WORKS-POLICY.md repo/AI-DISCLOSURE.md repo/CLA.md quartz/content/ || true
+          cp repo/site/index.md quartz/content/index.md
+          rm -rf quartz/content/90-System/templates quartz/content/91-Toolbox/radar
+      - name: Build
+        working-directory: quartz
+        run: |
+          npm ci
+          npx quartz build
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: quartz/public}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
