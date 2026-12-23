@@ -2,13 +2,16 @@
 repo: baklarlren-maker/ethnos-saga
 default_branch: main
 
-# 签约独家模式：0 = GitHub 与平台同步发布；N = GitHub 延迟 N 周公开正文
+# 签约独家模式：0 = GitHub 与平台同步发布（当前冷启动阶段）；N = 签约起点/番茄后一键切换为平台首发、GitHub 延迟 N 周公开
 github_delay_weeks: 0
 
 targets:
   github: true        # 提交 + 推送 + tag YYYY-Www + Release
-  feishu: true        # 需 .env 中 FEISHU_APP_ID / FEISHU_APP_SECRET
-  wechat: true        # 生成公众号 HTML；有 WECHAT_APP_ID 时推送草稿箱
+  feishu: true        # 由 lark-cli 认证后运行 scripts/feishu_sync.py push
+  # 微信公众号两阶段路线：
+  #   阶段1（当前个人公众号）：微信平台不开放草稿箱写 API，直接打开 06-Publish/<ch>/wechat_微信公众号.html 全选复制粘贴（100% inline CSS 零丢格式）
+  #   阶段2（后续个体户/企业认证号）：将 WECHAT_APP_ID / WECHAT_APP_SECRET 填入 .env 并配置 IP 白名单，即可启用 --push-wechat-draft 自动推草稿箱
+  wechat: true
   packs: true         # 06-Publish/<ch>/ 下各平台复制包
 
 packs:

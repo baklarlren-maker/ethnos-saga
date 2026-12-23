@@ -38,7 +38,7 @@ description: 《族群》（暂定名）写作工程的总工作流。用户投�
 - 签约独家模式：`90-System/publish.yml` 的 `github_delay_weeks` 设为 N，GitHub 延迟 N 周公开。
 
 ## E. 定时文章
-- 每日震撼（07:30）、每周认知边界（周日 20:00）：提示词与规则见 `04-Insight/PROMPTS.md`；生成前读 `04-Insight/_learning-log.md` 去重；写入对应目录 + 追加学习记录 + build + 推送 GitHub + 飞书同步。
+- 每日震撼（07:30）、每周认知边界（周日 08:00）：提示词与规则见 `04-Insight/PROMPTS.md`；生成前读 `04-Insight/_learning-log.md` 去重；写入对应目录 + 追加学习记录 + build + 推送 GitHub + 飞书同步。
 
 ## F. 质量红线
 - 不复制 `_private/legacy-feishu/` 的旧文本进公开内容。

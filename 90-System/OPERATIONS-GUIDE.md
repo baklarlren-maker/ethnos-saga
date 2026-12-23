@@ -44,7 +44,9 @@ uv run --python 3.12 --with pyyaml --with markdown python scripts/publish.py --c
 ```
 产物位于 `06-Publish/ch-0001/`：
 - 起点/番茄/晋江：打开对应 `.txt` 全选粘贴到官方作家后台。
-- 微信公众号：浏览器打开 `wechat_微信公众号.html` 全选复制，直接粘贴进公众号编辑器（100% inline CSS，格式不丢）。
+- 微信公众号（两阶段无缝衔接）：
+  - **阶段 1（当前个人公众号）**：个人号无官方草稿箱 API 写权限，直接浏览器打开 `wechat_微信公众号.html` 全选复制、粘贴进公众号编辑器（100% inline CSS，格式不丢）。
+  - **阶段 2（后续个体户开通企业认证号）**：在 `.env` 填入 `WECHAT_APP_ID` / `WECHAT_APP_SECRET` 并在微信公众平台后台加本机公网 IP 白名单，发布时追加 `--push-wechat-draft` 即可切换自动推送草稿箱。
 - 小红书/知乎/短视频：浏览器打开 `xiaohongshu_cards.html` 截 6 张 3:4 图卡；按 `video_60s_短视频分镜脚本.md` 中的 Prompt 送入可灵/Seedance 出片。
 - **签约独家延迟开关**：若未来签约起点/番茄要求首发独家，只需将 `90-System/publish.yml` 中的 `github_delay_weeks: 0` 改为 `4`（或签约期要求周数），流水线会自动延迟 GitHub 公开，其余平台与本地归档不受影响。
 
