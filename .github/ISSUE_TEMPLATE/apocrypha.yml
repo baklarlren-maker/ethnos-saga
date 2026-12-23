@@ -1,0 +1,28 @@
+name: 📜 外传投稿 / Apocrypha submission
+description: 发生在本世界的非主线短篇 / A side story set in this world
+title: "[外传] "
+labels: ["apocrypha"]
+body:
+  - type: input
+    id: title
+    attributes: {label: 标题 / Title}
+    validations: {required: true}
+  - type: textarea
+    id: summary
+    attributes:
+      label: 梗概 / Synopsis
+      description: 时间点、涉及的存在/人物、核心事件 / When, who, what
+    validations: {required: true}
+  - type: dropdown
+    id: ai
+    attributes:
+      label: 是否使用 AI 辅助 / AI-assisted?
+      options: [否 No, 是 Yes（请在 PR 中说明 / explain in PR）]
+    validations: {required: true}
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: 协议 / Agreements
+      options:
+        - label: 我同意 CLA 与同人政策 / I agree to the CLA and Fan Works Policy
+          required: true

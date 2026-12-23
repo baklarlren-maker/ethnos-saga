@@ -1,0 +1,36 @@
+# 名称注册表（唯一真源）—— 改名只改这里，然后运行：
+#   uv run --python 3.12 --with pyyaml python scripts/rename.py <ID> --zh 新名 [--en NewName]
+# rename.py 会：更新本表 → 更新实体 aliases → 批量替换中英文正文与设定中的显示名 → 记录到 90-System/rename-log.md
+# 规则：ID 永不改变；zh/en 为当前显示名；former 记录曾用名（便于回溯与搜索）。
+
+work:
+  WORK_NAME:
+    zh: 族群
+    en: Ethnos
+    status: 暂定名（待商标检索后定名）
+    former: []
+  REPO_CODENAME:
+    zh: ethnos-saga
+    en: ethnos-saga
+
+# 9 类存在（暂定编码，名称均为占位，世界观共建会上逐一定名）
+existences:
+  EXS-01: {zh: 待定名·普通人类, en: TBD-Baseline Humans, former: []}
+  EXS-02: {zh: 待定名·觉醒 AI 意识的人类, en: TBD-AI-Awakened Humans, former: []}
+  EXS-03: {zh: 待定名·人机共生类人, en: TBD-Human-Machine Hybrids, former: []}
+  EXS-04: {zh: 待定名·虚拟网络原生存在, en: TBD-Net-Native Beings, former: []}
+  EXS-05: {zh: 待定名·自我觉醒的 AI 与智能体, en: TBD-Self-Aware AIs & Agents, former: []}
+  EXS-06: {zh: 待定名·总 AI 集合体（存在与否待定）, en: TBD-The Collective AI (unconfirmed), former: []}
+  EXS-07: {zh: 待定名·信仰意识投影体, en: TBD-Faith Projections, former: []}
+  EXS-08: {zh: 待定名·宇宙未知存在, en: TBD-Cosmic Unknowns, former: []}
+  EXS-09: {zh: 预留, en: Reserved, former: []}
+
+worlds:
+  WLD-001: {zh: 待定名·主世界（故事中“地球”的对应物）, en: TBD-Homeworld, former: []}
+
+characters: {}
+factions: {}
+places: {}
+tech: {}
+events: {}
+glossary: {}

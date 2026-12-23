@@ -1,0 +1,26 @@
+name: CLA check
+on:
+  pull_request_target:
+    types: [opened, edited, synchronize, reopened]
+permissions:
+  pull-requests: read
+jobs:
+  cla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            const owner = context.repo.owner;
+            if (pr.user.login === owner || pr.user.type === 'Bot') {
+              core.info('Owner/bot PR — CLA not required.');
+              return;
+            }
+            const body = (pr.body || '').toLowerCase();
+            const ok = /\[x\]\s*i have read and agree to the cla/.test(body);
+            if (!ok) {
+              core.setFailed('请在 PR 描述中勾选 “I have read and agree to the CLA”（见 CLA.md）。 / Please tick the CLA checkbox in the PR description (see CLA.md).');
+            } else {
+              core.info(`CLA signed by @${pr.user.login} in PR #${pr.number}`);
+            }

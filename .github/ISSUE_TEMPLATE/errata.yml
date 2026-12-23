@@ -1,0 +1,16 @@
+name: 🐞 勘误 / Errata
+description: 错别字、前后矛盾、翻译错误 / Typos, contradictions, translation errors
+title: "[勘误] "
+labels: ["errata"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 位置 / Location
+      description: 文件路径或章节号 + 段落 / File or chapter + paragraph
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题与建议 / Issue & suggestion
+    validations: {required: true}

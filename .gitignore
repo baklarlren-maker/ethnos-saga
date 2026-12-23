@@ -1,0 +1,31 @@
+# —— 私密 / 凭据（绝不公开）——
+_private/
+.env
+.env.*
+!.env.example
+**/secrets*.json
+feishu_token*.json
+
+# —— 构建产物 ——
+06-Publish/
+site/public/
+site/.quartz-cache/
+91-Toolbox/radar/data_harvest.log
+91-Toolbox/radar/_probe.py
+**/__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+
+# —— Obsidian 本机状态（插件配置保留，工作区布局不提交）——
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# —— 系统 ——
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.xlsx

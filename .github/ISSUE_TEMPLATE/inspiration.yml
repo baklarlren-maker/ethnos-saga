@@ -1,0 +1,20 @@
+name: 💡 灵感分享 / Inspiration
+description: 分享可能启发故事的前沿科技、新闻、论文、视频 / Share frontier science, news, papers or videos
+title: "[灵感] "
+labels: ["inspiration"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 链接 / Link
+    validations: {required: true}
+  - type: dropdown
+    id: domain
+    attributes:
+      label: 领域 / Domain
+      multiple: true
+      options: [AI, 机器人 Robotics, 航空航天 Aerospace, 脑机接口 BCI, 密码学 Cryptography, AI×数学 Math, 物理 Physics, 化学 Chemistry, 材料 Materials, 气象与地球科学 Earth science, 生命科学 Life science, 其他 Other]
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么有意思？可以怎样进入故事？ / Why interesting? How could it enter the story?

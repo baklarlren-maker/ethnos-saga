@@ -1,0 +1,29 @@
+# 发布配置（scripts/publish.py 读取）
+repo: baklarlren-maker/ethnos-saga
+default_branch: main
+
+# 签约独家模式：0 = GitHub 与平台同步发布；N = GitHub 延迟 N 周公开正文
+github_delay_weeks: 0
+
+targets:
+  github: true        # 提交 + 推送 + tag YYYY-Www + Release
+  feishu: true        # 需 .env 中 FEISHU_APP_ID / FEISHU_APP_SECRET
+  wechat: true        # 生成公众号 HTML；有 WECHAT_APP_ID 时推送草稿箱
+  packs: true         # 06-Publish/<ch>/ 下各平台复制包
+
+packs:
+  qidian:   {lang: zh, format: txt, indent: "　　", title_tpl: "第{n}章 {title}"}
+  fanqie:   {lang: zh, format: txt, indent: "　　", title_tpl: "第{n}章 {title}"}
+  jjwxc:    {lang: zh, format: txt, indent: "　　", title_tpl: "第{n}章 {title}"}
+  jianshu:  {lang: zh, format: md}
+  zhihu:    {lang: zh, format: md}
+  royalroad: {lang: en, format: html}
+  wattpad:  {lang: en, format: txt}
+  webnovel: {lang: en, format: txt}
+  medium:   {lang: en, format: md}
+  substack: {lang: en, format: html}
+  xiaohongshu: {lang: zh, format: cards}   # 视觉卡文案（标题 + 6 张卡要点 + 话题标签）
+  video:    {lang: zh, format: script}     # 60 秒短视频脚本 + 分镜
+
+# 敏感词初筛清单（本地，可自行扩充；仅提示不自动修改）
+sensitive_words_file: 90-System/sensitive-words.txt

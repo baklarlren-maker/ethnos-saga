@@ -1,0 +1,22 @@
+name: 🌐 翻译 / Translation
+description: 英文校对或认领新语种 / English proofreading or a new language
+title: "[翻译] "
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: lang
+    attributes:
+      label: 语种 / Language
+      options: [English, 日本語, 한국어, Español, Français, Deutsch, Português, Русский, العربية, Other]
+    validations: {required: true}
+  - type: input
+    id: scope
+    attributes:
+      label: 范围 / Scope
+      description: 章节号或文件 / Chapters or files
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes:
+      label: 说明 / Notes
+      description: 术语请以 90-System/names.yml 为准 / Use names.yml for terminology

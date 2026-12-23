@@ -1,0 +1,27 @@
+name: CI · 一致性校验 / Consistency
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Build (names / backlinks / dashboard)
+        run: uv run --python 3.12 --with pyyaml python scripts/build.py
+      - name: Generated files up to date?
+        run: |
+          if ! git diff --quiet; then
+            echo "::warning::构建产物与提交不一致，请本地运行 scripts/build.py 后提交 / Run scripts/build.py locally and commit."
+            git --no-pager diff --stat
+          fi
+      - name: Consistency check
+        run: uv run --python 3.12 --with pyyaml python scripts/check.py
+      - name: Style lint (non-blocking)
+        run: uv run --python 3.12 --with pyyaml python scripts/lint_style.py
+      - name: Unit tests
+        run: uv run --python 3.12 --with pyyaml --with pytest python -m pytest -q scripts/tests

@@ -1,0 +1,97 @@
+{
+ "generated_at": "2026-12-23T10:35:20",
+ "nodes": [
+  {
+   "id": "EXS-01",
+   "name_zh": "待定名·普通人类",
+   "name_en": "TBD-Baseline Humans",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-01.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-02",
+   "name_zh": "待定名·觉醒 AI 意识的人类",
+   "name_en": "TBD-AI-Awakened Humans",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-02.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-03",
+   "name_zh": "待定名·人机共生类人",
+   "name_en": "TBD-Human-Machine Hybrids",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-03.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-04",
+   "name_zh": "待定名·虚拟网络原生存在",
+   "name_en": "TBD-Net-Native Beings",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-04.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-05",
+   "name_zh": "待定名·自我觉醒的 AI 与智能体",
+   "name_en": "TBD-Self-Aware AIs & Agents",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-05.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-06",
+   "name_zh": "待定名·总 AI 集合体（存在与否待定）",
+   "name_en": "TBD-The Collective AI (unconfirmed)",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-06.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-07",
+   "name_zh": "待定名·信仰意识投影体",
+   "name_en": "TBD-Faith Projections",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-07.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-08",
+   "name_zh": "待定名·宇宙未知存在",
+   "name_en": "TBD-Cosmic Unknowns",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-08.md",
+   "refs": 0
+  },
+  {
+   "id": "EXS-09",
+   "name_zh": "预留",
+   "name_en": "Reserved",
+   "type": "existence",
+   "status": "draft",
+   "path": "01-Canon/existences/EXS-09.md",
+   "refs": 0
+  },
+  {
+   "id": "WLD-001",
+   "name_zh": "待定名·主世界（故事中“地球”的对应物）",
+   "name_en": "TBD-Homeworld",
+   "type": "world",
+   "status": "draft",
+   "path": "01-Canon/worlds/WLD-001.md",
+   "refs": 0
+  }
+ ],
+ "edges": [],
+ "chapters": []
+}

@@ -1,0 +1,34 @@
+name: 🧬 设定提案 / Lore proposal
+description: 提议新的存在、科技、势力、地点或规则 / Propose new beings, tech, factions, places or rules
+title: "[设定提案] "
+labels: ["lore-proposal"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型 / Kind
+      options: [存在类别 Existence, 人物 Character, 势力 Faction, 地点 Place, 科技 Tech, 事件 Event, 规则 Rule, 其他 Other]
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes:
+      label: 提案内容 / Proposal
+      description: 一句话 + 详细说明 / One-liner + details
+    validations: {required: true}
+  - type: textarea
+    id: canon
+    attributes:
+      label: 与现有正史的关系 / Relation to Canon
+      description: 涉及哪些实体 ID？是否与已发布章节冲突？ / Which entity IDs? Any conflict?
+  - type: textarea
+    id: source
+    attributes:
+      label: 现实来源（可选）/ Real-world source (optional)
+      description: 论文、新闻、视频链接 / Paper, news or video links
+  - type: checkboxes
+    id: orig
+    attributes:
+      label: 原创性 / Originality
+      options:
+        - label: 我已阅读 90-System/trope-blacklist.md，提案不是照搬已有作品 / I read the trope blacklist; this is not copied
+          required: true
