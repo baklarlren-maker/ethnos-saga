@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1798001500000,
+      "path": "00-写作总控台.canvas",
+      "title": "🎨 写作总控台（画布）"
+    },
+    {
+      "type": "file",
+      "ctime": 1798001500001,
+      "path": "01-Canon/_dashboard.md",
+      "title": "🧬 设定总览（自动生成）"
+    },
+    {
+      "type": "file",
+      "ctime": 1798001500002,
+      "path": "01-Canon/设定数据库.base",
+      "title": "📊 设定数据库（Bases）"
+    },
+    {
+      "type": "file",
+      "ctime": 1798001500003,
+      "path": "00-Inbox/灵感与专栏库.base",
+      "title": "💡 灵感与专栏库（Bases）"
+    },
+    {
+      "type": "file",
+      "ctime": 1798001500004,
+      "path": "90-System/names.yml",
+      "title": "🏷️ 名称唯一注册表"
+    },
+    {
+      "type": "file",
+      "ctime": 1798001500005,
+      "path": "90-System/OPERATIONS-GUIDE.md",
+      "title": "📘 全链路操作手册与建议"
+    },
+    {
+      "type": "file",
+      "ctime": 1798001500006,
+      "path": "91-Toolbox/README.md",
+      "title": "🧰 GitHub 宝库速查"
+    }
+  ]
+}

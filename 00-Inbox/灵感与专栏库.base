@@ -1,0 +1,57 @@
+filters:
+  and:
+    - or:
+        - 'file.inFolder("00-Inbox")'
+        - 'file.inFolder("04-Insight")'
+    - 'file.ext == "md"'
+    - 'file.basename != "README"'
+    - 'file.basename != "PROMPTS"'
+    - 'file.basename != "_learning-log"'
+
+properties:
+  note.type:
+    displayName: "栏目类型"
+  note.date:
+    displayName: "日期"
+  note.week:
+    displayName: "周次"
+  note.domains:
+    displayName: "前沿领域"
+  note.source_verified:
+    displayName: "来源核验"
+  note.affects:
+    displayName: "影响设定"
+  note.status:
+    displayName: "处理状态"
+
+views:
+  - type: table
+    name: "灵感卡与前沿专栏"
+    sort:
+      - property: file.mtime
+        direction: DESC
+    order:
+      - file.name
+      - type
+      - date
+      - week
+      - domains
+      - source_verified
+      - affects
+      - status
+
+  - type: table
+    name: "待处理灵感卡"
+    filters:
+      and:
+        - 'type == "inspiration"'
+        - 'status == "inbox"'
+    sort:
+      - property: date
+        direction: DESC
+    order:
+      - file.name
+      - date
+      - domains
+      - affects
+      - source_verified

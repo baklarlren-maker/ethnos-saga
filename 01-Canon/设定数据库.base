@@ -1,0 +1,52 @@
+filters:
+  and:
+    - 'file.inFolder("01-Canon")'
+    - 'file.ext == "md"'
+    - 'file.basename != "_dashboard"'
+    - 'file.basename != "README"'
+
+properties:
+  note.id:
+    displayName: "实体 ID"
+  note.type:
+    displayName: "类型"
+  note.name_zh:
+    displayName: "中文名"
+  note.name_en:
+    displayName: "English"
+  note.status:
+    displayName: "正史状态"
+  note.existence:
+    displayName: "所属存在"
+  note.reality_projection:
+    displayName: "现实投影"
+
+views:
+  - type: table
+    name: "设定总表"
+    sort:
+      - property: type
+        direction: ASC
+      - property: id
+        direction: ASC
+    order:
+      - id
+      - file.name
+      - type
+      - name_zh
+      - name_en
+      - status
+      - existence
+      - reality_projection
+
+  - type: cards
+    name: "存在与角色卡片"
+    sort:
+      - property: id
+        direction: ASC
+    order:
+      - id
+      - name_zh
+      - name_en
+      - type
+      - status

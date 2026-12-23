@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "1000000000000001",
+      "type": "group",
+      "x": -60,
+      "y": -60,
+      "width": 660,
+      "height": 580,
+      "label": "① 灵感输入与前沿引擎",
+      "color": "5"
+    },
+    {
+      "id": "1000000000000002",
+      "type": "group",
+      "x": 660,
+      "y": -60,
+      "width": 720,
+      "height": 740,
+      "label": "② 单一真源：设定与大纲",
+      "color": "6"
+    },
+    {
+      "id": "1000000000000003",
+      "type": "group",
+      "x": 1440,
+      "y": -60,
+      "width": 660,
+      "height": 740,
+      "label": "③ 正文产出与多平台分发",
+      "color": "4"
+    },
+    {
+      "id": "2000000000000001",
+      "type": "text",
+      "x": -20,
+      "y": -10,
+      "width": 580,
+      "height": 210,
+      "color": "5",
+      "text": "# 《族群》（暂定名）写作总控台\n\n- **单一真源**：本 Obsidian 库 = Git 仓库 `ethnos-saga`\n- **三大自动定时引擎（均已启用运行中）**：\n  - 每天 `07:30` 每日震撼 → `04-Insight/daily-wonder/`\n  - 每周日 `08:00` 认知边界 → `04-Insight/frontier-weekly/`\n  - 每天 `08:30` 12 领域灵感卡雷达（周一自动汇总钩子）→ `00-Inbox/`\n- **全局快捷键**：`Ctrl + G` 打开彩色双链图谱"
+    },
+    {
+      "id": "2000000000000002",
+      "type": "file",
+      "x": -20,
+      "y": 230,
+      "width": 580,
+      "height": 250,
+      "file": "00-Inbox/灵感与专栏库.base"
+    },
+    {
+      "id": "2000000000000003",
+      "type": "file",
+      "x": 700,
+      "y": -10,
+      "width": 640,
+      "height": 260,
+      "file": "01-Canon/_dashboard.md"
+    },
+    {
+      "id": "2000000000000004",
+      "type": "file",
+      "x": 700,
+      "y": 280,
+      "width": 640,
+      "height": 200,
+      "file": "01-Canon/设定数据库.base"
+    },
+    {
+      "id": "2000000000000005",
+      "type": "file",
+      "x": 700,
+      "y": 510,
+      "width": 300,
+      "height": 140,
+      "file": "90-System/names.yml"
+    },
+    {
+      "id": "2000000000000006",
+      "type": "file",
+      "x": 1040,
+      "y": 510,
+      "width": 300,
+      "height": 140,
+      "file": "03-Outline/weekly/2026-W52.md"
+    },
+    {
+      "id": "2000000000000007",
+      "type": "file",
+      "x": 1480,
+      "y": -10,
+      "width": 580,
+      "height": 190,
+      "file": "02-Manuscript/zh/_toc.md"
+    },
+    {
+      "id": "2000000000000008",
+      "type": "file",
+      "x": 1480,
+      "y": 210,
+      "width": 580,
+      "height": 220,
+      "file": "90-System/OPERATIONS-GUIDE.md"
+    },
+    {
+      "id": "2000000000000009",
+      "type": "file",
+      "x": 1480,
+      "y": 460,
+      "width": 580,
+      "height": 190,
+      "file": "91-Toolbox/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "3000000000000001",
+      "fromNode": "2000000000000002",
+      "fromSide": "right",
+      "toNode": "2000000000000006",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "周一自动汇总钩子"
+    },
+    {
+      "id": "3000000000000002",
+      "fromNode": "2000000000000005",
+      "fromSide": "top",
+      "toNode": "2000000000000004",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "label": "一处改名全库同步"
+    },
+    {
+      "id": "3000000000000003",
+      "fromNode": "2000000000000004",
+      "fromSide": "top",
+      "toNode": "2000000000000003",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "label": "build.py 自动生成反链"
+    },
+    {
+      "id": "3000000000000004",
+      "fromNode": "2000000000000003",
+      "fromSide": "right",
+      "toNode": "2000000000000007",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "周四初稿 / 周五英译"
+    },
+    {
+      "id": "3000000000000005",
+      "fromNode": "2000000000000007",
+      "fromSide": "bottom",
+      "toNode": "2000000000000008",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "周六一键多平台发布"
+    }
+  ]
+}
