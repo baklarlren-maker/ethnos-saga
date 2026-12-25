@@ -33,5 +33,5 @@ summary: 跨国文化宗教语料与数亿潜意识凝结的活体教义，受�
 
 **出场章节（0）**：暂无
 
-**被引用（10）**：[[CHR-0004]]、[[CHR-0005]]、[[EVT-0001]]、[[EXS-01]]、[[EXS-06]]、[[TEC-0001]]、[[WLD-002]]、[[foreshadow-ledger]]、[[timeline]]、[[vol-01]]
+**被引用（11）**：[[2026-12-25-LLM可汇报J空间与人脑意识工作空间同构]]、[[CHR-0004]]、[[CHR-0005]]、[[EVT-0001]]、[[EXS-01]]、[[EXS-06]]、[[TEC-0001]]、[[WLD-002]]、[[foreshadow-ledger]]、[[timeline]]、[[vol-01]]
 <!-- AUTO:BACKLINKS END -->

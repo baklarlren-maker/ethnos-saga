@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-12-25T08:33:47",
+  "source_type": "web_ingest",
+  "title": "LLM可汇报J空间与人脑意识工作空间同构",
+  "fetched_title": "[2612.38943] Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+  "source_url": "https://arxiv.org/abs/2612.38943",
+  "source_verified": true,
+  "domains": [
+    "AI",
+    "脑机接口",
+    "生命科学"
+  ],
+  "summary": "Dehaene团队fMRI实测发现LLM“可汇报内容子空间J-space”独立预测人脑前额叶等全局神经工作空间激活，且模型越强相关性越高。"
+}

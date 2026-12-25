@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:30:36",
+ "generated_at": "2026-12-25T08:34:08",
  "nodes": [
   {
    "id": "CHR-0001",
@@ -29,7 +29,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/characters/CHR-0003.md",
-   "refs": 8
+   "refs": 9
   },
   {
    "id": "CHR-0004",
@@ -39,7 +39,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/characters/CHR-0004.md",
-   "refs": 10
+   "refs": 11
   },
   {
    "id": "CHR-0005",
@@ -69,7 +69,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-01.md",
-   "refs": 12
+   "refs": 13
   },
   {
    "id": "EXS-02",
@@ -79,7 +79,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-02.md",
-   "refs": 9
+   "refs": 10
   },
   {
    "id": "EXS-03",
@@ -99,7 +99,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-04.md",
-   "refs": 10
+   "refs": 11
   },
   {
    "id": "EXS-05",
@@ -109,7 +109,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-05.md",
-   "refs": 12
+   "refs": 13
   },
   {
    "id": "EXS-06",
@@ -119,7 +119,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-06.md",
-   "refs": 11
+   "refs": 12
   },
   {
    "id": "EXS-07",
@@ -129,7 +129,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-07.md",
-   "refs": 10
+   "refs": 11
   },
   {
    "id": "EXS-08",
@@ -149,7 +149,7 @@
    "status": "canon",
    "stars": 3,
    "path": "01-Canon/existences/EXS-09.md",
-   "refs": 7
+   "refs": 8
   },
   {
    "id": "TEC-0001",
@@ -159,7 +159,7 @@
    "status": "canon",
    "stars": 5,
    "path": "01-Canon/tech/TEC-0001.md",
-   "refs": 11
+   "refs": 13
   },
   {
    "id": "TEC-0002",
@@ -169,7 +169,7 @@
    "status": "canon",
    "stars": 5,
    "path": "01-Canon/tech/TEC-0002.md",
-   "refs": 9
+   "refs": 10
   },
   {
    "id": "WLD-001",

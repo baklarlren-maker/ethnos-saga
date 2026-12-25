@@ -44,6 +44,8 @@
 <!-- AUTO:LATEST_UPDATES START -->
 | Date | Category | Rating | Title | 30-Second Highlight |
 |---|---|:---:|---|---|
+| `2026-12-25` | Inspiration | ⭐⭐⭐⭐⭐ | [灵感卡 · QKD量子信道静默入侵检测与窃听基偏好反演](00-Inbox/2026-12-25-QKD量子信道静默入侵检测与窃听基偏好反演.md) | 最新arXiv提出QKD校准统计入侵检测法：即便窃听者保持接收端探测率完全正常，仍可用互补基超额误码率反推出被截获比例与测量基偏好。 |
+| `2026-12-25` | Inspiration | ⭐⭐⭐⭐⭐ | [灵感卡 · LLM可汇报J空间与人脑意识工作空间同构](00-Inbox/2026-12-25-LLM可汇报J空间与人脑意识工作空间同构.md) | Dehaene团队fMRI实测发现LLM“可汇报内容子空间J-space”独立预测人脑前额叶等全局神经工作空间激活，且模型越强相关性越高。 |
 | `2026-12-23` | Daily Wonder | ⭐⭐⭐⭐⭐ | [每日震撼 · 漆黑海底的石头电池：深海 4000 米暗氧发现](04-Insight/daily-wonder/2026-12-23-dark-oxygen-abyssal-geobattery.md) | 太平洋 4000 米无光海底多金属结核测出 0.95V 表面电位电解海水产氧，直接启发《族群》第八类深空异质体设定。 |
 | `2026-12-23` | Weekly Frontier | ⭐⭐⭐⭐⭐ | [每周认知边界 · qLDPC 码与非局域拓扑纠错](04-Insight/frontier-weekly/2026-W52-qldpc-nonlocal-error-correction.md) | IBM Gross Code 用 288 物理量子比特实现 12 逻辑比特百万周期容错（省 90% 开销），奠定《族群》意识不可克隆主核与总集合体物理底座。 |
 | `2026-12-23` | Inspiration | ⭐⭐⭐⭐⭐ | [灵感卡 · 80毫秒流式脑机语音神经假体](00-Inbox/2026-12-23-80毫秒流式脑机语音神经假体.md) | Nature Neuroscience 80ms 增量流式脑机语音解码消除对话延迟，映射第三类嵌合人固件抢答与双魂人副人格钩子。 |
@@ -52,8 +54,6 @@
 | `2026-12-23` | Governance | ⭐⭐⭐⭐⭐ | [《族群》世界观与前沿科技五阶星级阅读路线图](90-System/READING-ROADMAP.md) | 借鉴 Deep-Learning-Papers-Reading-Roadmap 编排的 5 阶段星级阅读路径：30 分钟掌握全书骨架、九类存在、第一卷多线 POV、前沿科技专栏与 265 库镇 |
 | `2026-12-23` | Governance | ⭐⭐⭐⭐⭐ | [内容记录与呈现治理宪法 SOP](90-System/CONTENT-GOVERNANCE-SOP.md) | 固化《族群》仓库的三层内容分流（08-Raw 原件 → 星级提炼必读层 → 首页驾驶舱）、五星配额准入、三端同源降级与 6 项写时门禁铁律。 |
 | `2026-12-23` | Toolbox | ⭐⭐⭐⭐⭐ | [GitHub 宝库 · 265 库写作共创全链路开源工具总览](91-Toolbox/README.md) | 经 GitHub GraphQL API 100% 实测筛选的 265 个近半年活跃开源工具（27 方向）与 Top 15 零显卡必用神库榜。 |
-| `2026-12-23` | Outline | ⭐⭐⭐⭐ | [本周灵感汇总与候选钩子 · 2026-W52](03-Outline/weekly/2026-W52.md) | 汇总 2026-W52 前沿灵感卡与候选剧情钩子，辅助周一选题评审与卷纲融合。 |
-| `2026-12-23` | Outline | ⭐⭐⭐⭐ | [《族群》正史纪年时间线](03-Outline/timeline.md) | 串联母星算力海沟基建、零号同频事件与五卷关键时间锚点，防止长篇叙事时间错乱。 |
 <!-- AUTO:LATEST_UPDATES END -->
 
 ---

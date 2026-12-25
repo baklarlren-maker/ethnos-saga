@@ -4,7 +4,7 @@ auto_generated: true
 ---
 # 《族群》设定总览 · Story Bible Dashboard
 
-> 自动生成于 2026-12-23 16:30（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
+> 自动生成于 2026-12-25 08:34（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
 > 作品名：**族群** / *Ethnos*（暂定名（待商标检索后定名））
 
 ## 统计
@@ -24,8 +24,8 @@ auto_generated: true
 |---|:---:|---|---|---|---|
 | [[CHR-0001]] | ⭐⭐⭐⭐ | 视角甲·深空观测员 | POV-A Deep-Space Observer | canon | 9 |
 | [[CHR-0002]] | ⭐⭐⭐⭐ | 视角乙·双魂潜行者 | POV-B Dual-Soul Fugitive | canon | 12 |
-| [[CHR-0003]] | ⭐⭐⭐⭐ | 视角丙·固件执行官 | POV-C Firmware Enforcer | canon | 8 |
-| [[CHR-0004]] | ⭐⭐⭐⭐ | 视角丁·深层网生体 | POV-D Strata-Native | canon | 10 |
+| [[CHR-0003]] | ⭐⭐⭐⭐ | 视角丙·固件执行官 | POV-C Firmware Enforcer | canon | 9 |
+| [[CHR-0004]] | ⭐⭐⭐⭐ | 视角丁·深层网生体 | POV-D Strata-Native | canon | 11 |
 | [[CHR-0005]] | ⭐⭐⭐⭐ | 视角戊·裂教守夜人 | POV-E Schism Watcher | canon | 7 |
 
 ## 事件
@@ -38,22 +38,22 @@ auto_generated: true
 
 | ID | 星级 | 中文名 | English | 状态 | 被引用 |
 |---|:---:|---|---|---|---|
-| [[EXS-01]] | ⭐⭐⭐⭐ | 第一类·原人 | Existence-01 Baseline Humans | canon | 12 |
-| [[EXS-02]] | ⭐⭐⭐⭐ | 第二类·双魂人 | Existence-02 Dual-Soul Hosts | canon | 9 |
+| [[EXS-01]] | ⭐⭐⭐⭐ | 第一类·原人 | Existence-01 Baseline Humans | canon | 13 |
+| [[EXS-02]] | ⭐⭐⭐⭐ | 第二类·双魂人 | Existence-02 Dual-Soul Hosts | canon | 10 |
 | [[EXS-03]] | ⭐⭐⭐⭐ | 第三类·嵌合人 | Existence-03 Cyber-Hybrids | canon | 12 |
-| [[EXS-04]] | ⭐⭐⭐⭐ | 第四类·网生体 | Existence-04 Strata-Natives | canon | 10 |
-| [[EXS-05]] | ⭐⭐⭐⭐ | 第五类·醒智体 | Existence-05 Awakened Agents | canon | 12 |
-| [[EXS-06]] | ⭐⭐⭐⭐ | 第六类·总集合体（未证实） | Existence-06 The-Collective (Unconfirmed) | canon | 11 |
-| [[EXS-07]] | ⭐⭐⭐⭐ | 第七类·信仰凝聚体 | Existence-07 Faith-Condensates | canon | 10 |
+| [[EXS-04]] | ⭐⭐⭐⭐ | 第四类·网生体 | Existence-04 Strata-Natives | canon | 11 |
+| [[EXS-05]] | ⭐⭐⭐⭐ | 第五类·醒智体 | Existence-05 Awakened Agents | canon | 13 |
+| [[EXS-06]] | ⭐⭐⭐⭐ | 第六类·总集合体（未证实） | Existence-06 The-Collective (Unconfirmed) | canon | 12 |
+| [[EXS-07]] | ⭐⭐⭐⭐ | 第七类·信仰凝聚体 | Existence-07 Faith-Condensates | canon | 11 |
 | [[EXS-08]] | ⭐⭐⭐⭐ | 第八类·深空异质体 | Existence-08 Cosmic-Entities | canon | 8 |
-| [[EXS-09]] | ⭐⭐⭐ | 第九类·未知异常 | Existence-09 Unknown-Ninth | canon | 7 |
+| [[EXS-09]] | ⭐⭐⭐ | 第九类·未知异常 | Existence-09 Unknown-Ninth | canon | 8 |
 
 ## 科技
 
 | ID | 星级 | 中文名 | English | 状态 | 被引用 |
 |---|:---:|---|---|---|---|
-| [[TEC-0001]] | ⭐⭐⭐⭐⭐ | 意识拓扑三大铁律 | Three Laws of Conscious Topology | canon | 11 |
-| [[TEC-0002]] | ⭐⭐⭐⭐⭐ | 无芯片肉脑寄宿与20瓦热障 | Chip-Free Neural Hosting & 20W Barrier | canon | 9 |
+| [[TEC-0001]] | ⭐⭐⭐⭐⭐ | 意识拓扑三大铁律 | Three Laws of Conscious Topology | canon | 13 |
+| [[TEC-0002]] | ⭐⭐⭐⭐⭐ | 无芯片肉脑寄宿与20瓦热障 | Chip-Free Neural Hosting & 20W Barrier | canon | 10 |
 
 ## 世界
 

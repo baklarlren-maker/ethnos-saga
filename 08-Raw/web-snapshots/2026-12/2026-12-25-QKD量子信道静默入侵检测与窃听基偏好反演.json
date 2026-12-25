@@ -1,0 +1,13 @@
+{
+  "captured_at": "2026-12-25T08:33:49",
+  "source_type": "web_ingest",
+  "title": "QKD量子信道静默入侵检测与窃听基偏好反演",
+  "fetched_title": "[2612.37764] Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+  "source_url": "https://arxiv.org/abs/2612.37764",
+  "source_verified": true,
+  "domains": [
+    "密码学",
+    "物理"
+  ],
+  "summary": "最新arXiv提出QKD校准统计入侵检测法：即便窃听者保持接收端探测率完全正常，仍可用互补基超额误码率反推出被截获比例与测量基偏好。"
+}

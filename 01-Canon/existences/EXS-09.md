@@ -30,5 +30,5 @@ summary: 全书终局保密匣，第一卷仅在海沟深处露出无通电自�
 
 **出场章节（0）**：暂无
 
-**被引用（7）**：[[CHR-0004]]、[[EVT-0001]]、[[EXS-06]]、[[foreshadow-ledger]]、[[master-arc]]、[[timeline]]、[[vol-01]]
+**被引用（8）**：[[2026-12-25-QKD量子信道静默入侵检测与窃听基偏好反演]]、[[CHR-0004]]、[[EVT-0001]]、[[EXS-06]]、[[foreshadow-ledger]]、[[master-arc]]、[[timeline]]、[[vol-01]]
 <!-- AUTO:BACKLINKS END -->
