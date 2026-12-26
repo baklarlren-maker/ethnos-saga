@@ -4,7 +4,7 @@
 
 # 🌌 《族群》（暂定名）· 全球共创科幻长篇与前沿科技实验室
 
-**中文** | [English](README.en.md) · [在线阅读站（Quartz）](https://baklarlren-maker.github.io/ethnos-saga/) · [五阶星级阅读路线图](90-System/READING-ROADMAP.md) · [265 库实测工具宝库](91-Toolbox/README.md)
+**中文** | [English](README.en.md) · [在线阅读站（Quartz）](https://baklarlren-maker.github.io/ethnos-saga/) · [五阶星级阅读路线图](90-System/READING-ROADMAP.md) · [265 库实测工具宝库](91-Toolbox/README.md) · [换机迁移与落地指南](MIGRATION-GUIDE.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="07-Assets/brand/ethnos-banner-dark.svg">
@@ -58,6 +58,8 @@
 <!-- AUTO:LATEST_UPDATES START -->
 | 日期 | 栏目 | 必读星级 | 标题（点击直读） | 30 秒一句话亮点 |
 |---|---|:---:|---|---|
+| `2026-12-26` | 💡 前沿灵感卡 | ⭐⭐⭐⭐⭐ | [灵感卡 · 非线性活性热浴的无反馈自主主动制冷机制](00-Inbox/2026-12-26-非线性活性热浴的无反馈自主主动制冷机制.md) | arXiv最新物理研究证明：当固定结构打破平移对称性且作用力呈非线性时，自驱动活性热浴无需外部反馈即可持续向外泵热，把探针自主冷却至低于环境温度。 |
+| `2026-12-26` | 💡 前沿灵感卡 | ⭐⭐⭐⭐ | [灵感卡 · SSPARC人形机器人流式多轨并行语言到全身运动控制](00-Inbox/2026-12-26-SSPARC人形机器人流式多轨并行语言到全身运动控制.md) | SSPARC实现原生机器人空间的流式多轨并行文本到全身运动控制，FID降超40倍并零样本迁移至宇树G1真机，支持动态插指令与跌倒自主恢复续播。 |
 | `2026-12-25` | 💡 前沿灵感卡 | ⭐⭐⭐⭐⭐ | [灵感卡 · QKD量子信道静默入侵检测与窃听基偏好反演](00-Inbox/2026-12-25-QKD量子信道静默入侵检测与窃听基偏好反演.md) | 最新arXiv提出QKD校准统计入侵检测法：即便窃听者保持接收端探测率完全正常，仍可用互补基超额误码率反推出被截获比例与测量基偏好。 |
 | `2026-12-25` | 💡 前沿灵感卡 | ⭐⭐⭐⭐⭐ | [灵感卡 · LLM可汇报J空间与人脑意识工作空间同构](00-Inbox/2026-12-25-LLM可汇报J空间与人脑意识工作空间同构.md) | Dehaene团队fMRI实测发现LLM“可汇报内容子空间J-space”独立预测人脑前额叶等全局神经工作空间激活，且模型越强相关性越高。 |
 | `2026-12-23` | ✨ 每日震撼 | ⭐⭐⭐⭐⭐ | [每日震撼 · 漆黑海底的石头电池：深海 4000 米暗氧发现](04-Insight/daily-wonder/2026-12-23-dark-oxygen-abyssal-geobattery.md) | 太平洋 4000 米无光海底多金属结核测出 0.95V 表面电位电解海水产氧，直接启发《族群》第八类深空异质体设定。 |
@@ -66,8 +68,6 @@
 | `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐⭐ | [第一卷 · 深渊同频](03-Outline/vol-01.md) | 第一卷《深渊同频》四幕宏观节奏与 Ch 01–15 五线 POV 轮换详纲，围绕 1.2 秒零号同频与四千米深海汇流展开。 |
 | `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐⭐ | [《族群》全书五卷史诗主线总纲](03-Outline/master-arc.md) | 锁定纯多线群像 POV 铁律、高位存在禁全知视角、五卷递进弧光与 6 大科幻老梗反套路对照表。 |
 | `2026-12-23` | 🧭 路线图与治理 | ⭐⭐⭐⭐⭐ | [《族群》世界观与前沿科技五阶星级阅读路线图](90-System/READING-ROADMAP.md) | 借鉴 Deep-Learning-Papers-Reading-Roadmap 编排的 5 阶段星级阅读路径：30 分钟掌握全书骨架、九类存在、第一卷多线 POV、前沿科技专栏与 265 库镇 |
-| `2026-12-23` | 🧭 路线图与治理 | ⭐⭐⭐⭐⭐ | [内容记录与呈现治理宪法 SOP](90-System/CONTENT-GOVERNANCE-SOP.md) | 固化《族群》仓库的三层内容分流（08-Raw 原件 → 星级提炼必读层 → 首页驾驶舱）、五星配额准入、三端同源降级与 6 项写时门禁铁律。 |
-| `2026-12-23` | 🧰 开源工具宝库 | ⭐⭐⭐⭐⭐ | [GitHub 宝库 · 265 库写作共创全链路开源工具总览](91-Toolbox/README.md) | 经 GitHub GraphQL API 100% 实测筛选的 265 个近半年活跃开源工具（27 方向）与 Top 15 零显卡必用神库榜。 |
 <!-- AUTO:LATEST_UPDATES END -->
 
 ---
@@ -175,6 +175,7 @@ ethnos-saga/
 
 - **正史分层**（详见 [canon-tiers.md](90-System/canon-tiers.md)）：**Canon（正史）** 作者审核合并的主线唯一权威 · **Apocrypha（外传）** 社区精选作品不改主线 · **Fanon（同人）** Fork 内自由非商业二创。
 - **版权与 AI 声明**：正文 CC BY-NC-ND 4.0 · 设定库 CC BY-NC-SA 4.0 · 脚本 MIT（见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)）；本作坚持**人类主导、AI 辅助**（见 [AI-DISCLOSURE.md](AI-DISCLOSURE.md)）。
+- **专项落地与跨电脑迁移**：本项目内置 `AGENTS.md` 规则与 `.agents/skills/` 双技能，单文件夹即可无缝迁移至新电脑，详见 [MIGRATION-GUIDE.md](MIGRATION-GUIDE.md)（支持 `scripts/bootstrap_new_machine.py` 一键体检与 Obsidian 挂载）。
 - **常用一键维护命令**：
 
 ```powershell
