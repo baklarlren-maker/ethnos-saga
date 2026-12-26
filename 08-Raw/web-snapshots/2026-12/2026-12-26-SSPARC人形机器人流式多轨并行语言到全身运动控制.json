@@ -1,0 +1,13 @@
+{
+  "captured_at": "2026-12-26T11:02:14",
+  "source_type": "web_ingest",
+  "title": "SSPARC人形机器人流式多轨并行语言到全身运动控制",
+  "fetched_title": "[2612.39819] SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+  "source_url": "https://arxiv.org/abs/2612.39819",
+  "source_verified": true,
+  "domains": [
+    "机器人",
+    "AI"
+  ],
+  "summary": "SSPARC实现原生机器人空间的流式多轨并行文本到全身运动控制，FID降超40倍并零样本迁移至宇树G1真机，支持动态插指令与跌倒自主恢复续播。"
+}

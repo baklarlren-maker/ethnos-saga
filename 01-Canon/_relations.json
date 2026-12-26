@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:34:08",
+ "generated_at": "2026-12-26T11:04:29",
  "nodes": [
   {
    "id": "CHR-0001",
@@ -29,7 +29,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/characters/CHR-0003.md",
-   "refs": 9
+   "refs": 10
   },
   {
    "id": "CHR-0004",
@@ -69,7 +69,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-01.md",
-   "refs": 13
+   "refs": 14
   },
   {
    "id": "EXS-02",
@@ -79,7 +79,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-02.md",
-   "refs": 10
+   "refs": 12
   },
   {
    "id": "EXS-03",
@@ -89,7 +89,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-03.md",
-   "refs": 12
+   "refs": 13
   },
   {
    "id": "EXS-04",
@@ -99,7 +99,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-04.md",
-   "refs": 11
+   "refs": 12
   },
   {
    "id": "EXS-05",
@@ -109,7 +109,7 @@
    "status": "canon",
    "stars": 4,
    "path": "01-Canon/existences/EXS-05.md",
-   "refs": 13
+   "refs": 14
   },
   {
    "id": "EXS-06",
@@ -149,7 +149,7 @@
    "status": "canon",
    "stars": 3,
    "path": "01-Canon/existences/EXS-09.md",
-   "refs": 8
+   "refs": 9
   },
   {
    "id": "TEC-0001",
@@ -159,7 +159,7 @@
    "status": "canon",
    "stars": 5,
    "path": "01-Canon/tech/TEC-0001.md",
-   "refs": 13
+   "refs": 14
   },
   {
    "id": "TEC-0002",
@@ -169,7 +169,7 @@
    "status": "canon",
    "stars": 5,
    "path": "01-Canon/tech/TEC-0002.md",
-   "refs": 10
+   "refs": 11
   },
   {
    "id": "WLD-001",
@@ -189,7 +189,7 @@
    "status": "canon",
    "stars": 5,
    "path": "01-Canon/worlds/WLD-002.md",
-   "refs": 11
+   "refs": 12
   }
  ],
  "edges": [

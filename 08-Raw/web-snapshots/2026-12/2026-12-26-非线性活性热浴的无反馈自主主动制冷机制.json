@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-12-26T11:02:11",
+  "source_type": "web_ingest",
+  "title": "非线性活性热浴的无反馈自主主动制冷机制",
+  "fetched_title": "[2612.41444] Nonlinearity-induced active cooling",
+  "source_url": "https://arxiv.org/abs/2612.41444",
+  "source_verified": true,
+  "domains": [
+    "物理",
+    "材料",
+    "生命科学"
+  ],
+  "summary": "arXiv最新物理研究证明：当固定结构打破平移对称性且作用力呈非线性时，自驱动活性热浴无需外部反馈即可持续向外泵热，把探针自主冷却至低于环境温度。"
+}

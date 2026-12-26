@@ -174,8 +174,18 @@ def main():
             [lark_bin, "auth", "status", "--json"],
             {"LARKSUITE_CLI_NO_UPDATE_NOTIFIER": "1", "LARKSUITE_CLI_NO_SKILLS_NOTIFIER": "1"},
         )
-        if rc_lk == 0 and "authenticated" in out_lk.lower():
-            print("[PASS] 飞书 lark-cli 已安装且登录态有效")
+        lk_ready = False
+        lk_user = ""
+        if rc_lk == 0 and out_lk:
+            try:
+                lk_data = json.loads(out_lk)
+                uinfo = (lk_data.get("identities") or {}).get("user") or {}
+                lk_ready = (uinfo.get("status") == "ready" and uinfo.get("tokenStatus") == "valid") or bool(uinfo.get("available"))
+                lk_user = uinfo.get("userName") or ""
+            except json.JSONDecodeError:
+                lk_ready = "ready" in out_lk.lower()
+        if lk_ready:
+            print(f"[PASS] 飞书 lark-cli 已安装且登录态有效{f'（用户：{lk_user}）' if lk_user else ''}")
         else:
             issues.append("飞书 lark-cli 未登录（请运行 lark-cli auth login --recommend）")
             print("[ACTION] 飞书 lark-cli 未登录 -> 请运行：lark-cli auth login --recommend")
