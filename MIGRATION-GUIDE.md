@@ -3,7 +3,7 @@ type: guide
 title: "《族群》专项文件夹落地导览与跨电脑（手提 → 台式机）无缝迁移指南"
 date: "2026-12-26"
 stars: 5
-summary: "一文看懂本专项文件夹完整能力、内置双技能自动生效机制、手提电脑迁往台式机 3 步实操，以及发给台式机 Antigravity 的一键接管提示词。"
+summary: "一文看懂本专项文件夹完整能力、内置三技能自动生效机制、手提电脑迁往台式机 3 步实操，以及发给台式机 Antigravity 的一键接管提示词。"
 status: canon
 ---
 # 🚀 专项文件夹落地导览与跨电脑（手提 → 台式机）无缝迁移指南
@@ -20,6 +20,7 @@ status: canon
 |---|---|:---:|
 | `AGENTS.md` | 本专项项目总宪法（中英口径、单一真源、三层分流、6 项门禁、Windows `uv` 规范、防串项目隔离） | ✅ 打开文件夹即自动加载 |
 | `.agents/skills/ethnos-writer/SKILL.md` | **写作与多端发布总控技能**（投喂灵感卡、每周连载节奏、撞梗核查、全局改名、四端同步） | ✅ Antigravity 自动发现 |
+| `.agents/skills/ethnos-inspiration-radar/SKILL.md` | **前沿科技灵感卡雷达技能**（每日 08:30 巡航 12 大前沿域 24–48h 突破、HTTP 核验、9 类存在钩子、周一汇总、四端同步） | ✅ Antigravity 自动发现 |
 | `.agents/skills/ethnos-bootstrap/SKILL.md` | **新电脑一键接管与环境自检技能**（台式机首次打开时自动引导校验与挂载） | ✅ Antigravity 自动发现 |
 | `scripts/bootstrap_new_machine.py` | 一键体检脚本（检查 Git / `gh` / `lark-cli` / 飞书映射 / 自动补齐 Obsidian 4 插件并注册库） | ✅ 终端一行命令即跑 |
 | `01-Canon/` · `03-Outline/` · `02-Manuscript/` | 19 个正史实体 × 84 关系边、五卷总纲、第一卷 40 章多线 POV 卷纲、中英双语正文区 | ✅ 完整随包带走 |
@@ -67,9 +68,9 @@ status: canon
 ```text
 你好！这是我从手提电脑完整迁移过来的《族群》（ethnos-saga）全球共创科幻写作专项工程，本地专属文件夹位置在：【D:\Antigravity的项目工作存放文件夹\写作】（请先确认当前工作区已指向该目录）。
 
-本文件夹内已经封装了全套项目总规则（AGENTS.md）、双核心技能（.agents/skills/ethnos-writer/SKILL.md 与 .agents/skills/ethnos-bootstrap/SKILL.md）、脚本与最新正史大纲。请你现在按以下步骤完成新电脑无缝接管，确保后续在这个窗口里的输出水准、目录归档、门禁校验与四端同步与我原手提电脑保持 100% 一致：
+本文件夹内已经封装了全套项目总规则（AGENTS.md）、三套核心技能（.agents/skills/ethnos-writer/SKILL.md、.agents/skills/ethnos-inspiration-radar/SKILL.md 与 .agents/skills/ethnos-bootstrap/SKILL.md）、脚本与最新正史大纲。请你现在按以下步骤完成新电脑无缝接管，确保后续在这个窗口里的输出水准、目录归档、门禁校验与四端同步与我原手提电脑保持 100% 一致：
 
-1. 先阅读根目录的 AGENTS.md、MIGRATION-GUIDE.md、.agents/skills/ethnos-bootstrap/SKILL.md 与 .agents/skills/ethnos-writer/SKILL.md，严格锁定本专项文件夹边界，不混入任何其他项目内容。
+1. 先阅读根目录的 AGENTS.md、MIGRATION-GUIDE.md 以及 .agents/skills/ 下的三套 SKILL.md（ethnos-bootstrap、ethnos-writer、ethnos-inspiration-radar），严格锁定本专项文件夹边界，不混入任何其他项目内容。
 2. 阅读 01-Canon/_dashboard.md、03-Outline/master-arc.md、03-Outline/vol-01.md 和 02-Manuscript/zh/_toc.md，对齐当前已经完成的全部世界观与大纲进度。
 3. 运行一键体检与 Obsidian 挂载脚本：
    uv run --python 3.12 --with pyyaml python scripts/bootstrap_new_machine.py --setup-obsidian

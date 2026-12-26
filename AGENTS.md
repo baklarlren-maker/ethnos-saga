@@ -14,4 +14,4 @@
 7. **原创红线**：写大纲与正文前对照 `90-System/trope-blacklist.md`；高位存在（`EXS-06`、`EXS-08`、`EXS-09`）永不设全知 POV；严守 `TEC-0001`（意识拓扑三大铁律）与 `TEC-0002`（无芯片肉脑寄宿与 20 瓦热障）。
 8. **数据真实性红线**：科技灵感、论文 DOI、GitHub 星标与外部数据必须实测可核验；查不到直接说明，绝不编造或估算。
 9. **Windows 运行规范**：执行 Python 脚本一律使用 `uv run --python 3.12 --with <依赖> python ...`，严禁裸调 `python`；PowerShell 5.1 环境禁止 `&&`/`||`，改用 `;` 并检查 `$LASTEXITCODE`；本地优先零显卡/CPU/云 API 轻量方案。
-10. **GitHub 写操作与技能路由**：执行 `git push`、Release、PR 合并等写操作前须先获作者确认；推送正文前确认中英文双版均为 `status: final`。日常创作与多端发布见 `.agents/skills/ethnos-writer/SKILL.md`，跨电脑换机接管与环境自检见 `.agents/skills/ethnos-bootstrap/SKILL.md`。
+10. **GitHub 写操作与技能路由**：执行 `git push`、Release、PR 合并等写操作前须先获作者确认（已授权的每日雷达/洞察定时任务按对应技能执行）；推送正文前确认中英文双版均为 `status: final`。日常创作与多端发布见 `.agents/skills/ethnos-writer/SKILL.md`，每日 08:30 前沿科技灵感卡雷达见 `.agents/skills/ethnos-inspiration-radar/SKILL.md`，跨电脑换机接管与环境自检见 `.agents/skills/ethnos-bootstrap/SKILL.md`。

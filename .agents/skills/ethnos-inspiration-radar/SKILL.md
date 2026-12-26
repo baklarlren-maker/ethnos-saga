@@ -105,7 +105,7 @@ uv run --python 3.12 --with pyyaml python scripts/check.py
   ```powershell
   uv run --python 3.12 --with pyyaml python scripts/feishu_sync.py push
   ```
-- 若新机器尚未配置飞书授权或未拷入 `_private/feishu_map.json`，明确提示用户按 `90-System/MIGRATION-AND-HANDOFF-GUIDE.md` 补齐，绝不报错中断主流程。
+- 若新机器尚未配置飞书授权或未拷入 `_private/feishu_map.json`，明确提示用户按根目录 `MIGRATION-GUIDE.md` 补齐（切勿重复执行 `feishu_sync.py init` 重建新库），绝不报错中断主流程。
 
 ### 步骤 8：简洁结构化汇报
 - 汇报今日入库灵感卡（附可点击文件链接）、核心科学突破、3 个《族群》故事钩子，以及去重/周汇总判定/构建校验/GitHub 提交号/飞书同步结果。

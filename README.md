@@ -175,7 +175,7 @@ ethnos-saga/
 
 - **正史分层**（详见 [canon-tiers.md](90-System/canon-tiers.md)）：**Canon（正史）** 作者审核合并的主线唯一权威 · **Apocrypha（外传）** 社区精选作品不改主线 · **Fanon（同人）** Fork 内自由非商业二创。
 - **版权与 AI 声明**：正文 CC BY-NC-ND 4.0 · 设定库 CC BY-NC-SA 4.0 · 脚本 MIT（见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)）；本作坚持**人类主导、AI 辅助**（见 [AI-DISCLOSURE.md](AI-DISCLOSURE.md)）。
-- **专项落地与跨电脑迁移**：本项目内置 `AGENTS.md` 规则与 `.agents/skills/` 双技能，单文件夹即可无缝迁移至新电脑，详见 [MIGRATION-GUIDE.md](MIGRATION-GUIDE.md)（支持 `scripts/bootstrap_new_machine.py` 一键体检与 Obsidian 挂载）。
+- **专项落地与跨电脑迁移**：本项目内置 `AGENTS.md` 规则与 `.agents/skills/` 三套自包含技能（总写作 / 前沿灵感雷达 / 跨机体检），单文件夹即可无缝迁移至新电脑，详见 [MIGRATION-GUIDE.md](MIGRATION-GUIDE.md)（支持 `scripts/bootstrap_new_machine.py` 一键体检与 Obsidian 挂载）。
 - **常用一键维护命令**：
 
 ```powershell
