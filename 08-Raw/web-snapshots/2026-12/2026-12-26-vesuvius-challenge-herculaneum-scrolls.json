@@ -1,0 +1,27 @@
+{
+  "captured_at": "2026-12-26T11:05:00+08:00",
+  "source_type": "daily_wonder_verified_web",
+  "title": "Vesuvius Challenge — Reading the Carbonized Herculaneum Scrolls Non-Invasively (79 AD to 2026 PHerc. 1667)",
+  "sources": [
+    {
+      "url": "https://scrollprize.org/grandprize",
+      "http_status": 200,
+      "fetched_title": "Vesuvius Challenge 2023 Grand Prize awarded: we can read the scrolls! | Vesuvius Challenge",
+      "key_facts": "PHerc. Paris. 4 imaged at Diamond Light Source synchrotron; first word ΠΟΡΦΥΡΑϹ (purple); >2000 characters across 15 columns recovered by Youssef Nader, Luke Farritor, and Julian Schilliger ($700,000 Grand Prize, Feb 5, 2024); Epicurean text discussing music, food, scarcity, and pleasure attributed to Philodemus."
+    },
+    {
+      "url": "https://scrollprize.substack.com/p/60000-first-title-prize-awarded",
+      "http_status": 200,
+      "fetched_title": "$60,000 First Title Prize Awarded! - Vesuvius Challenge",
+      "key_facts": "May 5, 2025: First non-invasive recovery of a still-rolled Herculaneum scroll's written title from PHerc. 172 — Philodemus, On Vices, Book 1(?), independently found by Sean Johnson and Marcel Roth & Micha Nowak."
+    },
+    {
+      "url": "https://scrollprize.org/2026_open_problems",
+      "http_status": 200,
+      "fetched_title": "Open Problems: Why Reading Every Herculaneum Scroll Is Still a Challenge | Vesuvius Challenge",
+      "key_facts": "Updated Oct 14, 2026: In 2026, PHerc. 1667 was virtually unwrapped and read end-to-end without physically opening the scroll; next frontier is fully automatic unwrapping of crushed/torn sheets and cross-scroll 3D ink transfer."
+    }
+  ],
+  "source_verified": true,
+  "domains": ["考古与古典学", "计算机视觉", "同步辐射物理", "人工智能"]
+}

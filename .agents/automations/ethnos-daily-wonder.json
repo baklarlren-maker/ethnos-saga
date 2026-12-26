@@ -1,0 +1,28 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Shanghai 30 7 * * *",
+    "--reuse-conversation",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "请执行《族群》写作工程的「每日震撼 (Daily Wonder)」定时任务（工作区：{{WORKSPACE_POSIX}}）：1) 先读取 {{WORKSPACE_POSIX}}/.agents/skills/ethnos-frontier-insight/SKILL.md、04-Insight/_learning-log.md 与 04-Insight/PROMPTS.md，检查最近 60 条历史记录严格去重；2) 按作者原始提示词（每天写一篇文章，字数不限，题材不限，写你想让我看而我可能不知道、或你猜我可能不知道的事情）选题，联网搜索并实测 HTTP 可达性核验权威参考来源链接（严禁编造数据或链接），先将原始核验快照落盘至 08-Raw/web-snapshots/YYYY-MM/YYYY-MM-DD-<slug>.json；3) 按 90-System/templates/daily-wonder.md（含 stars/summary/source_raw/status 必填门禁字段）写入 {{WORKSPACE_POSIX}}/04-Insight/daily-wonder/YYYY-MM-DD-<slug>.md，文末附 1 个可能融入《族群》世界观的灵感点子与真实参考来源；4) 追加一行到 04-Insight/_learning-log.md；5) 在工作区运行 `uv run --python 3.12 --with pyyaml python scripts/build.py` 与 `uv run --python 3.12 --with pyyaml python scripts/check.py` 确保 0 error(s)；6) 将本次新增的 04-Insight/、08-Raw/ 及 build 自动更新的 01-Canon/ 与 README*.md 提交并推送至 GitHub 仓库 baklarlren-maker/ethnos-saga；7) 若 _private/feishu_map.json 已配置 space_id，运行 `uv run --python 3.12 --with pyyaml python scripts/feishu_sync.py push` 同步飞书新知识库与多维表格；8) 最终回复简洁给出今日标题、一句话震撼点与文章路径。"
+  ],
+  "restart_policy": "always",
+  "display_name": "族群·每日震撼文章 (Daily Wonder)",
+  "description": "每天 07:30 (Asia/Shanghai) 自动读取学习去重账本，撰写一篇带真实核验来源与 Raw 存证的「每日震撼」文章，并同步至 Obsidian、GitHub 公开栏目与飞书新知识库。",
+  "agent_permissions": {
+    "workspace_uris": [
+      "{{WORKSPACE_FILE_URI}}"
+    ],
+    "access_grants": [
+      "read_file({{WORKSPACE_POSIX}})",
+      "write_file({{WORKSPACE_POSIX}})",
+      "command(uv run)",
+      "command(git status)",
+      "command(git add)",
+      "command(git commit)",
+      "command(git push)"
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 
 # 🌌 《族群》（暂定名）· 全球共创科幻长篇与前沿科技实验室
 
-**中文** | [English](README.en.md) · [在线阅读站（Quartz）](https://baklarlren-maker.github.io/ethnos-saga/) · [五阶星级阅读路线图](90-System/READING-ROADMAP.md) · [265 库实测工具宝库](91-Toolbox/README.md) · [换机迁移与落地指南](MIGRATION-GUIDE.md)
+**中文** | [English](README.en.md) · [在线阅读站（Quartz）](https://baklarlren-maker.github.io/ethnos-saga/) · [五阶星级阅读路线图](90-System/READING-ROADMAP.md) · [265 库实测工具宝库](91-Toolbox/README.md) · [💻 跨机迁移与开箱落地指南](90-System/PORTABLE-SETUP-GUIDE.md) · [换机迁移与落地指南](MIGRATION-GUIDE.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="07-Assets/brand/ethnos-banner-dark.svg">
@@ -48,6 +48,7 @@
 | **03** | ⭐⭐⭐⭐⭐ | [**《设定总览 · Story Bible Dashboard》**](01-Canon/_dashboard.md) | 自动生成的 19 个正史实体、84 条有向关系边与全库出场统计表（每次构建实时同步） |
 | **04** | ⭐⭐⭐⭐⭐ | [**《第一卷〈深渊同频〉40 章多线卷纲》**](03-Outline/vol-01.md) | 四幕宏观节奏 + Ch 01–15 逐章五线 POV 轮换表与章末强钩子，围绕 1.2 秒零号同频展开 |
 | **05** | ⭐⭐⭐⭐⭐ | [**《五阶星级阅读路线图》**](90-System/READING-ROADMAP.md) & [**《265 库实测工具宝典》**](91-Toolbox/README.md) | 从世界观基石到前沿论文专栏再到 265 个 GitHub API 实测写作/共创工具的完整导航与 Excel 下载 |
+| **06** | ⭐⭐⭐⭐⭐ | [**《跨电脑零衰减迁移与开箱落地指南》**](90-System/PORTABLE-SETUP-GUIDE.md) & [**《日常操作手册》**](90-System/OPERATIONS-GUIDE.md) | 整夹拷入新电脑 5 分钟恢复 5 大内置 `SKILL.md`、固定归档路由、飞书/GitHub 同步与 3 大定时任务 |
 
 ---
 
@@ -58,6 +59,7 @@
 <!-- AUTO:LATEST_UPDATES START -->
 | 日期 | 栏目 | 必读星级 | 标题（点击直读） | 30 秒一句话亮点 |
 |---|---|:---:|---|---|
+| `2026-12-26` | ✨ 每日震撼 | ⭐⭐⭐⭐⭐ | [每日震撼 · 不翻开一页黑炭，读出两千年前火山灰下的失传哲学](04-Insight/daily-wonder/2026-12-26-vesuvius-challenge-carbonized-scrolls.md) | 粒子加速器同步辐射 X 射线断层扫描结合 3D 机器学习“虚拟展卷”，在不触碰一粒炭灰的前提下连续破译公元 79 年维苏威火山烤焦的赫库兰尼姆古卷。 |
 | `2026-12-26` | 💡 前沿灵感卡 | ⭐⭐⭐⭐⭐ | [灵感卡 · 非线性活性热浴的无反馈自主主动制冷机制](00-Inbox/2026-12-26-非线性活性热浴的无反馈自主主动制冷机制.md) | arXiv最新物理研究证明：当固定结构打破平移对称性且作用力呈非线性时，自驱动活性热浴无需外部反馈即可持续向外泵热，把探针自主冷却至低于环境温度。 |
 | `2026-12-26` | 💡 前沿灵感卡 | ⭐⭐⭐⭐ | [灵感卡 · SSPARC人形机器人流式多轨并行语言到全身运动控制](00-Inbox/2026-12-26-SSPARC人形机器人流式多轨并行语言到全身运动控制.md) | SSPARC实现原生机器人空间的流式多轨并行文本到全身运动控制，FID降超40倍并零样本迁移至宇树G1真机，支持动态插指令与跌倒自主恢复续播。 |
 | `2026-12-25` | 💡 前沿灵感卡 | ⭐⭐⭐⭐⭐ | [灵感卡 · QKD量子信道静默入侵检测与窃听基偏好反演](00-Inbox/2026-12-25-QKD量子信道静默入侵检测与窃听基偏好反演.md) | 最新arXiv提出QKD校准统计入侵检测法：即便窃听者保持接收端探测率完全正常，仍可用互补基超额误码率反推出被截获比例与测量基偏好。 |
@@ -67,7 +69,6 @@
 | `2026-12-23` | 💡 前沿灵感卡 | ⭐⭐⭐⭐⭐ | [灵感卡 · 80毫秒流式脑机语音神经假体](00-Inbox/2026-12-23-80毫秒流式脑机语音神经假体.md) | Nature Neuroscience 80ms 增量流式脑机语音解码消除对话延迟，映射第三类嵌合人固件抢答与双魂人副人格钩子。 |
 | `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐⭐ | [第一卷 · 深渊同频](03-Outline/vol-01.md) | 第一卷《深渊同频》四幕宏观节奏与 Ch 01–15 五线 POV 轮换详纲，围绕 1.2 秒零号同频与四千米深海汇流展开。 |
 | `2026-12-23` | 🗺️ 主线与卷纲 | ⭐⭐⭐⭐⭐ | [《族群》全书五卷史诗主线总纲](03-Outline/master-arc.md) | 锁定纯多线群像 POV 铁律、高位存在禁全知视角、五卷递进弧光与 6 大科幻老梗反套路对照表。 |
-| `2026-12-23` | 🧭 路线图与治理 | ⭐⭐⭐⭐⭐ | [《族群》世界观与前沿科技五阶星级阅读路线图](90-System/READING-ROADMAP.md) | 借鉴 Deep-Learning-Papers-Reading-Roadmap 编排的 5 阶段星级阅读路径：30 分钟掌握全书骨架、九类存在、第一卷多线 POV、前沿科技专栏与 265 库镇 |
 <!-- AUTO:LATEST_UPDATES END -->
 
 ---
@@ -153,6 +154,8 @@ flowchart TD
 
 ```text
 ethnos-saga/
+├── AGENTS.md                         # [常驻主规则] 跨机随仓自动生效的写作红线与固定归档路由表
+├── .agents/skills/ & automations/    # [自包含技能] 5 大专项 SKILL.md 与 3 大定时任务自适应蓝图
 ├── README.md / README.en.md          # [L3 驾驶舱] 中英双语首页（build.py 自动回写 Top 10）
 ├── 00-写作总控台.canvas               # [Obsidian] 可视化白板总控台
 ├── 00-Inbox/                         # [L2 提炼层] 前沿科技灵感卡 + 灵感与专栏库.base（含五星视图）
@@ -176,9 +179,12 @@ ethnos-saga/
 - **正史分层**（详见 [canon-tiers.md](90-System/canon-tiers.md)）：**Canon（正史）** 作者审核合并的主线唯一权威 · **Apocrypha（外传）** 社区精选作品不改主线 · **Fanon（同人）** Fork 内自由非商业二创。
 - **版权与 AI 声明**：正文 CC BY-NC-ND 4.0 · 设定库 CC BY-NC-SA 4.0 · 脚本 MIT（见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)）；本作坚持**人类主导、AI 辅助**（见 [AI-DISCLOSURE.md](AI-DISCLOSURE.md)）。
 - **专项落地与跨电脑迁移**：本项目内置 `AGENTS.md` 规则与 `.agents/skills/` 三套自包含技能（总写作 / 前沿灵感雷达 / 跨机体检），单文件夹即可无缝迁移至新电脑，详见 [MIGRATION-GUIDE.md](MIGRATION-GUIDE.md)（支持 `scripts/bootstrap_new_machine.py` 一键体检与 Obsidian 挂载）。
-- **常用一键维护命令**：
+- **常用一键维护与新电脑开箱自检命令**（完整跨电脑迁移步骤与接管提示词见 [PORTABLE-SETUP-GUIDE.md](90-System/PORTABLE-SETUP-GUIDE.md)）：
 
 ```powershell
+# 0. 新电脑/新窗口一键全链路体检（检查 uv、5 大内置技能、GitHub/飞书状态与 6 项门禁）
+uv run --python 3.12 --with pyyaml python scripts/bootstrap_check.py
+
 # 1. 构建双链反链、关系网与首页 Top 10 更新索引
 uv run --python 3.12 --with pyyaml python scripts/build.py
 

@@ -24,7 +24,7 @@ BITABLE_TITLE = "📊 必读星级与每日更新总表"
 BITABLE_TABLE_NAME = "星级必读与更新总表"
 
 SECTIONS = [  # (key, 标题, 本地路径前缀列表)
-    ("home", "🏠 首页门户", ["README.md", "README.en.md", "90-System/READING-ROADMAP.md", "90-System/CONTENT-GOVERNANCE-SOP.md"]),
+    ("home", "🏠 首页门户", ["README.md", "README.en.md", "90-System/READING-ROADMAP.md", "90-System/CONTENT-GOVERNANCE-SOP.md", "90-System/PORTABLE-SETUP-GUIDE.md"]),
     ("bible", "🧬 设定总览（自动生成）", ["01-Canon/_dashboard.md"]),
     ("inbox", "💡 灵感卡收件箱", ["00-Inbox/"]),
     ("existence", "🌐 存在类别", ["01-Canon/existences/"]),

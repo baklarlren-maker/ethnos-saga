@@ -1,0 +1,28 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Shanghai 0 8 * * 0",
+    "--reuse-conversation",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "请执行《族群》写作工程的「每周认知边界深度文 (Weekly Frontier)」定时任务（工作区：{{WORKSPACE_POSIX}}）：1) 先读取 {{WORKSPACE_POSIX}}/.agents/skills/ethnos-frontier-insight/SKILL.md、04-Insight/_learning-log.md、04-Insight/PROMPTS.md 及 04-Insight/answers/（如存在）评估作者已掌握知识与上次答题反馈，避免重复并动态调整本周难度（1-5级）；2) 严格按照作者原始提示词撰写深度文章：主动探索作者未掌握、但经适当引导和独立思考能理解的前沿知识（优先 AI/机器人/航天/脑机接口/密码学/AI×数理化材料气象生命科学），通过案例、反问和跨学科联想不断引导深入思考与内化，并给出与《族群》世界观的连接点；3) 联网实测核验每个关键知识与观点的真实可访问参考来源及链接（严禁编造），先将核验元数据写入 08-Raw/papers/YYYY-MM-DD-<slug>.json；4) 文末必须包含：三个具体、可回答且开放性的检验问题 + 深度扩展对外分享的核心理由一句话概括 + 精炼总结概要；5) 按 90-System/templates/frontier-weekly.md（含 stars/summary/source_raw/status 必填门禁字段）写入 {{WORKSPACE_POSIX}}/04-Insight/frontier-weekly/YYYY-Www-<slug>.md 并追加记录到 04-Insight/_learning-log.md；6) 运行 `uv run --python 3.12 --with pyyaml python scripts/build.py` 与 `uv run --python 3.12 --with pyyaml python scripts/check.py` 确保 0 error(s)，将本次新增的 04-Insight/、08-Raw/ 及自动更新的 01-Canon/ 与 README*.md 提交并推送至 GitHub 仓库 baklarlren-maker/ethnos-saga；7) 若 _private/feishu_map.json 已配置 space_id，运行 `uv run --python 3.12 --with pyyaml python scripts/feishu_sync.py push` 同步飞书新知识库与多维表格；8) 最终回复给出本周主题、一句话分享理由、三个检验问题与文章路径。"
+  ],
+  "restart_policy": "always",
+  "display_name": "族群·每周认知边界深度文 (Weekly Frontier)",
+  "description": "每周日 08:00 (Asia/Shanghai) 自动读取学习账本与答题记录，动态调难并撰写一篇带真实核验来源与 Raw 存证的「每周认知边界」深度文，同步至 Obsidian、GitHub 与飞书。",
+  "agent_permissions": {
+    "workspace_uris": [
+      "{{WORKSPACE_FILE_URI}}"
+    ],
+    "access_grants": [
+      "read_file({{WORKSPACE_POSIX}})",
+      "write_file({{WORKSPACE_POSIX}})",
+      "command(uv run)",
+      "command(git status)",
+      "command(git add)",
+      "command(git commit)",
+      "command(git push)"
+    ]
+  }
+}

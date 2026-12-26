@@ -1,0 +1,28 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Shanghai 30 8 * * *",
+    "--reuse-conversation",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "请执行《族群》写作工程的「前沿科技灵感卡雷达 (Daily Inspiration Radar)」定时任务（工作区：{{WORKSPACE_POSIX}}）：1) 先读取 {{WORKSPACE_POSIX}}/.agents/skills/ethnos-frontier-insight/SKILL.md 与 00-Inbox/ 下已有灵感卡的 source_url 与标题严格去重；2) 自动检索 12 大前沿科技领域（AI与智能体、人形/具身机器人、航空航天与深空、脑机接口与神经科学、密码学与量子计算、AI×数学/物理/化学/材料/气象与地球科学/生命科学）过去 24-48 小时内的真实最新突破（arXiv / Nature / Science / 权威科技媒体），实测核验 HTTP 可访问链接（严禁编造任何数据或链接）；3) 每天精选 1-2 条最具科幻设定与剧情延展价值的新突破，落盘 08-Raw/web-snapshots/YYYY-MM/ 快照并按 90-System/templates/inspiration-card.md（或调用 scripts/ingest.py 后补全深度拆解）写入 {{WORKSPACE_POSIX}}/00-Inbox/YYYY-MM-DD-<slug>.md，完整包含 30 秒结论卡片、一句话概括、事实与核验链接、通俗原理拆解、3 个可融入《族群》9 类存在的故事钩子、可能影响的实体 ID（affects）以及对照 90-System/trope-blacklist.md 的原创防撞梗提醒；4) 如果当天是周一，额外运行 `uv run --python 3.12 --with pyyaml python scripts/ingest.py --weekly-digest` 自动生成 03-Outline/weekly/YYYY-Www.md《本周候选情节钩子汇总》；5) 运行 `uv run --python 3.12 --with pyyaml python scripts/build.py` 与 `uv run --python 3.12 --with pyyaml python scripts/check.py` 确保 0 error(s)；6) 将新增灵感卡、08-Raw 快照、周汇总与更新后的反链/设定总览/首页 Top 10 提交并推送至 GitHub 仓库 baklarlren-maker/ethnos-saga；7) 若 _private/feishu_map.json 已配置 space_id，运行 `uv run --python 3.12 --with pyyaml python scripts/feishu_sync.py push` 自动同步至飞书新知识库与多维表格；8) 简洁汇报今日入库灵感卡标题、核心突破与 3 个故事钩子。"
+  ],
+  "restart_policy": "always",
+  "display_name": "族群·前沿科技灵感卡雷达 (Daily Inspiration Radar)",
+  "description": "每天 08:30 (Asia/Shanghai) 自动巡航 12 大前沿科技领域，核验真实来源生成《族群》灵感卡入库 00-Inbox（每周一自动汇总候选情节钩子），并同步 GitHub 与飞书新知识库。",
+  "agent_permissions": {
+    "workspace_uris": [
+      "{{WORKSPACE_FILE_URI}}"
+    ],
+    "access_grants": [
+      "read_file({{WORKSPACE_POSIX}})",
+      "write_file({{WORKSPACE_POSIX}})",
+      "command(uv run)",
+      "command(git status)",
+      "command(git add)",
+      "command(git commit)",
+      "command(git push)"
+    ]
+  }
+}
