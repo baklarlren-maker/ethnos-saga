@@ -28,5 +28,6 @@
   "properties": true,
   "bookmarks": true,
   "bases": true,
-  "webviewer": false
+  "webviewer": false,
+  "markdown-importer": false
 }

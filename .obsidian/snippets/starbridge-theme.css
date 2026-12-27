@@ -1,0 +1,36 @@
+/* StarBridge OneBrain Bridge Auto-Synced Theme (深空舰桥: deep-space) */
+body.theme-dark {
+  --background-primary: #071022 !important;
+  --background-primary-alt: #0d1b36 !important;
+  --background-secondary: #050b18 !important;
+  --background-secondary-alt: #050b18 !important;
+  --background-modifier-border: #1c3863 !important;
+  --background-modifier-hover: #0d1b36 !important;
+  --interactive-accent: #38bdf8 !important;
+  --interactive-accent-hover: #818cf8 !important;
+  --text-accent: #38bdf8 !important;
+  --text-accent-hover: #818cf8 !important;
+  --text-normal: #e2f1ff !important;
+  --text-muted: #8ba4c7 !important;
+  --titlebar-background: #050b18 !important;
+  --titlebar-background-focused: #050b18 !important;
+  --tab-container-background: #050b18 !important;
+  --ribbon-background: #050b18 !important;
+  --graph-line: #1c3863 !important;
+  --graph-node: #38bdf8 !important;
+  --graph-node-focused: #818cf8 !important;
+  --graph-node-unresolved: #8ba4c7 !important;
+  --graph-text: #e2f1ff !important;
+}
+
+.workspace-tab-header.is-active {
+  border-bottom: 2px solid #38bdf8 !important;
+  color: #e2f1ff !important;
+}
+
+.nav-file-title.is-active,
+.nav-folder-title.is-active {
+  background-color: #0d1b36 !important;
+  border-left: 2px solid #38bdf8 !important;
+  color: #e2f1ff !important;
+}

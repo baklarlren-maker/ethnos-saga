@@ -4,5 +4,10 @@
   "monospaceFontFamily": "Cascadia Mono, Consolas, monospace",
   "showViewHeader": true,
   "nativeMenus": false,
-  "showRibbon": true
+  "showRibbon": true,
+  "baseColorScheme": "dark",
+  "accentColor": "#38bdf8",
+  "enabledCssSnippets": [
+    "starbridge-theme"
+  ]
 }
