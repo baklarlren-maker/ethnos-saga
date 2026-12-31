@@ -1,0 +1,30 @@
+{
+  "captured_at": "2027-01-01T07:33:00+08:00",
+  "source_type": "daily_wonder_verified_web",
+  "title": "Miyake Events — Cosmic Superstorms Frozen Inside Ancient Tree Rings as Single-Year Planetary Clocks",
+  "sources": [
+    {
+      "url": "https://www.leeds.ac.uk/news-environment/news/article/5427/largest-ever-solar-storm-identified-in-ancient-tree-rings",
+      "http_status": 200,
+      "fetched_title": "Researchers identify largest ever solar storm in tree rings | University of Leeds",
+      "related_doi": "10.1098/rsta.2022.0206",
+      "key_facts": "Edouard Bard, Tim Heaton, Cécile Miramont et al. (Oct 9, 2023, Phil. Trans. R. Soc. A): subfossil trees from the Drouzet River in the Southern French Alps reveal an unprecedented radiocarbon spike 14,300 years ago — roughly twice the size of the 993 AD and 774 AD Miyake events and an entire order of magnitude greater than the 1859 Carrington Event. Nine Miyake events identified over the last 15,000 years."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-021-03972-8",
+      "http_status": 200,
+      "fetched_title": "Evidence for European presence in the Americas in ad 1021 | Nature",
+      "related_doi": "10.1038/s41586-021-03972-8",
+      "key_facts": "Margot Kuitems, Michael W. Dee et al. (Oct 20, 2021, Nature 601, 388-391): used the global AD 993 cosmic-ray radiocarbon upsurge (~9‰) in Norse-modified wood with preserved bark edge at L'Anse aux Meadows, Newfoundland, counting exact annual rings outward to pinpoint Norse tree-felling to AD 1021."
+    },
+    {
+      "url": "https://www.nature.com/articles/nature11123",
+      "http_status": 200,
+      "fetched_title": "A signature of cosmic-ray increase in ad 774–775 from tree rings in Japan | Nature",
+      "related_doi": "10.1038/nature11123",
+      "key_facts": "Fusa Miyake et al. (June 3, 2012, Nature 486, 240-242): 14C measurements in annual rings of Japanese cedar trees (AD 750-820) found a ~12‰ spike from AD 774 to 775, ~20x larger than ordinary solar modulation."
+    }
+  ],
+  "source_verified": true,
+  "domains": ["天体物理", "地球科学", "考古测年", "空间天气"]
+}
