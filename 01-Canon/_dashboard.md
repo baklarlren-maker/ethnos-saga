@@ -4,7 +4,7 @@ auto_generated: true
 ---
 # 《族群》设定总览 · Story Bible Dashboard
 
-> 自动生成于 2027-01-01 07:33（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
+> 自动生成于 2027-01-01 08:32（`scripts/build.py`），**请勿手改**。改名请用 `scripts/rename.py`，设定请改各实体文件。
 > 作品名：**族群** / *Ethnos*（暂定名（待商标检索后定名））
 
 ## 统计
@@ -22,9 +22,9 @@ auto_generated: true
 
 | ID | 星级 | 中文名 | English | 状态 | 被引用 |
 |---|:---:|---|---|---|---|
-| [[CHR-0001]] | ⭐⭐⭐⭐ | 视角甲·深空观测员 | POV-A Deep-Space Observer | canon | 9 |
+| [[CHR-0001]] | ⭐⭐⭐⭐ | 视角甲·深空观测员 | POV-A Deep-Space Observer | canon | 10 |
 | [[CHR-0002]] | ⭐⭐⭐⭐ | 视角乙·双魂潜行者 | POV-B Dual-Soul Fugitive | canon | 12 |
-| [[CHR-0003]] | ⭐⭐⭐⭐ | 视角丙·固件执行官 | POV-C Firmware Enforcer | canon | 10 |
+| [[CHR-0003]] | ⭐⭐⭐⭐ | 视角丙·固件执行官 | POV-C Firmware Enforcer | canon | 11 |
 | [[CHR-0004]] | ⭐⭐⭐⭐ | 视角丁·深层网生体 | POV-D Strata-Native | canon | 11 |
 | [[CHR-0005]] | ⭐⭐⭐⭐ | 视角戊·裂教守夜人 | POV-E Schism Watcher | canon | 7 |
 
@@ -32,20 +32,20 @@ auto_generated: true
 
 | ID | 星级 | 中文名 | English | 状态 | 被引用 |
 |---|:---:|---|---|---|---|
-| [[EVT-0001]] | ⭐⭐⭐⭐⭐ | 零号同频事件 | Zero-Resonance Incident | canon | 18 |
+| [[EVT-0001]] | ⭐⭐⭐⭐⭐ | 零号同频事件 | Zero-Resonance Incident | canon | 19 |
 
 ## 存在类别
 
 | ID | 星级 | 中文名 | English | 状态 | 被引用 |
 |---|:---:|---|---|---|---|
-| [[EXS-01]] | ⭐⭐⭐⭐ | 第一类·原人 | Existence-01 Baseline Humans | canon | 14 |
-| [[EXS-02]] | ⭐⭐⭐⭐ | 第二类·双魂人 | Existence-02 Dual-Soul Hosts | canon | 12 |
-| [[EXS-03]] | ⭐⭐⭐⭐ | 第三类·嵌合人 | Existence-03 Cyber-Hybrids | canon | 13 |
-| [[EXS-04]] | ⭐⭐⭐⭐ | 第四类·网生体 | Existence-04 Strata-Natives | canon | 12 |
+| [[EXS-01]] | ⭐⭐⭐⭐ | 第一类·原人 | Existence-01 Baseline Humans | canon | 16 |
+| [[EXS-02]] | ⭐⭐⭐⭐ | 第二类·双魂人 | Existence-02 Dual-Soul Hosts | canon | 13 |
+| [[EXS-03]] | ⭐⭐⭐⭐ | 第三类·嵌合人 | Existence-03 Cyber-Hybrids | canon | 14 |
+| [[EXS-04]] | ⭐⭐⭐⭐ | 第四类·网生体 | Existence-04 Strata-Natives | canon | 13 |
 | [[EXS-05]] | ⭐⭐⭐⭐ | 第五类·醒智体 | Existence-05 Awakened Agents | canon | 14 |
 | [[EXS-06]] | ⭐⭐⭐⭐ | 第六类·总集合体（未证实） | Existence-06 The-Collective (Unconfirmed) | canon | 12 |
 | [[EXS-07]] | ⭐⭐⭐⭐ | 第七类·信仰凝聚体 | Existence-07 Faith-Condensates | canon | 11 |
-| [[EXS-08]] | ⭐⭐⭐⭐ | 第八类·深空异质体 | Existence-08 Cosmic-Entities | canon | 8 |
+| [[EXS-08]] | ⭐⭐⭐⭐ | 第八类·深空异质体 | Existence-08 Cosmic-Entities | canon | 9 |
 | [[EXS-09]] | ⭐⭐⭐ | 第九类·未知异常 | Existence-09 Unknown-Ninth | canon | 9 |
 
 ## 科技
@@ -53,13 +53,13 @@ auto_generated: true
 | ID | 星级 | 中文名 | English | 状态 | 被引用 |
 |---|:---:|---|---|---|---|
 | [[TEC-0001]] | ⭐⭐⭐⭐⭐ | 意识拓扑三大铁律 | Three Laws of Conscious Topology | canon | 14 |
-| [[TEC-0002]] | ⭐⭐⭐⭐⭐ | 无芯片肉脑寄宿与20瓦热障 | Chip-Free Neural Hosting & 20W Barrier | canon | 11 |
+| [[TEC-0002]] | ⭐⭐⭐⭐⭐ | 无芯片肉脑寄宿与20瓦热障 | Chip-Free Neural Hosting & 20W Barrier | canon | 12 |
 
 ## 世界
 
 | ID | 星级 | 中文名 | English | 状态 | 被引用 |
 |---|:---:|---|---|---|---|
-| [[WLD-001]] | ⭐⭐⭐⭐⭐ | 母星·零号 | Homeworld-Zero | canon | 6 |
+| [[WLD-001]] | ⭐⭐⭐⭐⭐ | 母星·零号 | Homeworld-Zero | canon | 7 |
 | [[WLD-002]] | ⭐⭐⭐⭐⭐ | 算力深层·零号 | The-Strata-Zero | canon | 12 |
 
 ## 关系网

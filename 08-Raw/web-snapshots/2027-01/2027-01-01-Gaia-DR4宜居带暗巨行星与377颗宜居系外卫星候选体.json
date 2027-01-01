@@ -1,0 +1,13 @@
+{
+  "captured_at": "2027-01-01T08:31:48",
+  "source_type": "web_ingest",
+  "title": "Gaia-DR4宜居带暗巨行星与377颗宜居系外卫星候选体",
+  "fetched_title": "[2612.47295] Habitable-zone Giant-planet Candidates with Astrometric Masses from Gaia DR4: Targets for Exomoon and Trojan Searches",
+  "source_url": "https://arxiv.org/abs/2612.47295",
+  "source_verified": true,
+  "domains": [
+    "航天",
+    "物理"
+  ],
+  "summary": "Gaia DR4天体测量法新锁定约440颗宜居带暗弱巨行星候选体，其中377颗可稳定托举系外卫星（182颗近星点周期性跨越温室阈值），直接呼应母星碎月与深空冰卫。"
+}

@@ -1,0 +1,14 @@
+{
+  "captured_at": "2027-01-01T08:31:50",
+  "source_type": "web_ingest",
+  "title": "PANEA跨个体跨物种2秒免微调通用神经运动解码器",
+  "fetched_title": "[2612.49156] In-context calibration enables universal motor decoding across individuals, tasks and species",
+  "source_url": "https://arxiv.org/abs/2612.49156",
+  "source_verified": true,
+  "domains": [
+    "脑机接口",
+    "AI",
+    "生命科学"
+  ],
+  "summary": "PANEA仅用猕猴运动神经数据预训练，即可免权重更新直接迁移至临床人类运动想象：10次试次<2秒上下文校准，并在75%电极通道丢失下保持领先。"
+}
