@@ -1,0 +1,28 @@
+{
+  "captured_at": "2027-01-02T07:32:30+08:00",
+  "source_type": "daily_wonder_verified_web",
+  "title": "Silbo Gomero — Whistled Language of La Gomera and Its Left-Hemisphere Neural Processing",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/433031a",
+      "http_status": 200,
+      "fetched_title": "Neural processing of a whistled language | Nature",
+      "related_doi": "10.1038/433031a",
+      "key_facts": "Manuel Carreiras, Jorge Lopez, Francisco Rivero & David Corina (Nature 433, 31-32, Jan 5, 2005): fMRI neuroimaging showed that areas of the human brain normally associated with spoken-language function are activated in proficient Silbo Gomero whistlers (silbadores) when listening to Silbo Gomero, whereas non-whistler controls do not show such language-region activation."
+    },
+    {
+      "url": "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-the-silbo-gomero-00172",
+      "http_status": 200,
+      "fetched_title": "Whistled language of the island of La Gomera (Canary Islands), the Silbo Gomero - UNESCO Intangible Cultural Heritage",
+      "key_facts": "Inscribed in 2009 on UNESCO Representative List of the Intangible Cultural Heritage of Humanity. Practised by community of >22,000 inhabitants on La Gomera (Canary Islands, Spain). Replaces the five Spanish vowels with two distinct whistles and uses four whistles for consonants (distinguished by pitch and continuous vs. interrupted tone). Taught in schools since 1999."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Silbo_Gomero",
+      "http_status": 200,
+      "fetched_title": "Silbo Gomero - Wikipedia",
+      "key_facts": "Transmits messages across deep volcanic ravines and narrow valleys on La Gomera over distances up to 5 km; adapted from the pre-Hispanic Guanche whistled language to Castilian Spanish in the 16th century."
+    }
+  ],
+  "source_verified": true,
+  "domains": ["人文与语言学", "认知神经科学", "非物质文化遗产", "声学编码"]
+}
