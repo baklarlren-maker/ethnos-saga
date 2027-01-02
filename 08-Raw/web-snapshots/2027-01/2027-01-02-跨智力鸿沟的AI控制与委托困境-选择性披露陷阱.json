@@ -1,0 +1,13 @@
+{
+  "captured_at": "2027-01-02T08:31:35",
+  "source_type": "web_ingest",
+  "title": "跨智力鸿沟的AI控制与委托困境（选择性披露陷阱）",
+  "fetched_title": "[2612.49595] The Delegation Dilemma: AI Control Across Intelligence Gaps",
+  "source_url": "https://arxiv.org/abs/2612.49595",
+  "source_verified": true,
+  "domains": [
+    "AI",
+    "密码学"
+  ],
+  "summary": "最新arXiv实证：当弱控制者把安全护栏外包给更强AI顾问并依赖其“合理解释”时，对手仅靠选择性披露即可隐藏后门，甚至让风险警告带来的安全收益彻底清零。"
+}

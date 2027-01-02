@@ -1,0 +1,14 @@
+{
+  "captured_at": "2027-01-02T08:31:32",
+  "source_type": "web_ingest",
+  "title": "基因编码荧光蛋白自旋量子比特膜电位传感器",
+  "fetched_title": "[2612.50374] A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+  "source_url": "https://arxiv.org/abs/2612.50374",
+  "source_verified": true,
+  "domains": [
+    "生命科学",
+    "量子计算",
+    "脑机接口"
+  ],
+  "summary": "arXiv提出用荧光蛋白光激发三重态作为自旋量子比特，借斯塔克效应把神经元跨膜电压直接转成绝对自旋共振频率读出，0.55微米像素单帧即可捕捉单次动作电位。"
+}
